@@ -104,7 +104,7 @@
   $('levels').addEventListener('click', e => {
     const b = e.target.closest('[data-level]');
     if (!b || +b.dataset.level === S.level) return;
-    S.level = +b.dataset.level;
+    S.level = +b.dataset.level; Store.set('lessons.level', S.level);
     select(Math.max(0, set().findIndex(l => !reviewed.has(l.id))), false);
   });
   document.querySelector('.lesson-panel').addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) sayLine(+b.dataset.say); });
@@ -120,7 +120,8 @@
   const open = id => {                                   // lessons.html#di-pasar
     const l = all.find(x => x.id === id);
     if (l) S.level = l.level;
-    else { S.level = set().every(x => reviewed.has(x.id)) ? 2 : 1; }
+    else if (Store.get('lessons.level')) S.level = Store.get('lessons.level');
+    else S.level = set().every(x => reviewed.has(x.id)) ? 2 : 1;
     select(l ? set().indexOf(l) : Math.max(0, set().findIndex(x => !reviewed.has(x.id))), false);
   };
   addEventListener('hashchange', () => open(location.hash.slice(1)));

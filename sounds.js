@@ -3,10 +3,11 @@
   const $ = id => document.getElementById(id);
   const { list } = await Data.words().catch(() => ({ list: [] }));
   if (!list.length) return;
+  const standard = list.filter(w => w.level < 3);        // l'oreille s'exerce sur une seule variété, donc une seule voix
   let Q = null, good = 0, total = 0;
   const say = () => Speech.play('w/' + Q.word.id, Q.word.ms);
   function next(auto) {
-    Q = SoundsCore.question(list);
+    Q = SoundsCore.question(standard);
     $('earChoices').innerHTML = Q.choices.map(w => `<button type="button" data-id="${w.id}" lang="ms">${esc(w.ms)}</button>`).join('');
     $('earNext').hidden = true;
     out();

@@ -3,6 +3,7 @@
 *Apprendre le malais librement* : un site gratuit pour apprendre le malais de base (Malaisie), en français et en anglais. Sans publicité, sans compte, sans traçage. C'est l'équivalent de [xuehanyu.org](../xuehanyu-org), dont il reprend le design et une partie des images.
 
 - **Dictionnaire** : 472 mots (278 de niveau 1, 194 de niveau 2), avec image, syllabes et prononciation, formes (meN-, ber-, di-…), classificateur et phrases d'exemple. Recherche en malais, français ou anglais.
+- **Malais de Sarawak** : un parcours à part (niveau 3 dans le code) pour le parler de Kuching : 162 mots avec leur équivalent standard, 10 dialogues, un guide (`sarawak.html`) sur les sons, les faux amis et la grammaire. Le quiz ne mélange jamais les deux variétés.
 - **Quiz d'images** : séances guidées (découvrir, reconnaître, entendre, écrire) avec révision espacée, et quatre modes libres.
 - **Leçons** : 32 dialogues avec audio, traduction, grammaire et exercices. Chaque dialogue n'emploie que les mots de son niveau.
 - **Lecture** : 12 textes et 6 contes malais, avec audio et questions. On touche un mot pour en voir le sens.
@@ -30,6 +31,9 @@ Tout est dans `source/`, en texte simple ; le format est expliqué en tête de c
 | `texts.txt` | les textes et les contes |
 | `examples.txt` | une phrase pour les mots qu'aucun dialogue ni texte n'emploie |
 | `extra.txt` | les mots de passage, compris au toucher mais absents des listes |
+| `sarawak-words.txt`, `sarawak-lessons.txt`, `sarawak-examples.txt`, `sarawak-extra.txt` | la même chose pour le malais de Sarawak ; chaque mot y porte son équivalent standard, sa prononciation et ses sources |
+
+Dans les textes de Sarawak, un mot est cherché d'abord dans la liste de Sarawak, puis en malais standard : `ya` y veut dire « cela », pas « oui ». Le contenu de Sarawak attend encore la relecture d'un locuteur.
 
 `node scripts/check.mjs` refuse un mot inconnu, un mot au-dessus du niveau de la leçon, ou un mot sans exemple. Le build le lance d'office.
 

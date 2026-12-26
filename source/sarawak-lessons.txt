@@ -1,0 +1,140 @@
+# Leçons de malais de Sarawak. Même format que lessons.txt ; niveau 3 = parcours Sarawak.
+
+= sarawak-kenal | 3 | nama | Sapa nama kitak? | Faire connaissance | Meeting someone
+@ À Kuching, Dayang fait la connaissance de Daniel, qui apprend à parler comme les gens d'ici. | In Kuching, Dayang meets Daniel, who is learning to speak like the locals.
+A: Selamat pagi! Apa kabar kitak? | Bonjour ! Comment vas-tu ? | Good morning! How are you?
+B: Bait, terimak kaseh. Kitak? | Bien, merci. Et toi ? | Fine, thank you. And you?
+A: Bait juak. Nama kamek Dayang. Sapa nama kitak? | Bien aussi. Je m'appelle Dayang. Comment tu t'appelles ? | Fine too. My name is Dayang. What's your name?
+B: Nama kamek Daniel. | Je m'appelle Daniel. | My name is Daniel.
+A: Kitak dari sine? | Tu viens d'où ? | Where are you from?
+B: Kamek dari Perancis. Kitak dari Kuching ka? | Je viens de France. Tu es de Kuching ? | I'm from France. Are you from Kuching?
+A: Aok, kamek dari Kuching. Kitak pande kelakar Sarawak? | Oui, je suis de Kuching. Tu sais parler sarawakien ? | Yes, I'm from Kuching. Can you speak Sarawak Malay?
+B: Sik pande gilak. Kamek tengah belajar. | Pas très bien. Je suis en train d'apprendre. | Not very well. I'm learning.
+! kamek, kitak | « Moi » et « toi » | “I” and “you” | Kamek = je, moi, mon ; kitak = tu, toi, ton. Ils ressemblent à kami et kita (« nous ») du malais standard, mais ne parlent que d'une personne. | Kamek = I, me, my; kitak = you, your. They look like standard Malay kami and kita (“we”) but refer to one person only. | 3 | Nama kamek
+! Aok / Sik | Oui et non | Yes and no | On dit aok pour oui et sik pour non. Ya ne veut pas dire « oui » : c'est « cela ». | Say aok for yes and sik for no. Ya does not mean “yes”: it means “that”. | 7 | Aok
+! … ka? | Poser une question | Asking a question | Un petit ka à la fin suffit pour transformer une phrase en question. | A little ka at the end is enough to turn a sentence into a question. | 6 | ka?
+
+= sarawak-makan | 3 | makan | Dah makan ka? | Tu as mangé ? | Have you eaten?
+@ Midi approche. « Tu as mangé ? » est aussi une façon de dire bonjour. | It is almost noon. “Have you eaten?” is also a way of saying hello.
+A: Kitak dah makan ka? | Tu as déjà mangé ? | Have you eaten?
+B: Belum. Kamek lapar gilak. | Pas encore. J'ai très faim. | Not yet. I'm very hungry.
+A: Lan makan! Kitak maok makan apa? | Allons manger ! Tu veux manger quoi ? | Let's eat! What do you want to eat?
+B: Kamek maok mi kolok. | Je veux un mi kolok. | I want kolo mee.
+A: Mi kolok di kedei ya nyaman gilak. | Le mi kolok de cette échoppe-là est délicieux. | The kolo mee at that stall is delicious.
+B: Pedas sik? | C'est épicé ? | Is it spicy?
+A: Sik pedas. Kitak maok minum apa? | Non, pas épicé. Tu veux boire quoi ? | Not spicy. What do you want to drink?
+B: Teh ais jak. | Juste un thé glacé. | Just an iced tea.
+! adjectif + sik? | « … ou pas ? » | “… or not?” | Pour poser une question, on ajoute sik à la fin : pedas sik? (épicé ou pas ?), nyaman sik? (c'est bon ?). | To ask a question, add sik at the end: pedas sik? (spicy or not?), nyaman sik? (is it good?). | 6 | Pedas sik
+! adjectif + gilak | « Très », après l'adjectif | “Very”, after the adjective | Gilak se place après : lapar gilak (très faim), pedas gilak (trop épicé). | Gilak comes after: lapar gilak (very hungry), pedas gilak (too spicy). | 2 | lapar gilak
+! … jak | « Seulement » | “Only” | Jak suit le mot qu'il limite. C'est le sahaja du malais standard. | Jak follows the word it limits. It is standard Malay sahaja. | 8 | jak
+
+= sarawak-pasar | 3 | pasar | Berapa rega manok tok? | Au marché | At the market
+@ Au marché, Daniel achète un poulet et découvre le piment local. | At the market, Daniel buys a chicken and discovers the local chilli.
+B: Berapa rega manok tok? | Combien coûte ce poulet ? | How much is this chicken?
+A: Limak belas ringgit sikok. | Quinze ringgits pièce. | Fifteen ringgit each.
+B: Mahal na! Boleh kurang sik? | Que c'est cher ! Vous pouvez baisser ? | That's so expensive! Can you lower it?
+A: Boleh. Duak belas ringgit. Kitak maok berapa ikok? | D'accord. Douze ringgits. Vous en voulez combien ? | All right. Twelve ringgit. How many do you want?
+B: Sikok jak. Cabik ya berapa? | Un seul. Et ce piment, combien ? | Just one. And that chilli, how much?
+A: Duak ringgit. Cabik ya pedas gilak! | Deux ringgits. Il est très fort, ce piment ! | Two ringgit. That chilli is very hot!
+B: Sik apa. Kamek pande makan cabik. | Ce n'est pas grave. Je sais manger du piment. | Never mind. I can handle chilli.
+A: Tok manok kitak. Terimak kaseh! | Voici votre poulet. Merci ! | Here is your chicken. Thank you!
+! manok tok, cabik ya | « Ce…-ci », « ce…-là » | “This”, “that” | Tok (proche) et ya (plus loin) se placent après le nom : manok tok, cabik ya. | Tok (near) and ya (further away) come after the noun: manok tok, cabik ya. | 1 | manok tok
+! sikok, sigek | Compter les animaux et les choses | Counting animals and things | Animaux : sikok, duak ikok… Objets : sigek, duak igek… Le s- veut dire « un ». | Animals: sikok, duak ikok… Things: sigek, duak igek… The s- means “one”. | 5 | Sikok
+! pande + verbe | Savoir faire | Being able to | Pande veut dire « doué », et aussi « savoir » : pande makan cabik (supporter le piment), pande kelakar (savoir parler). | Pande means “clever”, and also “able to”: pande makan cabik (able to eat chilli), pande kelakar (able to speak). | 7 | pande makan
+
+= sarawak-sine | 3 | mana | Sine jamban? | Demander son chemin | Asking the way
+@ Daniel cherche les toilettes, puis l'hôpital où travaille une amie. | Daniel is looking for the toilets, then for the hospital where a friend works.
+B: Maaf, sine jamban? | Pardon, où sont les toilettes ? | Excuse me, where are the toilets?
+A: Jamban di sia, tepi kedei. | Les toilettes sont là, à côté du magasin. | The toilets are there, beside the shop.
+B: Di sitok ka? | Ici ? | Here?
+A: Sik, di sinun. Tangga pintu ijo ya! | Non, là-bas. Regarde la porte verte ! | No, over there. Look at that green door!
+B: Aok, terimak kaseh. Speta jaoh sik dari sitok? | Oui, merci. L'hôpital est loin d'ici ? | Yes, thank you. Is the hospital far from here?
+A: Sik jaoh. Kitak embak kereta ka? | Pas loin. Tu es en voiture ? | Not far. Are you driving?
+B: Sik, kamek jalan kaki jak. | Non, je suis juste à pied. | No, I'm just walking.
+A: Bait-bait di jalan! | Fais attention sur la route ! | Be careful on the road!
+! sitok, sia, sinun | Ici, là, là-bas | Here, there, over there | Sitok = ici ; sia = là ; sinun = là-bas, au loin. On peut les faire précéder de di. | Sitok = here; sia = there; sinun = over there, far away. They may follow di. | 4 | di sinun
+! Sine + nom? | « Où est… ? » | “Where is…?” | Sine peut ouvrir la phrase, sans verbe : sine jamban? sine speta? | Sine can open the sentence, with no verb: sine jamban? sine speta? | 1 | sine jamban
+! embak kereta | Conduire | Driving | Embak veut dire « apporter, emmener ». Avec un véhicule, c'est « conduire ». | Embak means “to bring, to take along”. With a vehicle, it means “to drive”. | 6 | embak kereta
+
+= sarawak-berambeh | 3 | rumah | Lan berambeh! | Passer à la maison | Dropping by
+@ Dayang invite Daniel chez elle : sa mère est en cuisine. | Dayang invites Daniel home: her mother is cooking.
+A: Kitak gago sik aritok? | Tu es occupé aujourd'hui ? | Are you busy today?
+B: Sik. Kenak? | Non. Pourquoi ? | No. Why?
+A: Lan berambeh rumah kamek! Mak kamek tengah masak. | Viens à la maison ! Ma mère est en train de cuisiner. | Come over to my house! My mum is cooking.
+B: Nya masak apa? | Elle cuisine quoi ? | What is she cooking?
+A: Nya molah nasik aruk ngan manok goreng. | Elle fait du nasi aruk avec du poulet frit. | She's making nasi aruk with fried chicken.
+B: Nyaman ya! Kamek beli kueh lok. | Ça a l'air bon ! J'achète d'abord des gâteaux. | That's tasty! I'll buy some cakes first.
+A: Iboh lamak gilak. Kamek urang nunggu kitak. | Ne sois pas trop long. Nous t'attendons. | Don't take too long. We're waiting for you.
+B: Aok, kamek pergi kinek. | D'accord, j'y vais maintenant. | OK, I'm going now.
+! polah, molah | Le verbe qui change de tête | Verbs that change their first letter | Avec un sujet qui agit, la première lettre devient nasale : polah, molah ; tangga, nangga ; tunggu, nunggu. C'est le meN- du malais standard, en plus court. | When the subject acts, the first letter turns nasal: polah, molah; tangga, nangga; tunggu, nunggu. It is standard Malay meN-, only shorter. | 5 | molah
+! Iboh … | Interdire | Telling someone not to | Iboh (ou sikboh) devant ce qu'il ne faut pas faire. C'est le jangan du malais standard. | Iboh (or sikboh) before what must not be done. It is standard Malay jangan. | 7 | Iboh lamak
+! kamek urang | « Nous », sans toi | “We”, not you | Kamek urang (souvent mekrang) = nous sans toi. Kitak urang = vous. Sidak = eux. | Kamek urang (often mekrang) = we, without you. Kitak urang = you all. Sidak = they. | 7 | Kamek urang
+
+= sarawak-santubong | 3 | gunung | Marek ngan isok | Hier et demain | Yesterday and tomorrow
+@ Daniel raconte sa sortie au mont Santubong et propose la plage. | Daniel talks about his trip to Mount Santubong and suggests the beach.
+A: Kitak pergi sine marek? | Tu es allé où hier ? | Where did you go yesterday?
+B: Marek kamek nekik Gunong Santubong. | Hier, j'ai gravi le mont Santubong. | Yesterday I climbed Mount Santubong.
+A: Kepak sik? | Fatigué ? | Tired?
+B: Kepak mena! Tapi kacak gilak sia. | Vraiment fatigué ! Mais c'est très beau là-bas. | Really tired! But it's very beautiful there.
+A: Isok kitak maok pergi sine? | Demain, tu veux aller où ? | Where do you want to go tomorrow?
+B: Isok kamek pergi pantei. Kitak maok ekot sik? | Demain, je vais à la plage. Tu veux venir ? | Tomorrow I'm going to the beach. Do you want to come?
+A: Maok! Pukol berapa? | Oui, je veux bien ! À quelle heure ? | Yes, I do! What time?
+B: Pukol lapan pagi. Kamek ambik kitak di rumah. | À huit heures du matin. Je passe te prendre chez toi. | Eight in the morning. I'll pick you up at home.
+! marek, aritok, isok | Le temps sans conjugaison | Time without conjugation | Le verbe ne change jamais. Marek (hier), aritok (aujourd'hui) ou isok (demain) suffit à situer l'action. | The verb never changes. Marek (yesterday), aritok (today) or isok (tomorrow) is enough to place the action. | 2 | Marek
+! adjectif + mena | « Vraiment » | “Really” | Mena suit l'adjectif ; sa forme courte est na : kepak mena, mahal na. | Mena follows the adjective; its short form is na: kepak mena, mahal na. | 4 | Kepak mena
+! Pukol berapa? | Demander l'heure | Asking the time | Pukol + nombre : pukol lapan, huit heures. On ajoute pagi, petang ou malam. | Pukol + number: pukol lapan, eight o'clock. Add pagi, petang or malam. | 7 | Pukol berapa
+
+= sarawak-pusak | 3 | kucing | Pusak sapa ya? | Kuching, la ville du chat | Kuching, cat city
+@ Un chat dort devant la maison. À Kuching, on aime les chats. | A cat is asleep in front of the house. Kuching loves its cats.
+A: Tangga pusak ya! Kacak na! | Regarde ce chat ! Qu'il est beau ! | Look at that cat! So pretty!
+B: Pusak sapa ya? | C'est le chat de qui ? | Whose cat is that?
+A: Pusak nembiak ya. Kitak suka pusak sik? | Le chat de cet enfant. Tu aimes les chats ? | That child's cat. Do you like cats?
+B: Suka, tapi kamek lebih suka asuk. | Oui, mais je préfère les chiens. | Yes, but I like dogs better.
+A: Kenak? | Pourquoi ? | Why?
+B: Tegal asuk suka berekot ngan kamek. Pusak ya tidor jak. | Parce que les chiens aiment courir avec moi. Ce chat ne fait que dormir. | Because dogs like running with me. That cat just sleeps.
+A: Iboh camya bah! Pusak pande juak. | Voyons, ne dis pas ça ! Les chats aussi sont malins. | Come on, don't be like that! Cats are clever too.
+! Pusak sapa? | « À qui ? » | “Whose?” | Le possesseur vient après : pusak sapa (le chat de qui), pusak kamek (mon chat). On peut aussi dire kamek empun, « à moi ». | The owner comes after: pusak sapa (whose cat), pusak kamek (my cat). You can also say kamek empun, “mine”. | 2 | Pusak sapa
+! Kenak? — Tegal… | « Pourquoi ? » « Parce que… » | “Why?” “Because…” | Kenak demande la cause, tegal la donne. Setegal et segal ont le même sens. | Kenak asks for the reason, tegal gives it. Setegal and segal mean the same. | 6 | Tegal
+! … bah! | Le petit mot qui insiste | The little word that insists | Bah n'a pas de traduction : il rend la phrase plus vive ou plus amicale. On l'entend sans arrêt à Sarawak. | Bah has no translation: it makes a sentence livelier or friendlier. You will hear it all the time in Sarawak. | 7 | bah
+
+= sarawak-speta | 3 | klinik | Sakit palak | Chez le médecin | At the doctor's
+@ Daniel ne se sent pas bien et va voir le médecin. | Daniel is not feeling well and sees the doctor.
+A: Kitak sakit apa? | De quoi souffrez-vous ? | What's the matter?
+B: Sakit palak kamek, doktor. | J'ai mal à la tête, docteur. | I have a headache, doctor.
+A: Dah lamak ka? | Depuis longtemps ? | For long?
+B: Dari marek. Kamek sik dapat tidor malam tadik. | Depuis hier. Je n'ai pas pu dormir la nuit dernière. | Since yesterday. I couldn't sleep last night.
+A: Kitak dah makan ubat ka? | Vous avez pris un médicament ? | Have you taken any medicine?
+B: Belum. Sikda ubat di rumah kamek. | Pas encore. Il n'y a pas de médicament chez moi. | Not yet. There is no medicine at my house.
+A: Tok ubat kitak. Makan ubat tok lekak makan nasik. | Voici votre médicament. Prenez-le après le repas. | Here is your medicine. Take it after your meal.
+B: Aok, terimak kaseh, doktor. | Oui, merci, docteur. | Yes, thank you, doctor.
+A: Mudahan cepat bait! | Remettez-vous vite ! | Get well soon!
+! Sikda … | « Il n'y a pas » | “There is no” | Sikda, c'est sik + ada : il n'y a pas, je n'ai pas. Au milieu d'une phrase, on entend aussi sik ada. | Sikda is sik + ada: there isn't, I don't have. You will also hear sik ada. | 6 | Sikda ubat
+! sik dapat + verbe | Ne pas pouvoir | Not being able to | Dapat = pouvoir, y arriver. Sik dapat tidor : je n'arrive pas à dormir. | Dapat = to be able to, to manage. Sik dapat tidor: I can't sleep. | 4 | sik dapat tidor
+! lekak | « Après » | “After” | Lekak makan (après manger), lekak sekolah (après l'école). C'est le selepas du malais standard. | Lekak makan (after eating), lekak sekolah (after school). It is standard Malay selepas. | 7 | lekak makan
+
+= sarawak-ujan | 3 | hujan | Mun ujan | S'il pleut | If it rains
+@ Tout le monde attend Daniel, mais il pleut et sa voiture est en panne. | Everyone is waiting for Daniel, but it is raining and his car has broken down.
+A: Kitak di sine kinek? | Tu es où, là ? | Where are you now?
+B: Kamek agik di rumah. Ujan di sitok. | Je suis encore à la maison. Il pleut ici. | I'm still at home. It's raining here.
+A: Kamek urang dah sampei. Sidak semua nunggu kitak. | Nous sommes arrivés. Ils t'attendent tous. | We've arrived. They're all waiting for you.
+B: Mintak maaf! Kereta kamek rusak. | Je suis désolé ! Ma voiture est en panne. | I'm sorry! My car has broken down.
+A: Kitak nait apa kelak? | Tu viens comment, alors ? | How will you get here, then?
+B: Mun sik ujan, kamek nait bas. | S'il ne pleut pas, je prends le bus. | If it doesn't rain, I'll take the bus.
+A: Iboh nait bas. Kamek ambik kitak. | Ne prends pas le bus. Je viens te chercher. | Don't take the bus. I'll fetch you.
+B: Bait na kitak! Terimak kaseh! | Que tu es gentille ! Merci ! | You're so kind! Thank you!
+! Mun … | « Si… » | “If…” | Mun pose la condition, au début de la phrase. C'est le kalau du malais standard. | Mun sets the condition, at the start of the sentence. It is standard Malay kalau. | 6 | Mun sik ujan
+! agik | « Encore » | “Still, again” | Agik (ou gik) veut dire « encore » : agik di rumah (encore à la maison), jumpa agik (à la prochaine). | Agik (or gik) means “still” or “again”: agik di rumah (still at home), jumpa agik (see you again). | 2 | agik di rumah
+! nait | Monter, prendre | Going up, riding | Nait bas (prendre le bus), nait belon (prendre l'avion). Attention : belon n'est pas un ballon ! | Nait bas (take the bus), nait belon (take a plane). Careful: belon is not a balloon! | 6 | nait bas
+
+= sarawak-mupok | 3 | selamat jalan | Kamek mupok lok | Prendre congé | Saying goodbye
+@ La soirée s'achève : comment partir poliment. | The evening is ending: how to leave politely.
+A: Dah malam. Kamek mupok lok. | Il fait déjà nuit. Bon, je rentre. | It's dark already. I'll head home now.
+B: Awal agik! Minum kopi lok. | Il est encore tôt ! Prends d'abord un café. | It's still early! Have a coffee first.
+A: Sik dapat. Isok kamek kerja. | Je ne peux pas. Demain, je travaille. | I can't. I'm working tomorrow.
+B: Kitak kerja di sine? | Tu travailles où ? | Where do you work?
+A: Di sekolah. Kamek cikgu. | Dans une école. Je suis professeure. | At a school. I'm a teacher.
+B: Bila kitak berambeh agik? | Tu repasses quand ? | When will you drop by again?
+A: Minggu depan, mun kamek sik gago. | La semaine prochaine, si je ne suis pas occupée. | Next week, if I'm not busy.
+B: Aok. Jumpa agik! Bait-bait di jalan. | D'accord. À bientôt ! Fais attention sur la route. | OK. See you again! Be careful on the road.
+! … lok | « D'abord », « un peu » | “First”, “just” | Lok (de dolok, « d'abord ») suit le verbe et adoucit : minum lok (bois donc), nangga lok (regarde un peu). | Lok (from dolok, “first”) follows the verb and softens it: minum lok (do have a drink), nangga lok (just have a look). | 2 | lok
+! Jumpa agik! | Se quitter | Parting | Jumpa agik : à la prochaine. On dit aussi mudahan jumpa agik, « en espérant se revoir ». | Jumpa agik: see you again. People also say mudahan jumpa agik, “hope to see you again”. | 8 | Jumpa agik

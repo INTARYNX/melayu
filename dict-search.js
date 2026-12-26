@@ -10,7 +10,7 @@ const DictSearch = (() => {
   const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/[’']/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
   /** 0 = le mot même ; plus le rang est petit, plus haut le résultat ; -1 = rien. */
   function rank(w, q) {
-    const own = [w.ms, ...w.forms.map(f => f.ms)].map(norm), senses = [w.fr, w.en].flatMap(s => s.split(/[;(),]/)).map(norm);
+    const own = [w.ms, ...w.forms.map(f => f.ms)].map(norm), senses = [w.fr, w.en, w.std || ''].flatMap(s => s.split(/[;(),]/)).map(norm);
     if (own[0] === q) return 0;
     if (own.includes(q)) return 1;
     if (senses.includes(q)) return 2;

@@ -11,12 +11,15 @@ const Practice = (() => {
   const PATTERN = ['listen', 'gap', 'order', 'listen', 'gap', 'order', 'gap', 'order'];
   const PASS = 0.75;                       // réussite à partir de laquelle la leçon est marquée revue
   // Se placent aussi bien en tête qu'en fin de phrase : « Esok saya datang » et « Saya datang esok ».
-  const MOBILE = new Set(['hari ini', 'esok', 'semalam', 'sekarang', 'pagi ini', 'petang ini', 'malam ini', 'minggu depan', 'di mana', 'bila', 'berapa', 'siapa', 'kenapa', 'nanti', 'dahulu']);
+  const MOBILE = new Set(['hari ini', 'esok', 'semalam', 'sekarang', 'pagi ini', 'petang ini', 'malam ini', 'minggu depan', 'di mana', 'bila', 'berapa', 'siapa', 'kenapa', 'nanti', 'dahulu',
+    'aritok', 'marek', 'isok', 'lusak', 'kinek', 'kelak', 'sine']);
   // L'un va presque toujours où va l'autre : on ne les oppose pas.
   const TWINS = [['mahu', 'suka', 'boleh', 'perlu', 'mesti'], ['encik', 'puan', 'cik', 'awak', 'kak', 'abang'], ['kita', 'kami', 'saya', 'mereka', 'dia', 'awak'], ['ini', 'itu'], ['di', 'ke', 'dari'], ['sini', 'sana', 'situ'], ['dan', 'atau', 'tetapi'],
     ['sangat', 'terlalu', 'sedikit', 'paling'], ['pergi', 'datang', 'balik'], ['ayah', 'ibu', 'abang', 'kakak', 'adik', 'nenek', 'datuk'], ['kanan', 'kiri'], ['sudah', 'belum', 'akan', 'sedang', 'masih'], ['besar', 'kecil'], ['tidak', 'bukan'], ['juga', 'sahaja'],
-    ['bila', 'kenapa', 'di mana', 'berapa', 'siapa', 'apa', 'bagaimana']];
-  const NUMBERS = /^(satu|dua|tiga|empat|lima|enam|tujuh|lapan|sembilan|sepuluh|belas|puluh|ratus|kosong|seribu|ribu|\d+)$/;
+    ['bila', 'kenapa', 'di mana', 'berapa', 'siapa', 'apa', 'bagaimana'],
+    ['kamek', 'kitak', 'nya', 'sidak', 'kamek urang', 'kitak urang', 'dayang', 'daniel'], ['tok', 'ya'], ['sitok', 'sia', 'sinun'], ['gilak', 'mena', 'na', 'jak', 'juak', 'agik', 'lok'], ['sik', 'iboh'], ['aritok', 'marek', 'isok', 'kinek'],
+    ['maok', 'suka', 'dapat', 'pande'], ['pergi', 'nait', 'ambik', 'embak'], ['kenak', 'sine', 'berapa', 'sapa', 'apa', 'bila'], ['manok', 'cabik', 'kueh'], ['pusak', 'asuk']];
+  const NUMBERS = /^(satu|duak|limak|nam|tujoh|semilan|sepuloh|dua|tiga|empat|lima|enam|tujuh|lapan|sembilan|sepuluh|belas|puluh|ratus|kosong|seribu|ribu|\d+)$/;
 
   function shuffle(a, rnd) {
     const r = a.slice();

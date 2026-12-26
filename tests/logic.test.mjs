@@ -15,6 +15,7 @@ test('quiz : quatre réponses, dont la bonne une seule fois, sans image ni sens 
     assert.equal(c.length, 4, w.ms);
     assert.equal(c.filter(x => x === w).length, 1);
     if (pic) assert.ok(c.every(x => x.pic));
+    assert.ok(c.every(x => (x.level === 3) === (w.level === 3)), `${w.ms} : deux variétés dans une question`);
     c.forEach((a, i) => c.slice(i + 1).forEach(b => assert.ok(!Quiz.clash(a, b), `${a.ms} / ${b.ms}`)));
   }
 });
@@ -70,6 +71,8 @@ test('dictionnaire : par le mot, une forme, le français sans accents ou l’ang
   assert.equal(first('ecole'), 'sekolah');
   assert.equal(first('cat'), 'kucing');
   assert.equal(first('sama sama'), 'sama-sama');
+  assert.equal(first('manok'), 'sarawak-manok');
+  assert.ok(Dict.search(words, 'ayam').some(w => w.id === 'sarawak-manok'), 'le mot standard mène aussi au mot de Sarawak');
   assert.deepEqual(Dict.search(words, 'zzzz'), []);
   for (const w of words) assert.ok(Dict.CATS[w.cat], w.cat);
 });

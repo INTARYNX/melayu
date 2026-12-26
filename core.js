@@ -123,7 +123,7 @@ const Data = (() => {
 
 const POS = { n: ['nom', 'noun'], v: ['verbe', 'verb'], adj: ['adjectif', 'adjective'], adv: ['adverbe', 'adverb'], prep: ['préposition', 'preposition'], pron: ['pronom', 'pronoun'],
   conj: ['conjonction', 'conjunction'], num: ['nombre', 'number'], q: ['mot interrogatif', 'question word'], clf: ['classificateur', 'classifier'], part: ['particule', 'particle'], expr: ['expression', 'phrase'] };
-const levelName = n => L('Niveau ', 'Level ') + n;
+const levelName = n => (n === 3 ? 'Sarawak' : L('Niveau ', 'Level ') + n);                 // 3 : le parcours en malais de Sarawak
 const posName = p => L(...(POS[p] || [p, p]));
 /** Le premier sens, pour les listes et les réponses de quiz. */
 const gist = w => w[Lang.get()].split(';')[0].trim();
@@ -132,7 +132,7 @@ const gist = w => w[Lang.get()].split(';')[0].trim();
 const Pic = {
   html(w, cls = '') {
     if (!w.pic) return '';
-    return w.pic.img ? `<img class="${cls}" src="${ROOT}assets/img/${w.id}.webp" width="512" height="512" alt="" loading="lazy" decoding="async">` : Scenes.html(w.pic.k, cls);
+    return w.pic.img ? `<img class="${cls}" src="${ROOT}assets/img/${w.pic.f || w.id}.webp" width="512" height="512" alt="" loading="lazy" decoding="async">` : Scenes.html(w.pic.k, cls);
   },
   mount(root, still = false) { if (typeof Scenes !== 'undefined') Scenes.mount(root, { still }); },
 };
@@ -228,7 +228,7 @@ const WordSheet = (() => {
         <div class="word-badges"><span class="level-badge">${levelName(w.level)}</span><span class="pos-badge">${posName(w.pos)}</span></div>
         <div class="word-actions"><button type="button" class="btn" data-play="w/${w.id}" data-ms="${esc(w.ms)}" data-slow><i class="fa-solid fa-gauge-simple"></i> ${L('Lentement', 'Slowly')}</button>${Recorder.html('w/' + w.id, w.ms)}<p class="mic-note" role="status"></p></div>
       </div>
-      ${family || clf || w.note ? `<div class="info">${clf}${family}${w.note ? fact(L('À savoir', 'Good to know'), esc(w.note[lang]), 1) : ''}</div>` : ''}
+      ${family || clf || w.note || w.std ? `<div class="info">${w.std ? fact(L('En malais standard', 'In standard Malay'), `<b lang="ms">${esc(w.std)}</b>`) : ''}${clf}${family}${w.note ? fact(L('À savoir', 'Good to know'), esc(w.note[lang]), 1) : ''}</div>` : ''}
       <div class="word-examples"><h2 class="word-examples-title">${L('Exemples', 'Examples')}</h2>${w.ex.map(e => exampleHtml(e, w.id)).join('')}</div>`;
   }
   /** « seekor kucing », « sebuah kereta » : un seul exemplaire, avec le classificateur. */

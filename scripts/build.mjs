@@ -20,10 +20,11 @@ write('data/audio-list.json', JSON.stringify(data.audio));
 
 // Une version par contenu : un fichier changé change toutes les adresses ?v=
 const code = fs.readdirSync(ROOT).filter(f => /\.(js|css)$/.test(f) && f !== 'sw.js').sort();
-const version = crypto.createHash('sha1').update([...code, 'data/words.json', 'data/lessons.json', 'favicon.svg', 'site.config.json', 'scripts/pages.mjs'].map(f => fs.readFileSync(at(f))).join('\n')).digest('hex').slice(0, 10);
+const version = crypto.createHash('sha1').update([...code, 'data/words.json', 'data/lessons.json', 'favicon.svg', 'site.config.json', 'scripts/pages.mjs', 'scripts/sarawak-page.mjs'].map(f => fs.readFileSync(at(f))).join('\n')).digest('hex').slice(0, 10);
 
 const pages = site({ config, version, data });
-for (const [f, html] of pages) write(f, html);
+// typographie française : l'espace de « », ? et ! ne doit pas renvoyer le signe seul à la ligne
+for (const [f, html] of pages) write(f, html.replace(/« /g, '«\u00a0').replace(/ ([»?!])/g, '\u00a0$1'));
 for (const dir of ['mot', 'textes', 'contes', 'dialogues', 'grammaire']) for (const f of fs.readdirSync(at(dir))) if (f.endsWith('.html') && !pages.has(`${dir}/${f}`)) fs.rmSync(at(`${dir}/${f}`));   // page d'un mot retiré
 
 const icons = [['icon-192.png', '192x192', 'any'], ['icon-512.png', '512x512', 'any'], ['icon-maskable-512.png', '512x512', 'maskable']].map(([src, sizes, purpose]) => ({ src, sizes, type: 'image/png', purpose }));
@@ -37,4 +38,5 @@ else fs.rmSync(at('sitemap.xml'), { force: true });
 const shell = ['index.html', 'app.html', 'quiz.html', 'lessons.html', 'sons.html', 'favicon.svg', 'batik.svg?v=2', 'lisiere.svg', ...[...code, 'fonts/manrope.css', 'data/words.json', 'data/lessons.json'].map(f => `${f}?v=${version}`), `vendor/fontawesome/all.min.css?v=${version}`,
   'vendor/fontawesome/webfonts/fa-solid-900.woff2', 'fonts/manrope-latin-wght-normal.woff2'];
 write('sw.js', fs.readFileSync(at('scripts/sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__SHELL__', JSON.stringify(shell)));
-console.log(`${data.words.length} mots, ${data.lessons.length} dialogues, ${data.texts.length} textes et contes, ${pages.size} pages, version ${version}`);
+const swk = l => l.filter(x => x.level === 3).length;
+console.log(`${data.words.length} mots (dont ${swk(data.words)} de Sarawak), ${data.lessons.length} dialogues (dont ${swk(data.lessons)} de Sarawak), ${data.texts.length} textes et contes, ${pages.size} pages, version ${version}`);

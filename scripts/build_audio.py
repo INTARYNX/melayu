@@ -2,7 +2,8 @@
 """Génère les sons du site (mots, dialogues, textes, exemples) avec les voix neuronales malaises de Microsoft, via edge-tts.
 
 Les phrases viennent de data/audio-list.json, écrit par `node scripts/build.mjs`. Relancer ne refait que ce qui a changé :
-audio/index.json garde, par fichier, l'empreinte « voix|texte ». Voix : A = Yasmin (femme), B = Osman (homme).
+audio/index.json garde, par fichier, l'empreinte « voix|texte ». Voix : A = Yasmin (femme), B = Osman (homme) ;
+C = Gadis (femme) et D = Ardi (homme), voix indonésiennes, pour le malais de Sarawak.
 Service en ligne non officiel : les MP3 sont produits ici, jamais appelés depuis le navigateur du visiteur (voir audio/NOTICE.txt).
 
     python scripts/build_audio.py [--limit 300]        # avec edge-tts, soundfile et numpy installés
@@ -20,7 +21,8 @@ import soundfile as sf
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "audio")
-VOICES = {"A": "ms-MY-YasminNeural", "B": "ms-MY-OsmanNeural"}
+VOICES = {"A": "ms-MY-YasminNeural", "B": "ms-MY-OsmanNeural",
+          "C": "id-ID-GadisNeural", "D": "id-ID-ArdiNeural"}      # C, D : malais de Sarawak (le « a » final y est un vrai [a])
 RATE = "-8%"              # un peu plus lent que la parole courante : le site s'adresse à des débutants
 TRIES, PARALLEL, TIMEOUT = 4, 6, 20
 TARGET_RMS_DB, PEAK_MAX = -19.8, 0.89

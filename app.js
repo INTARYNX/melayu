@@ -16,7 +16,7 @@
     $('count').textContent = `${found.length} ${found.length > 1 ? L('mots', 'words') : L('mot', 'word')}`;
     $('list').innerHTML = found.slice(0, shown).map(w => `<button type="button" class="char-row${w === active ? ' active' : ''}" data-id="${w.id}">
         ${w.pic ? Pic.html(w, 'thumb') : `<span class="thumb" aria-hidden="true">${esc(w.ms[0])}</span>`}
-        <span><span class="char-row-word" lang="ms">${esc(w.ms)}</span><span class="char-row-meaning">${esc(w[Lang.get()])}</span></span></button>`).join('')
+        <span><span class="char-row-word" lang="ms">${esc(w.ms)}</span><span class="char-row-meaning">${w.std ? '<b class="row-tag">Sarawak</b> ' : ''}${esc(w[Lang.get()])}</span></span></button>`).join('')
       + (found.length > shown ? `<button type="button" class="btn char-more" id="more">${L('Voir la suite', 'Show more')}</button>` : '')
       || `<p class="empty">${L('Aucun mot trouvé. Essaie un autre mot, ou un autre niveau.', 'No word found. Try another word or another level.')}</p>`;
     Pic.mount($('list'), true);

@@ -19,10 +19,11 @@ const QuizCore = (() => {
     return [b.ms, ...b.forms.map(f => f.ms)].some(f => fa.has(f));
   }
 
+  const variety = w => w.level === 3;                    // malais de Sarawak : jamais mêlé au malais standard dans une question
   /** Les réponses proposées (la bonne comprise), mélangées : d'abord la même nature de mot et le même niveau. */
   function choices(all, target, { n = 4, pic = false, rnd = Math.random } = {}) {
     const near = w => (w.pos === target.pos ? 0 : 2) + (w.level <= target.level ? 0 : 1);
-    const pool = shuffle(all.filter(w => (!pic || w.pic)), rnd).sort((a, b) => near(a) - near(b));
+    const pool = shuffle(all.filter(w => variety(w) === variety(target) && (!pic || w.pic)), rnd).sort((a, b) => near(a) - near(b));
     const out = [target];
     for (const w of pool) { if (out.length === n) break; if (!out.some(o => clash(o, w))) out.push(w); }
     return shuffle(out, rnd);

@@ -157,6 +157,7 @@ body.in-session .app { padding-bottom: 190px; }
 .flash-hanzi { font-family: var(--word); font-size: clamp(3.2rem, 12vw, 4.6rem); line-height: 1.1; color: var(--ink); }
 .flash-pinyin { font-size: clamp(1.3rem, 4vw, 1.7rem); font-weight: 700; color: var(--accent); }
 .flash-meaning { font-size: 1.15rem; color: var(--ink); }
+.flash-std { margin: 0.2rem 0 0.4rem; font-size: 0.95rem; color: var(--ink-soft); }
 .flash-reveal.shown { animation: rise 0.28s ease both; }
 @keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 
@@ -376,3 +377,4 @@ body.in-session .app { padding-bottom: 190px; }
 .quiz-main .q-image.scene { height: auto; }
 .hub .mode-grid .mode-tab { min-height: 104px; }
 @media (max-width: 560px) { .hub .mode-grid .mode-tab { min-height: 48px; } }
+@media (max-width: 385px) { .level-tabs .level-count { display: none; } }        /* trois onglets : le nombre de mots ne tient plus */

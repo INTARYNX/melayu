@@ -9,7 +9,7 @@ const cells = l => l.split('|').map(s => s.trim());
 export const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export const NAMES = ['Aina', 'Daniel', 'Hana', 'Mei Ling', 'Kumar', 'Farid', 'Sofia', 'Amir', 'Ali', 'Ravi', 'Pak Man', 'Pak Pandir', 'Mak Andeh',
-  'Tanggang', 'Hang Nadim', 'Malaysia', 'Kuala Lumpur', 'Melaka', 'Langkawi', 'Pulau Pinang', 'Singapura'];
+  'Tanggang', 'Hang Nadim', 'Dayang', 'Kuching', 'Sarawak', 'Santubong', 'Malaysia', 'Kuala Lumpur', 'Melaka', 'Langkawi', 'Pulau Pinang', 'Singapura'];
 
 // ------------------------------------------------------------ prononciation
 const VOWEL = /[aeiouəé]/;
@@ -88,8 +88,33 @@ export function loadWords() {
   return words;
 }
 
-export function loadExtra() {
-  return read('extra.txt').split('\n').filter(l => l && !l.startsWith('#')).map(l => {
+/**
+ * Malais de Sarawak (niveau 3) : mot | nature | fr | en | équivalent standard | prononciation | sources | options.
+ * L'identifiant porte le préfixe « sarawak- » : le même mot existe souvent en malais standard, avec un autre sens.
+ */
+export const SARAWAK = 3;
+export const isSarawak = w => w.level === SARAWAK;
+export function loadSarawak(standard) {
+  const words = [], known = ms => standard.find(w => w.ms === ms || w.forms.includes(ms));
+  let cat = '';
+  for (const l of read('sarawak-words.txt').split('\n')) {
+    if (l.startsWith('## ')) { cat = l.slice(3).trim(); continue; }
+    if (!l || l.startsWith('#')) continue;
+    const [ms, pos, fr, en, std, say, src, opts = ''] = cells(l);
+    if (!say || !src) throw new Error('mot de Sarawak incomplet : ' + l);
+    const at = opts.search(/(^|;)n=/), o = Object.fromEntries((at < 0 ? opts : opts.slice(0, at)).split(';').filter(Boolean).map(x => x.split('=').map(s => s.trim())));
+    const note = at < 0 ? null : opts.slice(at).replace(/^;?n=/, '').split(' // ');
+    if (note && note.length !== 2) throw new Error('remarque sans traduction : ' + l);
+    const like = o.i === '-' ? null : known(o.i || std);
+    if (o.i && o.i !== '-' && !like) throw new Error(`image inconnue : ${o.i} (${ms})`);
+    words.push({ id: 'sarawak-' + slug(ms), ms, pos, fr, en, level: SARAWAK, cat, std, say, src: src.split(' '), like: like?.id, pic: '',
+      forms: o.f ? o.f.split(',').map(s => s.trim()) : [], ...(note && { note: { fr: note[0], en: note[1] } }) });
+  }
+  return words;
+}
+
+export function loadExtra(file = 'extra.txt') {
+  return read(file).split('\n').filter(l => l && !l.startsWith('#')).map(l => {
     const [ms, fr, en, forms = ''] = cells(l);
     return { ms, fr, en, forms: forms ? forms.split(',') : [] };
   });
@@ -97,10 +122,10 @@ export function loadExtra() {
 
 const line3 = l => { const [ms, fr, en, more] = cells(l); if (!ms || !fr || !en || more !== undefined) throw new Error('ligne mal formée : ' + l); return { ms, fr, en }; };
 
-export function loadLessons() {
+export function loadLessons(file = 'lessons.txt') {
   const out = [];
   let cur;
-  for (const l of read('lessons.txt').split('\n')) {
+  for (const l of read(file).split('\n')) {
     if (!l || l.startsWith('#')) continue;
     if (l.startsWith('= ')) {
       const [id, level, cover, ms, fr, en] = cells(l.slice(2));
@@ -134,8 +159,8 @@ export function loadTexts() {
 }
 
 /** Phrases d'exemple écrites pour les mots qu'aucun dialogue ni texte n'emploie : mot | malais | fr | en */
-export function loadExamples() {
-  return read('examples.txt').split('\n').filter(l => l && !l.startsWith('#')).map(l => {
+export function loadExamples(file = 'examples.txt') {
+  return read(file).split('\n').filter(l => l && !l.startsWith('#')).map(l => {
     const [word, ...rest] = cells(l);
     return { word, ...line3(rest.join(' | ')) };
   });
@@ -146,13 +171,18 @@ const CLITIC = /(nya|kah|lah|ku|mu)$/;
 /**
  * Segmenteur : découpe une phrase en mots connus, au plus long. `segment(ms, gloss)` rend une liste de
  * chaînes (ponctuation) et de { t: texte, w: id du mot } / { t, g: glose } / { t, x: true } (inconnu).
+ * `under` : { words, extra } d'une autre variété, consultés seulement pour ce que la première ne connaît pas.
  */
-export function segmenter(words, extra) {
+export function segmenter(words, extra, under) {
   const base = new Map();
-  for (const e of extra) for (const k of [e.ms, ...e.forms]) base.set(k.toLowerCase(), { g: { ms: e.ms, fr: e.fr, en: e.en } });
-  for (const n of NAMES) base.set(n.toLowerCase(), { name: true });
-  for (const w of words) for (const k of w.forms) base.set(k.toLowerCase(), { w: w.id });
-  for (const w of words) base.set(w.ms.toLowerCase(), { w: w.id });
+  if (under) fill(under.words, under.extra);
+  fill(words, extra);
+  function fill(words, extra) {
+    for (const e of extra) for (const k of [e.ms, ...e.forms]) base.set(k.toLowerCase(), { g: { ms: e.ms, fr: e.fr, en: e.en } });
+    for (const n of NAMES) base.set(n.toLowerCase(), { name: true });
+    for (const w of words) for (const k of w.forms) base.set(k.toLowerCase(), { w: w.id });
+    for (const w of words) base.set(w.ms.toLowerCase(), { w: w.id });
+  }
   return function segment(ms, gloss = []) {
     const own = new Map(gloss.map(g => [g.ms.toLowerCase(), { g }]));
     const find = k => own.get(k) || base.get(k);

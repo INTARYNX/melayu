@@ -23,6 +23,13 @@ test('prononciation : « e » muet, « é » ouvert, « a » final affaibli', ()
   assert.equal(pronounce('saya', {}), 'sa·yə');
   assert.equal(data.byId.get('meja').say, 'mé·jə');
 });
+test('Sarawak : un mot commun aux deux variétés garde le sens de la bonne', () => {
+  const ids = l => data.lessons.find(x => x.id === l).lines.flatMap(e => e.seg.filter(s => s.w).map(s => s.w));
+  assert.ok(ids('sarawak-makan').includes('sarawak-ya') && !ids('sarawak-makan').includes('ya'));
+  assert.ok(data.lessons.filter(l => l.level < 3).every(l => l.words.every(w => !w.startsWith('sarawak-'))));
+  for (const w of data.words.filter(x => x.level === 3)) { assert.ok(w.std && w.say && w.src.length, w.ms); assert.doesNotMatch(w.say, /[A-Z]|e/, `${w.ms} : e sans indication (é ou ə)`); }
+  for (const a of data.audio) assert.equal('CD'.includes(a.voice), /^.\/sarawak-/.test(a.file), a.file);
+});
 test('affixes', () => {
   assert.equal(affix('tulis', 'menulis'), 'meN- + tulis');
   assert.equal(affix('bersih', 'membersihkan'), 'meN- + bersih + -kan');
@@ -35,7 +42,7 @@ test('chaque image existe, et chaque animation se dessine sans erreur à plusieu
   const ctx = new Proxy({}, { get: (o, k) => (k in o ? o[k] : k === 'measureText' ? () => ({ width: 10 }) : k === 'canvas' ? { width: 200, height: 200 } : () => ({ addColorStop() {} })), set: (o, k, v) => { o[k] = v; return true; } });
   globalThis.Path2D ??= class { constructor() { return new Proxy({}, { get: () => () => {} }); } };
   for (const w of data.words.filter(x => x.pic)) {
-    if (w.pic.img) { assert.ok(fs.existsSync(at(`assets/img/${w.id}.webp`)), w.ms); continue; }
+    if (w.pic.img) { assert.ok(fs.existsSync(at(`assets/img/${w.pic.f || w.id}.webp`)), w.ms); continue; }
     assert.ok(Scenes.has(w.pic.k), `${w.ms} : ${w.pic.k}`);
     for (const s of [0, 1.4, 3.7]) Scenes.draw(ctx, w.pic.k, s, 200);
   }

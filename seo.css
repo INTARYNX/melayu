@@ -174,3 +174,29 @@ html:lang(fr) .tr-en, html:lang(en) .tr-fr, .no-py .py, .no-tr .tr-fr, .no-tr .t
 .affix small { color: var(--ink-soft); }
 .affix a { color: var(--accent); font-weight: 600; text-underline-offset: 3px; }
 .gram-list small { color: var(--ink-soft); font-size: 0.9rem; }
+
+/* malais de Sarawak */
+.swk-go { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
+.swk-all { text-align: center; }
+.swk-notes a { color: var(--accent); }
+.seo-table.swk tbody th { vertical-align: middle; }
+.seo-table.swk td { vertical-align: middle; padding-top: 0.4rem; }
+.swk-sounds, .swk-sounds li { list-style: none; }
+.swk-sounds { margin: 1rem 0 0; padding: 0; display: grid; gap: 1.4rem; }
+.swk-friends { margin: 1rem 0 0; }
+.swk-friends dt { display: flex; align-items: center; gap: 0.5rem; margin-top: 0.8rem; font-family: var(--word); font-size: 1.4rem; }
+.swk-friends dt a { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent); text-decoration: none; }
+.swk-friends dd { margin: 0; }
+.swk-notes { padding-left: 1.2rem; display: grid; gap: 0.6rem; }
+@media (max-width: 700px) {                /* une ligne par mot : son, mot et prononciation, équivalent et sens */
+  .seo-table.swk thead { display: none; }
+  .seo-table.swk tbody tr { display: grid; grid-template-columns: 48px minmax(0, 1.1fr) minmax(0, 1fr); grid-template-areas: "s w m" "s p d"; align-items: center; column-gap: 0.6rem; padding: 0.45rem 0; border-bottom: 1px solid var(--line); }
+  .seo-table.swk tbody th, .seo-table.swk tbody td { display: block; padding: 0; border: 0; white-space: normal; }
+  .seo-table.swk th { grid-area: w; font-size: 1.15rem; }
+  .seo-table.swk th a { min-height: 32px; }
+  .seo-table.swk td:nth-child(2) { grid-area: s; }
+  .seo-table.swk td:nth-child(3) { grid-area: p; }
+  .seo-table.swk td:nth-child(4) { grid-area: d; color: var(--ink-soft); }
+  .seo-table.swk td:nth-child(4)::before { content: "= "; }
+  .seo-table.swk td:nth-child(5) { grid-area: m; font-weight: 600; }
+}

@@ -9,7 +9,8 @@
   let cards = Store.get('quiz.cards', {});
   let level = Store.get('quiz.level', 1);
   let focus = null;                                      // une leçon : ses mots seulement (quiz.html?lesson=…)
-  const lessonId = new URLSearchParams(location.search).get('lesson');
+  const params = new URLSearchParams(location.search), lessonId = params.get('lesson');
+  if (params.get('niveau') === 'sarawak') { level = 3; Store.set('quiz.level', level); history.replaceState(history.state, '', location.pathname); }
   if (lessonId) {
     lessons = await Data.lessons().catch(() => []);
     focus = lessons.find(l => l.id === lessonId) || null;
@@ -38,7 +39,7 @@
       </div>
       <div class="card learn">
         ${focus ? `<div class="focus-lesson"><i class="fa-solid fa-comments"></i><span>${L('Les mots de la leçon', 'Words of the lesson')} <b>${esc(focus.title[Lang.get()])}</b></span><button type="button" class="btn" data-unfocus>${L('Tous les mots', 'All words')}</button></div>`
-        : `<div class="seg level-tabs" role="group" aria-label="${L('Niveau', 'Level')}">${[1, 2].map(n => `<button type="button" class="level-tab${n === level ? ' active' : ''}" aria-pressed="${n === level}" data-level="${n}">${levelName(n)} <span class="level-count">${list.filter(w => w.level === n).length}</span></button>`).join('')}</div>`}
+        : `<div class="seg level-tabs" role="group" aria-label="${L('Niveau', 'Level')}">${[1, 2, 3].map(n => `<button type="button" class="level-tab${n === level ? ' active' : ''}" aria-pressed="${n === level}" data-level="${n}">${levelName(n)} <span class="level-count">${list.filter(w => w.level === n).length}</span></button>`).join('')}</div>`}
         <div class="mastery"><div class="mastery-bar"><i style="width:${pct(seen)}%"></i><i class="solid" style="width:${pct(firm)}%"></i></div><span id="masteryText">${seen} / ${words.length} ${L('vus', 'seen')}</span></div>
         ${next.length ? `<div class="next-words">${next.map(w => `<button type="button" class="nw" data-sheet="${w.id}" aria-label="${esc(w.ms)}">${w.pic ? Pic.html(w) : `<span class="nw-none" aria-hidden="true">${esc(w.ms[0])}</span>`}<b lang="ms">${esc(w.ms)}</b></button>`).join('')}</div>` : ''}
         ${next.length || dueHere ? `<button type="button" class="btn primary big learn-btn" data-start="learn"><span class="learn-text"><b>${next.length ? L('Apprendre', 'Learn') : L('Réviser', 'Review')}</b><span>${[dueHere && `${Math.min(10, dueHere)} ${L('à réviser', 'to review')}`, next.length && `${next.length} ${next.length > 1 ? L('mots nouveaux', 'new words') : L('mot nouveau', 'new word')}`].filter(Boolean).join(' + ')}</span></span><i class="fa-solid fa-play"></i></button>`
@@ -89,7 +90,7 @@
   const say = w => Speech.play('w/' + w.id, w.ms);
   const PROMPT = {
     img2word: ['Quel est ce mot ?', 'What is this word?'], mean2word: ['Comment dit-on ?', 'How do you say it?'], word2img: ['Quelle image va avec ce mot ?', 'Which picture matches this word?'],
-    word2mean: ['Que veut dire ce mot ?', 'What does this word mean?'], listen: ['Quelle image as-tu entendue ?', 'Which picture did you hear?'], listenmean: ['Qu’as-tu entendu ?', 'What did you hear?'], write: ['Écris ce mot en malais', 'Write this word in Malay'],
+    word2mean: ['Que veut dire ce mot ?', 'What does this word mean?'], listen: ['Quelle image as-tu entendue ?', 'Which picture did you hear?'], listenmean: ['Qu’as-tu entendu ?', 'What did you hear?'], write: ['Écris ce mot en malais', 'Write this word in Malay'], swk: ['Écris ce mot en malais de Sarawak', 'Write this word in Sarawak Malay'],
   };
   function show() {
     const step = S.steps[S.at];
@@ -102,12 +103,12 @@
     $('#meta').textContent = `${S.at + 1} / ${S.steps.length}`;
     if (step.kind === 'intro') {
       stage.innerHTML = `<div class="q-card intro-card"><span class="new-tag">${L('Mot nouveau', 'New word')}</span>
-        <div class="intro-top">${Pic.html(w, 'q-image')}<div class="intro-word"><div class="flash-hanzi" lang="ms">${esc(w.ms)}</div><div class="flash-pinyin">${esc(w.say)}</div><div class="flash-meaning">${esc(w[lang])}</div>${speakBtn(w)}</div></div>
+        <div class="intro-top">${Pic.html(w, 'q-image')}<div class="intro-word"><div class="flash-hanzi" lang="ms">${esc(w.ms)}</div><div class="flash-pinyin">${esc(w.say)}</div><div class="flash-meaning">${esc(w[lang])}</div>${w.std ? `<div class="flash-std">${L('malais standard', 'standard Malay')} : <span lang="ms">${esc(w.std)}</span></div>` : ''}${speakBtn(w)}</div></div>
         ${w.note ? `<p class="learn-hint">${esc(w.note[lang])}</p>` : ''}${w.ex[0] ? exampleHtml(w.ex[0], w.id) : ''}</div>`;
       dock.innerHTML = `<div class="dock-inner"><div class="dock-row"><button type="button" class="btn" data-known>${L('Je le connais déjà', 'I already know it')}</button><button type="button" class="btn primary" data-next>${L('Continuer', 'Continue')}</button></div></div>`;
       if (!S.mute) say(w);
     } else {
-      const prompt = `<h2 class="q-prompt" tabindex="-1">${L(...PROMPT[step.kind])}</h2>`;
+      const prompt = `<h2 class="q-prompt" tabindex="-1">${L(...PROMPT[step.kind === 'write' && w.std ? 'swk' : step.kind])}</h2>`;
       const pics = ['word2img', 'listen'].includes(step.kind), opts = step.kind === 'write' ? [] : (S.opts = QuizCore.choices(list, w, { pic: pics }));
       const head = {
         img2word: `<div class="q-card quiz-card card-flash" style="justify-content:center"><div class="flash-image-wrap big">${Pic.html(w, 'q-image')}<p class="q-hint">${esc(gist(w))}</p></div></div>`,

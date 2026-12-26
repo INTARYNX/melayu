@@ -3,4 +3,9 @@ Sons malais du site (mots, dialogues, textes, exemples).
 Voix de synthèse Microsoft ms-MY-YasminNeural (femme) et ms-MY-OsmanNeural (homme), produites à l'avance par
 scripts/build_audio.py avec edge-tts (https://github.com/rany2/edge-tts, LGPLv3). C'est un accès non officiel au
 service de lecture de Microsoft Edge : les droits sur l'audio dépendent des conditions de Microsoft. Usage non commercial.
+
+Malais de Sarawak (fichiers sarawak-*) : voix indonésiennes id-ID-GadisNeural (femme) et id-ID-ArdiNeural (homme), produites
+de la même façon. Il n'existe pas de voix de synthèse pour cette langue ; celles-ci gardent le vrai « a » final de Kuching,
+mais ni le r ni la mélodie. À remplacer par des enregistrements de locuteurs dès que possible.
+
 Ces fichiers ne sont pas couverts par la licence MIT du code.
