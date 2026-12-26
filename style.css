@@ -1,0 +1,672 @@
+/* bahasa melayu : design system commun à toutes les pages (repris de xuehanyu.org, palette et typographie propres). */
+
+:root {
+  /* colour */
+  --paper-light: #f7f9fd;
+  --paper-mid: #eef2fa;
+  --paper-dark: #b3bcd6;
+  --surface: #ffffff;
+  --surface-2: #f1f4fb;
+  --surface-3: #e2e8f5;
+  --line: rgba(23, 32, 74, 0.14);
+  --line-strong: rgba(23, 32, 74, 0.28);
+  --ink: #161a33;
+  --ink-soft: #474e70;
+  --ink-faint: #5b6284;
+  --accent: #2a3c98;
+  --accent-press: #1b2870;
+  --accent-soft: rgba(42, 60, 152, 0.1);
+  --good: #2c7a2f;
+  --good-bg: #e3f1da;
+  --good-line: #9ccb85;
+  --bad: #b8211f;
+  --bad-bg: #fbe2dd;
+  --bad-line: #e6a499;
+  --gold: #a87900;
+  --gold-bg: #fff3c9;
+  --shadow: rgba(23, 32, 74, 0.18);
+
+  /* type */
+  --ui: "Manrope Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* la prononciation (ə, é, ·) : police système, qui a tous ces signes */
+  --word: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;   /* mots malais */
+  --pinyin: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+
+
+  /* shape + rhythm */
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 18px;
+  --r-pill: 999px;
+  --gap: 1rem;
+  --tap: 44px;
+  --tabbar-h: 63px;
+  /* Zone sûre du bas, NON plafonnée : même valeur que la barre d'onglets (copie d'Enlistia). */
+  --sab: env(safe-area-inset-bottom, 0px);
+  --topbar-h: 60px;
+  --lift: 0 1px 0 rgba(255, 255, 255, 0.6) inset, 0 1px 2px rgba(23, 32, 74, 0.1), 0 6px 18px -8px rgba(23, 32, 74, 0.25);
+}
+
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+  font-family: var(--ui);
+  font-size: 16px;
+  line-height: 1.45;
+  color: var(--ink);
+  background: var(--paper-mid);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+button { font: inherit; color: inherit; }
+img { max-width: 100%; }
+[hidden] { display: none !important; }
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+button:focus-visible, a:focus-visible, select:focus-visible { outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.pinyin, .say-as { font-family: var(--pinyin); }
+
+/* Fond : dégradé clair et semis de losanges inspiré du songket (tissu broché malais), en CSS pur. */
+#paper-bg {
+  position: fixed; inset: 0; z-index: 0; pointer-events: none;
+  background: radial-gradient(ellipse at 45% 30%, #f7f9fd 0%, #eef2fa 60%, #dfe6f5 100%);
+}
+#paper-bg::before { content: ""; position: absolute; inset: 0; background: url(songket.svg) 0 0 / 56px 56px repeat; opacity: 0.55; }
+
+/* =========================================================================
+   APP SHELL
+   Desktop: slim top bar — brand, tabs, language.
+   Phone:   slim top bar — brand, language — and a fixed tab bar at the bottom.
+   ========================================================================= */
+.app {
+  position: relative;
+  z-index: 1;
+  max-width: 1240px;
+  margin: 0 auto;
+  /* viewport-fit=cover (see the viewport meta) lets the page run under the notch and the
+     home indicator, so the safe areas are ours to keep clear */
+  padding: env(safe-area-inset-top, 0px) max(clamp(0.75rem, 3vw, 2rem), env(safe-area-inset-right, 0px)) 2rem max(clamp(0.75rem, 3vw, 2rem), env(safe-area-inset-left, 0px));
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.75rem, 2vw, 1.25rem);
+}
+
+.topbar, header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--topbar-h);
+  padding: 0.5rem 0;
+}
+.header-right { display: flex; align-items: center; gap: 0.75rem; }
+
+.lang-switch {
+  display: inline-flex;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  padding: 3px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.lang-switch button {
+  border: 0;
+  background: transparent;
+  min-width: 40px;
+  min-height: 32px;
+  padding: 0 0.7rem;
+  border-radius: var(--r-pill);
+  cursor: pointer;
+  color: var(--ink-soft);
+  transition: background 0.15s, color 0.15s;
+}
+.lang-switch button.active { background: var(--ink); color: var(--surface); }
+
+/* tabs — desktop : une rangée de pastilles sous l'en-tête */
+.site-nav {
+  display: flex;
+  align-self: center;
+  gap: 0.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  padding: 4px;
+  box-shadow: var(--lift);
+}
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 42px;
+  padding: 0 1rem;
+  border-radius: var(--r-pill);
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+.site-nav a i { font-size: 0.95rem; width: 1.1em; text-align: center; }
+.site-nav a:hover { background: var(--surface-2); color: var(--ink); }
+.site-nav a[aria-current="page"] { background: var(--accent); color: #fff; }
+
+/* tabs — mobile : barre BASSE, copie de `.app-nav` d'Enlistia (routes/u/+layout.svelte).
+   Ancrée au VIEWPORT (`fixed; bottom: 0`), sans JS, hors du flux ; le document défile
+   normalement. `top: auto` est OBLIGATOIRE (sinon la barre s'étire sur tout l'écran). La zone
+   sûre (home indicator) est remplie par un ::after SOUS la barre, pas dans son padding : voir plus bas. */
+@media (max-width: 800px) {
+  .app {
+    /* hauteur de la barre (--tabbar-h, mesurée) + respiration : rien du contenu ne reste sous la barre */
+    padding-bottom: calc(var(--tabbar-h) + 10px);
+  }
+  .site-nav {
+    position: fixed;
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: auto;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0;
+    /* Hauteur FIXE : pas de zone sûre dans le padding. Chrome Android la déclare (≈ 35px) alors
+       que la barre système ne recouvre pas la page : bande vide sous les libellés, et la barre
+       grandissait/rétrécissait au repli de la barre d'adresse. La zone sûre est remplie par le
+       ::after ci-dessous, SOUS la barre : si le navigateur dessine la page sous la barre système,
+       le fond la couvre ; sinon il tombe hors écran. */
+    padding: 10px 12px;
+    z-index: 10000;
+    background: color-mix(in srgb, var(--surface) 92%, transparent);
+    backdrop-filter: saturate(140%) blur(14px);
+    -webkit-backdrop-filter: saturate(140%) blur(14px);
+    box-shadow: 0 -10px 30px rgb(15 23 42 / 0.09);
+    border: 0;
+    border-top: 1px solid color-mix(in srgb, var(--line-strong) 80%, transparent);
+    border-radius: 0;
+  }
+  .site-nav::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: env(safe-area-inset-bottom, 0px);
+    background: var(--surface);
+  }
+  /* `.nav-tab` d'Enlistia en mobile ; max-width 84px au lieu de 60px : nos libellés sont plus longs */
+  .site-nav a {
+    flex-direction: column;
+    gap: 0;
+    padding: 0;
+    flex: 1;
+    max-width: 84px;
+    min-height: 0;
+    text-align: center;
+    background: none;
+    border: none;
+    box-shadow: none;
+    border-radius: 0;
+    color: var(--ink);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: normal;
+  }
+  .site-nav a:hover { background: none; color: var(--ink); }
+  .site-nav a i {
+    flex: none;
+    width: 19px;
+    height: 19px;
+    font-size: 19px;
+    line-height: 19px;
+    color: color-mix(in srgb, var(--ink) 60%, var(--ink-soft));
+  }
+  .site-nav a span { display: block; margin-top: 4px; white-space: nowrap; }
+  .site-nav a[aria-current="page"] { background: none; color: var(--accent); font-weight: 700; }
+  .site-nav a[aria-current="page"] i { color: inherit; }
+}
+
+/* =========================================================================
+   BUTTONS & CHIPS
+   ========================================================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 40px;
+  padding: 0 1rem;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: var(--r-md);
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background 0.15s, border-color 0.15s, transform 0.08s;
+}
+.btn:hover { background: var(--surface-2); }
+.btn:active { transform: translateY(1px); }
+.btn:disabled { opacity: 0.4; cursor: default; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; box-shadow: 0 3px 0 var(--accent-press); }
+.btn.primary:hover { background: #223184; }
+.btn.primary:active { box-shadow: 0 1px 0 var(--accent-press); transform: translateY(2px); }
+.btn.icon { width: 40px; padding: 0; }
+
+.seg {
+  display: flex;
+  gap: 2px;
+  padding: 3px;
+  background: var(--surface-3);
+  border-radius: var(--r-md);
+}
+.seg button {
+  flex: 1 1 0;
+  min-height: 36px;
+  border: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  border-radius: calc(var(--r-md) - 3px);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+.seg button:hover { color: var(--ink); }
+.seg button.active { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px var(--shadow); }
+
+.chip-btn {
+  min-height: 32px;
+  padding: 0 0.8rem;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink-soft);
+  border-radius: var(--r-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.chip-btn:hover { background: var(--surface-2); }
+.chip-btn.active { background: var(--ink); color: var(--surface); border-color: var(--ink); }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--lift);
+}
+
+/* =========================================================================
+   DICTIONARY
+   ========================================================================= */
+main {
+  display: grid;
+  grid-template-columns: minmax(300px, 360px) 1fr;
+  gap: clamp(1rem, 2.5vw, 1.5rem);
+  flex: 1;
+  min-height: 0;
+  align-items: start;
+}
+@media (max-width: 800px) { main { grid-template-columns: 1fr; } }
+
+.sidebar {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--lift);
+  padding: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  height: calc(100dvh - var(--topbar-h) - 2.5rem);
+  position: sticky;
+  top: 0.5rem;
+  overflow: hidden;
+}
+@media (max-width: 800px) {
+  .sidebar { position: static; height: auto; max-height: calc(100dvh - var(--topbar-h) - var(--tabbar-h) - 2rem); }
+}
+
+
+.search { display: flex; flex-direction: column; gap: 0.5rem; }
+.search-field { position: relative; }
+.search-field i { position: absolute; left: 0.85rem; top: 50%; transform: translateY(-50%); color: var(--ink-faint); pointer-events: none; font-size: 0.85rem; }
+.search input {
+  width: 100%;
+  min-height: var(--tap);
+  padding: 0 0.9rem 0 2.4rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  font: inherit;
+  font-size: 1rem;
+  color: var(--ink);
+}
+.search input::placeholder { color: var(--ink-faint); }
+.search input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.filters { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+.filter-chip {
+  min-height: 30px;
+  padding: 0 0.7rem;
+  border: 1px solid var(--line-strong);
+  background: transparent;
+  color: var(--ink-soft);
+  border-radius: var(--r-pill);
+  cursor: pointer;
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+.filter-chip:hover { background: var(--surface-2); }
+.filter-chip.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+.results-count { min-height: 1.45em; font-size: 0.8rem; color: var(--ink-faint); font-variant-numeric: tabular-nums; }
+
+.char-list {
+  flex: 1;
+  overflow-y: auto;
+  margin: 0 -0.4rem;
+  padding: 0 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overscroll-behavior: contain;
+}
+.char-list::-webkit-scrollbar { width: 6px; }
+.char-list::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 3px; }
+.empty {
+  text-align: center;
+  color: var(--ink-faint);
+  padding: 2rem 0;
+  font-size: 0.9rem;
+}
+
+/* detail */
+.detail {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--lift);
+  padding: clamp(1rem, 3vw, 2rem);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-height: calc(100dvh - var(--topbar-h) - 2.5rem);
+}
+@media (max-width: 800px) { .detail { display: none; } }
+.detail-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  color: var(--ink-faint);
+  text-align: center;
+  padding: 2rem;
+}
+
+.word-hero { display: flex; flex-direction: column; align-items: center; gap: 0.35rem; text-align: center; }
+.word-picture {
+  display: block; width: min(44vw, 170px); aspect-ratio: 1; object-fit: contain;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); margin-bottom: 0.35rem;
+}
+.word-meaning { font-size: 1.1rem; color: var(--ink); max-width: 36ch; }
+.word-badges { display: flex; gap: 0.35rem; flex-wrap: wrap; justify-content: center; margin-top: 0.25rem; }
+
+.char-display { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+
+
+
+/* facts */
+.info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.6rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+.fact {
+  background: var(--surface-2);
+  border-radius: var(--r-md);
+  padding: 0.65rem 0.85rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+.fact.wide { grid-column: 1 / -1; }
+.fact-label { font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: var(--ink-faint); }
+.fact-value { font-size: 1rem; color: var(--ink); overflow-wrap: anywhere; }
+.fact-value.hz { font-family: var(--word); font-size: 1.4rem; line-height: 1.2; }
+.level-badge {
+  display: inline-block;
+  background: var(--ink);
+  color: var(--surface);
+  padding: 0.12rem 0.65rem;
+  border-radius: var(--r-pill);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.pos-badge {
+  display: inline-block;
+  background: var(--surface-3);
+  color: var(--ink-soft);
+  padding: 0.12rem 0.55rem;
+  border-radius: var(--r-pill);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+/* =========================================================================
+   POPUP (phone: the word sheet)
+   ========================================================================= */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10001;   /* au-dessus de la barre du bas (10000) : la feuille est modale et ne doit pas finir dessous */
+  background: rgba(14, 19, 48, 0.55);
+}
+.popup-overlay.open { display: block; }
+.popup {
+  position: fixed;
+  inset: 0;
+  height: 100dvh;
+  z-index: 10002;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 1rem;
+  border-bottom: 1px solid var(--line);
+  position: sticky;
+  top: 0;
+  background: var(--surface);
+  z-index: 1;
+}
+.popup-title { font-family: var(--word); font-size: 1.6rem; color: var(--ink); line-height: 1; }
+.popup-body { flex: 1; padding: 1.25rem 1rem 2rem; display: flex; flex-direction: column; gap: 1.25rem; }
+
+/* =========================================================================
+   FOOTER
+   ========================================================================= */
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  line-height: 1.8;
+}
+footer a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 800px) { footer { font-size: 0.68rem; } }
+
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* Message « aucune voix chinoise sur cet appareil » (speech.js) */
+.speech-notice {
+  position: fixed; top: calc(12px + env(safe-area-inset-top, 0px)); left: 12px; right: 12px; z-index: 10003;
+  max-width: 560px; margin: 0 auto; padding: 0.9rem 2.5rem 0.9rem 1rem;
+  background: var(--surface); border: 1px solid var(--line-strong); border-left: 4px solid var(--accent);
+  border-radius: var(--r-md); box-shadow: 0 12px 32px -8px var(--shadow); font-size: 0.9rem;
+}
+.speech-notice p { margin: 0.4rem 0 0; color: var(--ink-soft); }
+.speech-notice .speech-notice-tip { font-size: 0.82rem; color: var(--ink-faint); }
+.speech-notice-close {
+  position: absolute; top: 4px; right: 4px; width: 36px; height: 36px; border: 0; background: transparent;
+  font-size: 1.5rem; line-height: 1; cursor: pointer; color: var(--ink-soft); border-radius: var(--r-sm);
+}
+
+/* ------------------------------------------------ phrases d’exemple (fiche d’un mot, quiz) */
+.q-example {
+  display: flex; gap: 0.75rem; align-items: flex-start; width: 100%; padding: 0.75rem 0.9rem; text-align: left; font: inherit;
+  background: var(--surface-2); border: 1px solid var(--line); border-radius: var(--r-md); color: var(--ink); cursor: pointer;
+}
+.q-example i { color: var(--accent); margin-top: 0.35rem; }
+.q-example > span { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
+.ex-hanzi { font-family: var(--word); font-size: 1.25rem; line-height: 1.4; }
+.ex-hanzi mark { background: none; color: var(--accent); font-weight: 700; }
+.ex-pinyin { font-size: 0.86rem; color: var(--accent); }
+.ex-tr { font-size: 0.9rem; color: var(--ink-soft); }
+.word-examples { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+.word-examples:empty { display: none; }
+.word-examples-title { margin: 0 0 0.2rem; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-faint); }
+.char-more { align-self: center; margin: 0.75rem auto; }
+
+
+/* au doigt : des cibles d'au moins 40 px */
+@media (pointer: coarse) {
+  .filter-chip, .lang-switch button, .level-btn, .level-tab { min-height: 40px; }
+  .filter-chip { padding: 0 0.9rem; }
+}
+
+/* ordinateur : les onglets montent dans la barre du haut, entre la marque et la langue */
+@media (min-width: 801px) {
+  .topbar + .site-nav { margin-top: calc(-1 * (var(--topbar-h) + clamp(0.75rem, 2vw, 1.25rem) - 3px)); margin-bottom: 0.4rem; position: relative; z-index: 2; }
+}
+
+/* confettis (confetti.js) : partent du centre de leur hôte */
+.summary-icon, .pr-cup { position: relative; }
+.confetti { position: absolute; left: 50%; top: 50%; pointer-events: none; z-index: 5; }
+.confetti i {
+  position: absolute; width: 9px; height: 14px; margin: -7px -4px; border-radius: 2px; opacity: 0;
+  animation: confetti 1.7s cubic-bezier(0.15, 0.7, 0.4, 1) var(--d) both;
+}
+@keyframes confetti {
+  0% { transform: none; opacity: 1; }
+  45% { transform: translate(var(--x), var(--y)) rotate(var(--r)); opacity: 1; }
+  100% { transform: translate(calc(var(--x) * 1.2), calc(var(--y) + 260px)) rotate(calc(var(--r) * 2)); opacity: 0; }
+}
+
+/* les confettis sortent de l'écran sans élargir la page */
+.session, .pr-stage { overflow-x: clip; }
+
+/* la promesse du site, en tête du pied de page */
+.promise { display: block; margin-bottom: 0.4rem; font-weight: 700; color: var(--ink-soft); }
+
+/* =========================================================================
+   PROPRE AU MALAIS
+   ========================================================================= */
+.brand { display: inline-flex; align-items: center; gap: 0.6rem; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.brand svg { flex: none; width: 36px; height: 36px; }
+.brand b { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.03em; color: var(--accent); }
+@media (max-width: 800px) { .site-nav a { min-width: 0; } }
+
+/* liste du dictionnaire : la vignette, le mot, le sens */
+.char-row {
+  display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 0.75rem; align-items: center; width: 100%; min-height: 60px; padding: 0.3rem 0.5rem;
+  border: 0; border-radius: var(--r-md); background: transparent; text-align: left; cursor: pointer; position: relative;
+}
+.char-row:hover { background: var(--surface-2); }
+.char-row.active { background: var(--accent-soft); }
+.char-row .thumb { width: 50px; height: 50px; border-radius: 10px; border: 1px solid var(--line); background: #fff; object-fit: contain; display: grid; place-items: center; color: var(--ink-faint); font-weight: 800; overflow: hidden; }
+.char-row-word { display: block; font-weight: 750; font-size: 1.02rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.char-row-meaning { display: block; color: var(--ink-soft); font-size: 0.85rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.search select { width: 100%; min-height: 40px; padding: 0 0.7rem; font: inherit; font-size: 0.9rem; font-weight: 600; color: var(--ink); background: var(--surface); border: 1px solid var(--line-strong); border-radius: var(--r-md); }
+.seg button.active { color: var(--accent); }
+
+/* fiche d'un mot */
+.word-title { margin: 0.2rem 0 0; font-size: clamp(1.9rem, 6vw, 2.7rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; overflow-wrap: anywhere; }
+.word-say { display: inline-flex; align-items: center; gap: 0.7rem; font-family: var(--pinyin); font-size: 1.2rem; font-weight: 650; color: var(--accent); }
+.word-say .btn { min-height: 44px; width: 44px; padding: 0; border-radius: 50%; }
+.word-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 0.6rem; }
+.word-actions .btn { min-height: 44px; text-decoration: none; }
+.word-actions .btn i { color: var(--accent); }
+.word-actions .btn.rec { background: var(--bad); border-color: var(--bad); color: #fff; }
+.word-actions .btn.rec i { color: #fff; }
+.family { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 0.3rem; }
+.family li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.6rem; }
+.family small { color: var(--ink-soft); font-size: 0.86rem; }
+.detail-empty img { width: 150px; height: 150px; }
+.mic-note { flex-basis: 100%; margin: 0; text-align: center; font-size: 0.85rem; color: var(--ink-soft); }
+.mic-note:empty { display: none; }
+.q-example .ex-hanzi { font-size: 1.08rem; font-weight: 700; }
+.toast { position: fixed; left: 12px; right: 12px; bottom: calc(var(--tabbar-h) + 14px); z-index: 10003; max-width: 480px; margin: 0 auto; padding: 0.8rem 1rem; background: var(--ink); color: #fff; border-radius: var(--r-md); font-size: 0.9rem; }
+
+/* mots d'une phrase : on touche un mot pour en lire le sens */
+.w { cursor: pointer; border-bottom: 1.5px dotted color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 2px; background: none; }
+.w:hover, .w:focus-visible { background: var(--accent-soft); }
+.word-pop {
+  position: fixed; z-index: 10005; max-width: 270px; padding: 0.6rem 0.85rem; border-radius: var(--r-md);
+  background: var(--ink); color: #fff; font-size: 0.88rem; line-height: 1.4; box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.4);
+}
+.word-pop b { font-size: 1rem; }
+.word-pop a { color: #ffd65c; font-weight: 700; display: inline-flex; align-items: center; min-height: 32px; }
+
+/* Sons */
+.sounds { display: flex; flex-direction: column; align-items: stretch; gap: 1.25rem; width: 100%; max-width: 860px; margin: 0 auto; }
+.sounds .card { padding: clamp(1rem, 3vw, 1.75rem); }
+.sounds h1 { margin: 0 0 0.4rem; font-size: clamp(1.5rem, 4vw, 2rem); letter-spacing: -0.02em; }
+.sounds h2 { margin: 0 0 0.3rem; font-size: 1.2rem; }
+.sounds p { margin: 0 0 0.6rem; color: var(--ink-soft); }
+.sound-list { margin: 0.8rem 0 0; padding: 0; list-style: none; }
+.sound-list li { display: grid; grid-template-columns: 72px minmax(0, 1fr); gap: 0.2rem 1rem; padding: 0.9rem 0; border-top: 1px solid var(--line); }
+.sound-sign { font-size: 1.6rem; font-weight: 800; color: var(--accent); line-height: 1.2; }
+.sound-list p { margin: 0 0 0.5rem; color: var(--ink); }
+.sound-words { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.sound-word { display: inline-flex; align-items: center; gap: 0.55rem; min-height: 44px; padding: 0.3rem 0.9rem 0.3rem 0.7rem; border: 1px solid var(--line-strong); border-radius: var(--r-pill); background: var(--surface); cursor: pointer; }
+.sound-word:hover, .sound-word.on { border-color: var(--accent); background: var(--accent-soft); }
+.sound-word i { color: var(--accent); font-size: 0.85rem; }
+.sound-word b mark { background: none; color: var(--accent); }
+.sound-word span { color: var(--ink-soft); font-size: 0.86rem; }
+.ear { display: flex; flex-direction: column; align-items: center; gap: 1rem; }
+.ear .listen-btn { width: 84px; height: 84px; border-radius: 50%; border: 0; background: var(--accent); color: #fff; font-size: 1.9rem; cursor: pointer; box-shadow: 0 4px 0 var(--accent-press); }
+.ear-choices { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; width: 100%; }
+@media (max-width: 520px) { .ear-choices { grid-template-columns: minmax(0, 1fr); } }
+.ear-choices button { min-height: 56px; border: 2px solid var(--line-strong); border-bottom-width: 4px; border-radius: var(--r-md); background: var(--surface); font-weight: 750; font-size: 1.1rem; cursor: pointer; }
+.ear-choices .right { background: var(--good-bg); border-color: var(--good); }
+.ear-choices .wrong { background: var(--bad-bg); border-color: var(--bad); }
+.ear-out { min-height: 1.5em; margin: 0 !important; text-align: center; }
+.q-example { cursor: default; }
+.q-example .btn.icon { flex: none; border-radius: 50%; }
+.q-example .btn.icon i { margin-top: 0; }
+.popup-title { font-size: 1.15rem; font-weight: 750; }

@@ -1,0 +1,18 @@
+# construit par « node scripts/build.mjs »
+/*.html
+/mot/
+/textes/
+/contes/
+/dialogues/
+/grammaire/
+/data/
+/sw.js
+/site.webmanifest
+/robots.txt
+/sitemap.xml
+
+# accès au serveur
+deploy.config.ps1
+
+node_modules/
+__pycache__/

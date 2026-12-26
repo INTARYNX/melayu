@@ -1,0 +1,478 @@
+# id | niveau | mot-image | titre malais | titre fr | titre en
+# @ scène fr | scène en
+# A: (voix de femme) ou B: (voix d'homme) malais | fr | en
+# ! construction | titre fr | titre en | explication fr | explication en | n° de réplique | passage souligné
+
+= kenalan | 1 | nama | Siapa nama awak? | Faire connaissance | Meeting someone
+@ Premier jour d'un cours de malais à Kuala Lumpur : Aina parle à Daniel, qui vient d'arriver. | First day of a Malay class in Kuala Lumpur: Aina talks to Daniel, who has just arrived.
+A: Selamat pagi! Apa khabar? | Bonjour ! Comment ça va ? | Good morning! How are you?
+B: Khabar baik, terima kasih. Awak? | Ça va bien, merci. Et toi ? | I'm fine, thank you. And you?
+A: Baik juga. Nama saya Aina. Siapa nama awak? | Bien aussi. Je m'appelle Aina. Comment tu t'appelles ? | Fine too. My name is Aina. What's your name?
+B: Nama saya Daniel. | Je m'appelle Daniel. | My name is Daniel.
+A: Awak orang mana? | Tu es d'où ? | Where are you from?
+B: Saya orang Perancis. Awak orang Malaysia? | Je suis français. Tu es malaisienne ? | I'm French. Are you Malaysian?
+A: Ya, saya orang Melaka. | Oui, je suis de Malacca. | Yes, I'm from Malacca.
+B: Awak guru? | Tu es professeur ? | Are you a teacher?
+A: Bukan, saya pelajar. | Non, je suis étudiante. | No, I'm a student.
+B: Saya juga pelajar. | Moi aussi, je suis étudiant. | I'm a student too.
+! nama saya | Le possesseur vient après | The owner comes after | On dit la chose, puis la personne : nama saya (mon nom), nama awak (ton nom), rumah Aina (la maison d'Aina). Pas de mot pour « de ». | Say the thing, then the person: nama saya (my name), nama awak (your name), rumah Aina (Aina's house). There is no word for “of”. | 4 | Nama saya
+! Saya pelajar | Pas de verbe « être » | No verb “to be” | Entre une personne et ce qu'elle est, on ne met rien : saya pelajar, « je étudiant ». | Nothing goes between a person and what they are: saya pelajar, “I student”. | 9 | saya pelajar
+! Siapa nama awak? | « Qui est ton nom ? » | “Who is your name?” | Pour un nom, le malais demande siapa (qui), pas apa (quoi). | For a name, Malay asks siapa (who), not apa (what). | 3 | Siapa nama awak
+
+= kedai-kopi | 1 | kopi | Minum apa? | Commander à boire | Ordering a drink
+@ Daniel s'installe dans un petit restaurant de quartier. La serveuse prend sa commande. | Daniel sits down in a small neighbourhood restaurant. The waitress takes his order.
+A: Selamat datang! Sila duduk. | Bienvenue ! Asseyez-vous, je vous en prie. | Welcome! Please have a seat.
+B: Terima kasih, kak. | Merci, madame. | Thank you.
+A: Encik mahu minum apa? | Que voulez-vous boire, monsieur ? | What would you like to drink, sir?
+B: Saya mahu teh panas. Ada nasi lemak? | Je voudrais un thé chaud. Il y a du nasi lemak ? | I'd like a hot tea. Do you have nasi lemak?
+A: Ada. Mahu telur juga? | Oui. Vous voulez aussi un œuf ? | Yes. Would you like an egg too?
+B: Boleh. Nasi lemak pedas? | D'accord. C'est épicé, le nasi lemak ? | Okay. Is the nasi lemak spicy?
+A: Sedikit pedas, tetapi sedap. | Un peu épicé, mais bon. | A little spicy, but tasty.
+B: Berapa semua? | Ça fait combien, en tout ? | How much is it altogether?
+A: Lima ringgit sahaja. | Cinq ringgits seulement. | Only five ringgit.
+! Sila + verbe | Inviter poliment | Inviting politely | Sila duduk, sila masuk : on invite quelqu'un à faire quelque chose pour lui-même. Pour demander un service, on emploie tolong. | Sila duduk, sila masuk: you invite someone to do something for themselves. To ask for a favour, use tolong. | 1 | Sila duduk
+! teh panas | L'adjectif suit le nom | The adjective follows the noun | Teh panas : « thé chaud ». L'adjectif ne change jamais : ni féminin, ni pluriel. | Teh panas: “tea hot”. The adjective never changes. | 4 | teh panas
+! Ada…? — Ada. | « Il y a » | “There is” | Ada demande s'il y a quelque chose. On répond ada (oui) ou tidak ada (non). | Ada asks whether there is something. Answer ada (yes) or tidak ada (no). | 5 | Ada
+
+= di-pasar | 1 | pisang | Di pasar | Au marché | At the market
+@ Le matin au marché, Aina achète des fruits et surveille son budget. | Morning at the market: Aina buys fruit and watches her budget.
+B: Selamat pagi, cik! Mahu beli apa? | Bonjour, mademoiselle ! Qu'est-ce que vous voulez acheter ? | Good morning, miss! What would you like to buy?
+A: Berapa harga pisang ini? | Combien coûtent ces bananes ? | How much are these bananas?
+B: Pisang ini tiga ringgit. | Ces bananes sont à trois ringgits. | These bananas are three ringgit.
+A: Epal itu berapa? | Et ces pommes-là, c'est combien ? | And how much are those apples?
+B: Epal itu lapan ringgit. Manis! | Ces pommes-là sont à huit ringgits. Elles sont sucrées ! | Those apples are eight ringgit. They're sweet!
+A: Mahal! Boleh murah sedikit? | C'est cher ! Un peu moins cher, c'est possible ? | That's expensive! Can you make it a little cheaper?
+B: Boleh, boleh. Enam ringgit. | D'accord, d'accord. Six ringgits. | Okay, okay. Six ringgit.
+A: Baik, saya beli epal dan pisang. | Bon, je prends les pommes et les bananes. | All right, I'll take the apples and the bananas.
+B: Semua sembilan ringgit. Terima kasih! | Neuf ringgits en tout. Merci ! | Nine ringgit altogether. Thank you!
+A: Sama-sama. | De rien. | You're welcome.
+! nom + ini / itu | Ce…-ci, ce…-là | This, that | Ini et itu se placent après le nom : pisang ini (ces bananes-ci), epal itu (ces pommes-là). | Ini and itu go after the noun: pisang ini (these bananas), epal itu (those apples). | 3 | Pisang ini
+! epal | Pas de pluriel obligatoire | No compulsory plural | Epal, c'est une pomme ou des pommes : le contexte suffit. Le nom ne prend jamais de marque quand on a déjà un nombre. | Epal is one apple or several: context is enough. The noun takes no mark after a number. | 8 | epal dan pisang
+
+= arah | 1 | jalan | Di mana tandas? | Demander son chemin | Asking the way
+@ Daniel cherche les toilettes, puis la gare. Une passante l'aide. | Daniel is looking for the toilets, then the station. A passer-by helps him.
+B: Maaf, cik. Tandas di mana? | Excusez-moi, madame. Où sont les toilettes ? | Excuse me, miss. Where are the toilets?
+A: Tandas di belakang kedai itu. | Les toilettes sont derrière ce magasin. | The toilets are behind that shop.
+B: Terima kasih. Stesen jauh dari sini? | Merci. La gare est loin d'ici ? | Thank you. Is the station far from here?
+A: Tidak jauh. Awak jalan sepuluh minit. | Ce n'est pas loin. Tu marches dix minutes. | It's not far. You walk for ten minutes.
+B: Ke kiri atau ke kanan? | À gauche ou à droite ? | Left or right?
+A: Ke kanan. Stesen di sebelah hospital. | À droite. La gare est à côté de l'hôpital. | Right. The station is next to the hospital.
+B: Maaf, saya tidak faham. Tolong cakap perlahan. | Pardon, je n'ai pas compris. Parlez lentement, s'il vous plaît. | Sorry, I don't understand. Please speak slowly.
+A: Ke… kanan. Dekat hospital. | À… droite. Près de l'hôpital. | To the… right. Near the hospital.
+B: Ah, saya faham! Terima kasih banyak. | Ah, j'ai compris ! Merci beaucoup. | Ah, I understand! Thank you very much.
+! di / ke / dari | Être, aller, venir | At, to, from | Di : où l'on est. Ke : où l'on va. Dari : d'où l'on vient. Ces trois petits mots s'écrivent séparés du lieu. | Di: where you are. Ke: where you go. Dari: where you come from. All three are written separately from the place. | 6 | di sebelah
+! tidak + adjectif | Dire le contraire | Saying the opposite | Tidak nie un verbe ou un adjectif : tidak jauh, tidak faham. À l'oral : tak jauh, tak faham. | Tidak negates a verb or an adjective: tidak jauh, tidak faham. In speech: tak jauh, tak faham. | 4 | Tidak jauh
+! Tolong + verbe | Demander un service | Asking for a favour | Tolong devant le verbe rend l'ordre poli : tolong cakap perlahan, tolong tunggu. | Tolong before the verb makes a request polite: tolong cakap perlahan, tolong tunggu. | 7 | Tolong cakap
+
+= keluarga | 1 | keluarga | Keluarga saya | La famille | Family
+@ Aina montre à Daniel une photo de famille. | Aina shows Daniel a family photo.
+B: Siapa ini, Aina? | Qui est-ce, Aina ? | Who is this, Aina?
+A: Ini ibu dan ayah saya. | Voici ma mère et mon père. | This is my mother and my father.
+B: Awak ada abang atau kakak? | Tu as un grand frère ou une grande sœur ? | Do you have an older brother or sister?
+A: Saya ada seorang abang dan dua orang adik. | J'ai un grand frère et deux petits frères et sœurs. | I have one older brother and two younger siblings.
+B: Keluarga awak besar! Budak kecil ini siapa? | Ta famille est grande ! Et ce petit enfant, c'est qui ? | Your family is big! And who is this small child?
+A: Dia adik saya, Hana. Dia murid sekolah. | C'est ma petite sœur, Hana. Elle est écolière. | She's my little sister, Hana. She's a schoolgirl.
+B: Abang awak kerja apa? | Que fait ton grand frère ? | What does your older brother do?
+A: Dia doktor. Isteri dia juga doktor. | Il est médecin. Sa femme aussi est médecin. | He's a doctor. His wife is a doctor too.
+B: Mereka ada anak? | Ils ont des enfants ? | Do they have children?
+A: Belum. | Pas encore. | Not yet.
+! seorang, dua orang | Compter les personnes | Counting people | Entre le nombre et la personne, on glisse orang : dua orang adik. « Un » devient se- : seorang abang. | Between the number and the person, insert orang: dua orang adik. “One” becomes se-: seorang abang. | 4 | dua orang adik
+! dia | Il ou elle | He or she | Dia ne dit pas s'il s'agit d'un homme ou d'une femme. Isteri dia : sa femme à lui. | Dia does not say whether it is a man or a woman. Isteri dia: his wife. | 8 | Isteri dia
+! Belum | Pas encore | Not yet | À une question sur la vie (marié ? des enfants ? déjà mangé ?), on répond belum plutôt que tidak : cela peut encore arriver. | When asked about life (married? children? eaten yet?), answer belum rather than tidak: it may still happen. | 10 | Belum
+
+= nombor | 1 | telefon | Nombor telefon | Les chiffres et le téléphone | Numbers and phone
+@ Daniel et Aina échangent leur numéro. | Daniel and Aina swap phone numbers.
+B: Aina, berapa telefon awak? | Aina, c'est quoi ton numéro de téléphone ? | Aina, what's your phone number?
+A: Sifar, satu, dua, lapan, tujuh, tujuh. | Zéro, un, deux, huit, sept, sept. | Zero, one, two, eight, seven, seven.
+B: Maaf, sekali lagi? | Pardon, encore une fois ? | Sorry, once more?
+A: Sifar, satu, dua, lapan, tujuh, tujuh. | Zéro, un, deux, huit, sept, sept. | Zero, one, two, eight, seven, seven.
+B: Lagi? | Et ensuite ? | And then?
+A: Tiga, empat, lima, sembilan. | Trois, quatre, cinq, neuf. | Three, four, five, nine.
+B: Terima kasih. Nanti saya telefon awak. | Merci. Je t'appelle tout à l'heure. | Thanks. I'll call you later.
+A: Pukul berapa? | À quelle heure ? | At what time?
+B: Pukul enam petang, boleh? | À six heures du soir, d'accord ? | At six in the evening, okay?
+A: Boleh! | D'accord ! | Okay!
+! pukul berapa? | Demander l'heure | Asking the time | Pukul devant le nombre donne l'heure : pukul enam, six heures. On ajoute pagi, petang ou malam. | Pukul before the number gives the time: pukul enam, six o'clock. Add pagi, petang or malam. | 9 | Pukul enam petang
+! …, boleh? | Demander l'accord | Asking for agreement | Boleh à la fin d'une phrase demande « d'accord ? ». La réponse est boleh, ou tak boleh. | Boleh at the end of a sentence asks “okay?”. The answer is boleh, or tak boleh. | 9 | boleh
+
+= hari-saya | 1 | bangun | Hari saya | Ma journée | My day
+@ Mei Ling, une amie d'Aina, demande à Daniel à quoi ressemblent ses journées. | Mei Ling, a friend of Aina's, asks Daniel what his days look like.
+A: Awak bangun pukul berapa? | Tu te lèves à quelle heure ? | What time do you get up?
+B: Saya bangun pukul tujuh pagi, kemudian mandi. | Je me lève à sept heures du matin, puis je me douche. | I get up at seven in the morning, then take a shower.
+A: Awak makan sarapan di rumah? | Tu prends ton petit déjeuner à la maison ? | Do you have breakfast at home?
+B: Tidak, saya makan roti di kedai. | Non, je mange du pain dans une échoppe. | No, I eat bread at a shop.
+A: Kelas awak pukul berapa? | Tes cours sont à quelle heure ? | What time is your class?
+B: Pukul sembilan. Saya naik bas ke sekolah. | À neuf heures. Je prends le bus pour l'école. | At nine. I take the bus to school.
+A: Petang awak buat apa? | Et l'après-midi, tu fais quoi ? | What do you do in the afternoon?
+B: Saya baca buku atau tengok telefon. | Je lis un livre ou je regarde mon téléphone. | I read a book or look at my phone.
+A: Malam? | Et le soir ? | And in the evening?
+B: Saya penat! Saya tidur pukul sepuluh. | Je suis fatigué ! Je me couche à dix heures. | I'm tired! I go to bed at ten.
+! verbe sans conjugaison | Le verbe ne bouge pas | The verb never changes | Saya bangun, awak bangun, dia bangun : même forme pour tout le monde, au présent, au passé et au futur. | Saya bangun, awak bangun, dia bangun: the same form for everyone, in the present, past and future. | 2 | Saya bangun
+! naik bas | Monter = prendre | To ride | Pour un transport, on dit naik (monter) : naik bas, naik teksi, naik kapal terbang. | For any transport, say naik (to go up): naik bas, naik teksi, naik kapal terbang. | 6 | naik bas
+
+= minggu | 1 | hari | Hujung minggu | Les jours de la semaine | Days of the week
+@ Aina et Daniel cherchent un jour pour aller à la mer. | Aina and Daniel look for a day to go to the seaside.
+A: Daniel, hari ini hari apa? | Daniel, on est quel jour aujourd'hui ? | Daniel, what day is it today?
+B: Hari ini hari Rabu. | Aujourd'hui, c'est mercredi. | Today is Wednesday.
+A: Awak sibuk hari Jumaat? | Tu es occupé vendredi ? | Are you busy on Friday?
+B: Ya, hari Khamis dan hari Jumaat saya ada kelas. | Oui, jeudi et vendredi, j'ai cours. | Yes, I have class on Thursday and Friday.
+A: Hari Sabtu? | Et samedi ? | And Saturday?
+B: Hari Sabtu saya tidak sibuk. Kenapa? | Samedi, je ne suis pas occupé. Pourquoi ? | I'm not busy on Saturday. Why?
+A: Jom pergi ke laut! | Allons à la mer ! | Let's go to the sea!
+B: Jom! Kita balik bila? | On y va ! On rentre quand ? | Let's go! When do we come back?
+A: Hari Ahad malam. Isnin saya kerja. | Dimanche soir. Lundi, je travaille. | Sunday night. I work on Monday.
+B: Dan Selasa saya tidur! | Et mardi, je dors ! | And on Tuesday, I sleep!
+! Jom + verbe | Allons-y ! | Let's… | Jom propose de faire quelque chose ensemble, tout de suite : jom makan, jom pergi, jom balik. | Jom suggests doing something together: jom makan, jom pergi, jom balik. | 7 | Jom pergi
+! kita / kami | Deux façons de dire « nous » | Two words for “we” | Kita inclut la personne à qui l'on parle (toi et moi). Kami l'exclut (nous, mais pas toi). | Kita includes the person you talk to (you and me). Kami leaves them out (us, not you). | 8 | Kita balik
+
+= rumah | 1 | rumah | Rumah baru | La nouvelle maison | The new house
+@ Kumar vient d'emménager. Aina visite. | Kumar has just moved in. Aina looks around.
+B: Selamat datang ke rumah saya! | Bienvenue chez moi ! | Welcome to my house!
+A: Rumah awak besar dan cantik! | Ta maison est grande et belle ! | Your house is big and beautiful!
+B: Terima kasih. Rumah ini lama, tetapi murah. | Merci. Cette maison est ancienne, mais pas chère. | Thank you. This house is old, but cheap.
+A: Ada berapa bilik? | Il y a combien de pièces ? | How many rooms are there?
+B: Ada tiga buah bilik. Bilik saya di atas. | Il y a trois pièces. Ma chambre est en haut. | There are three rooms. My room is upstairs.
+A: Di mana kucing awak? | Où est ton chat ? | Where is your cat?
+B: Dia tidur di bawah meja. | Il dort sous la table. | It's sleeping under the table.
+A: Dan pokok di luar itu? | Et cet arbre, dehors ? | And that tree outside?
+B: Itu pokok pisang. | C'est un bananier. | That's a banana tree.
+A: Saya mahu tinggal di sini! | Je veux habiter ici ! | I want to live here!
+! tiga buah bilik | Compter les grandes choses | Counting large things | Buah sert à compter maisons, pièces, voitures, livres, chaises : tiga buah bilik, sebuah kereta. | Buah counts houses, rooms, cars, books, chairs: tiga buah bilik, sebuah kereta. | 5 | tiga buah bilik
+! di atas, di bawah | Situer dans l'espace | Locating things | Di + atas, bawah, depan, belakang, dalam, luar, puis l'objet : di bawah meja, sous la table. | Di + atas, bawah, depan, belakang, dalam, luar, then the object: di bawah meja, under the table. | 7 | di bawah meja
+
+= cuaca | 1 | hujan | Panas dan hujan | Chaud et pluie | Heat and rain
+@ Il est quinze heures à Kuala Lumpur, l'heure de l'averse. | It is three in the afternoon in Kuala Lumpur: time for the downpour.
+B: Hari ini panas sekali! | Il fait très chaud aujourd'hui ! | It's very hot today!
+A: Ya, tetapi nanti hujan. | Oui, mais il va pleuvoir tout à l'heure. | Yes, but it will rain later.
+B: Hujan? Sekarang tidak hujan. | De la pluie ? Il ne pleut pas, là. | Rain? It isn't raining now.
+A: Di sini, petang selalu hujan. | Ici, l'après-midi, il pleut toujours. | Here, it always rains in the afternoon.
+B: Semalam juga hujan? | Hier aussi, il a plu ? | Did it rain yesterday too?
+A: Ya, semalam hujan dua jam. | Oui, hier il a plu deux heures. | Yes, it rained for two hours yesterday.
+B: Di Perancis sekarang sejuk. | En France, il fait froid en ce moment. | In France it's cold now.
+A: Saya suka hujan. Tidak terlalu panas. | J'aime la pluie. Il ne fait pas trop chaud. | I like rain. It isn't too hot.
+B: Tengok! Sudah hujan! | Regarde ! Il pleut déjà ! | Look! It's already raining!
+A: Cepat, masuk… ah, tunggu saya! | Vite, à l'intérieur… ah, attends-moi ! | Quick, inside… ah, wait for me!
+! semalam, sekarang, nanti | Le temps se dit avec un mot | A word tells the time | Le verbe ne change pas : semalam hujan (hier, il a plu), sekarang hujan (il pleut), nanti hujan (il va pleuvoir). | The verb stays the same: semalam hujan (it rained yesterday), sekarang hujan (it is raining), nanti hujan (it will rain). | 6 | semalam hujan
+! sangat… / …sekali | Très | Very | Sangat panas = panas sekali. Sangat vient avant l'adjectif, sekali après. | Sangat panas = panas sekali. Sangat goes before the adjective, sekali after it. | 1 | panas sekali
+
+= sakit | 1 | sakit | Saya sakit | Chez le médecin | At the doctor's
+@ Daniel ne se sent pas bien. | Daniel is not feeling well.
+A: Selamat pagi. Sila duduk. Encik sakit apa? | Bonjour. Asseyez-vous. De quoi souffrez-vous ? | Good morning. Please sit down. What's wrong?
+B: Selamat pagi, doktor. Saya sakit perut. | Bonjour, docteur. J'ai mal au ventre. | Good morning, doctor. I have a stomach ache.
+A: Dari bila? | Depuis quand ? | Since when?
+B: Dari semalam. Saya tidak boleh tidur. | Depuis hier. Je n'arrive pas à dormir. | Since yesterday. I can't sleep.
+A: Semalam encik makan apa? | Qu'est-ce que vous avez mangé hier ? | What did you eat yesterday?
+B: Nasi lemak… dan mi. Sangat pedas. | Du nasi lemak… et des nouilles. Très épicées. | Nasi lemak… and noodles. Very spicy.
+A: Hari ini jangan makan pedas. | Aujourd'hui, ne mangez pas épicé. | Don't eat spicy food today.
+B: Saya boleh minum kopi? | Je peux boire du café ? | Can I drink coffee?
+A: Jangan. Minum air banyak-banyak. | Non. Buvez beaucoup d'eau. | Don't. Drink plenty of water.
+B: Baik, doktor. Terima kasih. | Bien, docteur. Merci. | All right, doctor. Thank you.
+! Jangan + verbe | Interdire | Telling someone not to | Jangan devant le verbe interdit ou déconseille : jangan makan, jangan pergi, jangan lupa. | Jangan before the verb forbids or advises against: jangan makan, jangan pergi. | 7 | jangan makan
+! boleh / tidak boleh | Pouvoir | Can, may | Boleh dit à la fois la capacité et la permission : saya tidak boleh tidur, saya boleh minum? | Boleh covers both ability and permission: saya tidak boleh tidur, saya boleh minum? | 4 | tidak boleh
+
+= baju | 1 | baju | Beli baju | Acheter une chemise | Buying a shirt
+@ Dans un magasin de vêtements, Mei Ling aide Daniel. | In a clothes shop, Mei Ling helps Daniel.
+B: Saya mahu beli baju baru. | Je veux acheter une chemise neuve. | I want to buy a new shirt.
+A: Awak suka warna apa? | Tu aimes quelle couleur ? | What colour do you like?
+B: Saya suka warna biru dan hijau. | J'aime le bleu et le vert. | I like blue and green.
+A: Baju biru ini cantik. | Cette chemise bleue est belle. | This blue shirt is beautiful.
+B: Ya, tetapi terlalu kecil. | Oui, mais elle est trop petite. | Yes, but it's too small.
+A: Yang ini? Besar sedikit. | Et celle-ci ? Un peu plus grande. | This one? A bit bigger.
+B: Yang ini baik! Berapa? | Celle-ci va bien ! C'est combien ? | This one is good! How much?
+A: Seratus dua puluh ringgit. | Cent vingt ringgits. | A hundred and twenty ringgit.
+B: Mahal! Yang putih itu? | C'est cher ! Et la blanche, là-bas ? | That's expensive! And that white one?
+A: Tiga puluh ringgit sahaja. | Trente ringgits seulement. | Only thirty ringgit.
+B: Saya beli yang putih! | Je prends la blanche ! | I'll take the white one!
+! yang ini, yang putih | Celui-ci, le blanc | This one, the white one | Yang remplace un nom déjà connu : yang ini (celle-ci), yang putih (la blanche), yang murah (la moins chère). | Yang stands for something already mentioned: yang ini (this one), yang putih (the white one). | 11 | yang putih
+! seratus dua puluh | Former les nombres | Building numbers | Dua puluh (20), dua puluh satu (21), seratus (100), dua ratus (200), seribu (1000) : on empile. | Dua puluh (20), dua puluh satu (21), seratus (100), dua ratus (200), seribu (1000): just stack them. | 8 | Seratus dua puluh
+
+= teksi | 1 | teksi | Naik teksi | Prendre un taxi | Taking a taxi
+@ Aina doit être à l'aéroport avant midi. | Aina has to be at the airport before noon.
+A: Selamat pagi, encik. Saya mahu pergi ke lapangan terbang. | Bonjour, monsieur. Je veux aller à l'aéroport. | Good morning, sir. I want to go to the airport.
+B: Boleh. Cik pergi ke mana? | D'accord. Vous partez où ? | Sure. Where are you flying to?
+A: Saya pergi ke Pulau Pinang, jumpa nenek. | Je vais à Penang, voir ma grand-mère. | I'm going to Penang to see my grandmother.
+B: Kapal terbang pukul berapa? | L'avion est à quelle heure ? | What time is the plane?
+A: Pukul dua belas. Jauh tak? | À midi. C'est loin ? | At twelve. Is it far?
+B: Empat puluh minit. Tetapi hari ini banyak kereta. | Quarante minutes. Mais il y a beaucoup de voitures aujourd'hui. | Forty minutes. But there are many cars today.
+A: Tolong cepat sedikit, encik! | Un peu plus vite, s'il vous plaît, monsieur ! | A little faster please, sir!
+B: Boleh, boleh. Tengok, kita sudah dekat. | D'accord, d'accord. Regardez, on est déjà tout près. | Okay, okay. Look, we're already close.
+A: Terima kasih, encik. Berapa? | Merci, monsieur. C'est combien ? | Thank you, sir. How much?
+B: Enam puluh lima ringgit. Selamat jalan! | Soixante-cinq ringgits. Bon voyage ! | Sixty-five ringgit. Have a good trip!
+! …tak? | Question oui / non | Yes/no question | Ajoutez tak à la fin : jauh tak? (c'est loin ?), sedap tak? (c'est bon ?). Le ton qui monte suffit aussi. | Add tak at the end: jauh tak? (is it far?), sedap tak? (is it good?). A rising tone also works. | 5 | Jauh tak
+! sudah | C'est déjà fait | Already done | Sudah devant le verbe ou l'adjectif : la chose est faite, l'état est atteint. Souvent réduit à dah à l'oral. | Sudah before a verb or adjective: it is done, the state is reached. Often shortened to dah in speech. | 8 | sudah dekat
+
+= sudah-makan | 1 | makan | Sudah makan? | Tu as mangé ? | Have you eaten?
+@ En Malaisie, « tu as mangé ? » vaut presque un bonjour. | In Malaysia, “have you eaten?” is almost a way of saying hello.
+A: Hai Kumar! Sudah makan? | Salut Kumar ! Tu as déjà mangé ? | Hi Kumar! Have you eaten?
+B: Belum. Saya lapar! Awak? | Pas encore. J'ai faim ! Et toi ? | Not yet. I'm hungry! You?
+A: Belum juga. Jom makan! | Moi non plus. Allons manger ! | Me neither. Let's eat!
+B: Kita makan di mana? | On mange où ? | Where shall we eat?
+A: Restoran di depan pejabat. Ayam di sana sedap. | Au restaurant devant le bureau. Le poulet y est bon. | The restaurant in front of the office. The chicken there is tasty.
+B: Saya tidak makan ayam. | Je ne mange pas de poulet. | I don't eat chicken.
+A: Tidak apa, ada sayur dan ikan juga. | Pas grave, il y a aussi des légumes et du poisson. | Never mind, there are vegetables and fish too.
+B: Bagus… mereka buka sekarang? | Super… ils sont ouverts maintenant ? | Great… are they open now?
+A: Buka. Cepat, saya sangat lapar! | Oui. Vite, j'ai très faim ! | Yes. Quick, I'm very hungry!
+! Sudah…? — Sudah. / Belum. | Déjà ? Oui / pas encore | Already? Yes / not yet | On demande avec sudah. On répond sudah (c'est fait) ou belum (pas encore). | Ask with sudah. Answer sudah (done) or belum (not yet). | 1 | Sudah makan
+
+= sekolah | 1 | belajar | Kelas bahasa Melayu | Le cours de malais | The Malay class
+@ Un cours de malais. Le professeur interroge Sofia, qui n'a pas tout suivi. | A Malay class. The teacher questions Sofia, who did not follow everything.
+B: Sila buka buku, semua. | Ouvrez votre livre, tout le monde. | Open your books, everyone.
+A: Maaf cikgu, saya tidak ada buku. | Pardon, monsieur, je n'ai pas de livre. | Sorry, teacher, I don't have a book.
+B: Buku awak di mana? | Où est ton livre ? | Where is your book?
+A: Di rumah, di atas kerusi. | À la maison, sur la chaise. | At home, on the chair.
+B: Baik. Sofia, apa ini dalam bahasa Melayu? | Bon. Sofia, comment on dit ça en malais ? | All right. Sofia, what is this in Malay?
+A: Itu… pintu? | C'est… une porte ? | That's… a door?
+B: Salah. Ini bukan pintu, ini meja. | Faux. Ce n'est pas une porte, c'est une table. | Wrong. This isn't a door, it's a table.
+A: Meja! Saya tahu sekarang. | Une table ! Je le sais, maintenant. | A table! Now I know.
+B: Betul. Tulis dalam buku… ah, awak tidak ada buku. | Exact. Écris-le dans ton livre… ah, tu n'as pas de livre. | Correct. Write it in your book… ah, you have no book.
+A: Saya ada pen, cikgu! | J'ai un stylo, monsieur ! | I have a pen, teacher!
+! bukan / tidak | Deux négations | Two negations | Bukan nie un nom : ini bukan pintu. Tidak nie un verbe ou un adjectif : tidak ada, tidak besar. | Bukan negates a noun: ini bukan pintu. Tidak negates a verb or adjective: tidak ada, tidak besar. | 7 | bukan pintu
+! dalam bahasa Melayu | « En malais » | “In Malay” | Apa ini dalam bahasa Melayu? : la phrase à retenir pour apprendre un mot nouveau partout. | Apa ini dalam bahasa Melayu?: the sentence to remember for learning a new word anywhere. | 5 | dalam bahasa Melayu
+
+= haiwan | 1 | kucing | Kucing dan anjing | Les animaux | Animals
+@ Hana, la petite sœur d'Aina, voudrait un animal. Son père n'est pas convaincu. | Hana, Aina's little sister, would like a pet. Her father is not convinced.
+A: Ayah, saya mahu seekor kucing! | Papa, je veux un chat ! | Dad, I want a cat!
+B: Kita sudah ada dua ekor burung. | On a déjà deux oiseaux. | We already have two birds.
+A: Burung tidak boleh main dengan saya. | Les oiseaux ne peuvent pas jouer avec moi. | Birds can't play with me.
+B: Kucing makan burung, Hana. | Les chats mangent les oiseaux, Hana. | Cats eat birds, Hana.
+A: Anjing? | Un chien ? | A dog?
+B: Anjing terlalu besar untuk rumah ini. | Un chien, c'est trop grand pour cette maison. | A dog is too big for this house.
+A: Ikan? | Un poisson ? | A fish?
+B: Ikan boleh. Ikan kecil dan baik. | Un poisson, d'accord. C'est petit et gentil. | A fish is okay. Fish are small and nice.
+A: Saya mahu sepuluh ekor ikan! | Je veux dix poissons ! | I want ten fish!
+! seekor, dua ekor | Compter les animaux | Counting animals | Ekor veut dire « queue ». On compte les animaux par queues : dua ekor burung, seekor kucing. | Ekor means “tail”. Animals are counted by the tail: dua ekor burung, seekor kucing. | 2 | dua ekor burung
+! dengan | Avec | With | Dengan saya : avec moi. Pas de forme spéciale pour « moi, toi, lui » : c'est toujours saya, awak, dia. | Dengan saya: with me. No special form for “me, you, him”: always saya, awak, dia. | 3 | dengan saya
+
+= kerja | 1 | kerja | Awak kerja di mana? | Le travail | Work
+@ Dans le train, deux inconnus engagent la conversation. | On the train, two strangers start talking.
+A: Encik kerja di Kuala Lumpur? | Vous travaillez à Kuala Lumpur, monsieur ? | Do you work in Kuala Lumpur, sir?
+B: Ya, saya kerja di hospital besar. Cik? | Oui, je travaille dans un grand hôpital. Et vous ? | Yes, I work in a big hospital. And you?
+A: Saya kerja di hotel. Saya suka kerja dengan orang. | Je travaille dans un hôtel. J'aime travailler avec les gens. | I work in a hotel. I like working with people.
+B: Cik tinggal di bandar juga? | Vous habitez aussi en ville ? | Do you live in the city too?
+A: Tidak, saya tinggal di kampung. Rumah di sana murah! | Non, j'habite dans un village. Les maisons y sont bon marché ! | No, I live in a village. Houses there are cheap!
+B: Kampung cik jauh? | Votre village est loin ? | Is your village far?
+A: Satu jam dengan kereta api. | Une heure de train. | One hour by train.
+B: Satu jam! Cik buat apa dalam kereta api? | Une heure ! Vous faites quoi dans le train ? | One hour! What do you do on the train?
+A: Saya baca, dengar… dan cakap dengan orang. | Je lis, j'écoute… et je parle avec les gens. | I read, listen… and talk to people.
+! satu jam / pukul satu | Durée ou heure ? | Duration or clock time? | Satu jam : pendant une heure. Pukul satu : à une heure. | Satu jam: for one hour. Pukul satu: at one o'clock. | 7 | Satu jam
+! dengan kereta api | En train | By train | Dengan indique aussi le moyen : dengan bas, dengan kereta, dengan pen. | Dengan also gives the means: dengan bas, dengan kereta, dengan pen. | 7 | dengan kereta api
+
+= hilang | 1 | kunci | Di mana kunci saya? | Où sont mes clés ? | Where are my keys?
+@ Farid est en retard et ne trouve plus ses clés. Sa mère garde son calme. | Farid is late and can't find his keys. His mother stays calm.
+B: Ibu, di mana kunci saya? | Maman, où sont mes clés ? | Mum, where are my keys?
+A: Ibu tidak tahu. Cari di dalam beg. | Je ne sais pas. Cherche dans ton sac. | I don't know. Look in your bag.
+B: Tidak ada! Di bawah meja juga tidak ada. | Elles n'y sont pas ! Sous la table non plus. | Not there! Not under the table either.
+A: Semalam awak pergi ke mana? | Hier, tu es allé où ? | Where did you go yesterday?
+B: Ke pejabat, dan pulang… balik pukul lapan. | Au bureau, et je suis rentré à huit heures. | To the office, and I came home at eight.
+A: Kasut awak di mana? | Où sont tes chaussures ? | Where are your shoes?
+B: Di depan pintu. Kenapa? | Devant la porte. Pourquoi ? | In front of the door. Why?
+A: Tengok dalam kasut. | Regarde dans tes chaussures. | Look in your shoes.
+B: Ada! Kenapa kunci saya dalam kasut? | Elles y sont ! Pourquoi mes clés sont dans ma chaussure ? | They're here! Why are my keys in my shoe?
+A: Kerana kucing suka main, sayang. | Parce que le chat aime jouer, mon chéri. | Because the cat likes to play, dear.
+! Ibu tidak tahu | Parler de soi par son rôle | Using your role for “I” | Une mère dit ibu au lieu de saya quand elle parle à son enfant. On fait pareil avec cikgu, abang, kakak. | A mother says ibu instead of saya when talking to her child. The same goes for cikgu, abang, kakak. | 2 | Ibu tidak tahu
+! Kenapa…? Kerana… | Pourquoi ? Parce que | Why? Because | Kenapa ouvre la question, kerana la réponse. À l'oral, sebab remplace souvent kerana. | Kenapa opens the question, kerana the answer. In speech, sebab often replaces kerana. | 10 | Kerana
+
+= hobi | 1 | main | Awak suka buat apa? | Ce que j'aime faire | What I like to do
+@ Aina et Daniel parlent de leur temps libre. | Aina and Daniel talk about their free time.
+A: Hari Ahad awak suka buat apa? | Le dimanche, qu'est-ce que tu aimes faire ? | What do you like to do on Sundays?
+B: Saya suka jalan di bandar. Awak? | J'aime marcher en ville. Et toi ? | I like walking in the city. And you?
+A: Saya suka masak dengan ibu saya. | J'aime cuisiner avec ma mère. | I like cooking with my mother.
+B: Awak masak apa? | Tu cuisines quoi ? | What do you cook?
+A: Ikan, sayur, nasi lemak… Awak boleh masak? | Du poisson, des légumes, du nasi lemak… Tu sais cuisiner ? | Fish, vegetables, nasi lemak… Can you cook?
+B: Saya boleh masak telur! | Je sais cuire un œuf ! | I can cook an egg!
+A: Telur sahaja? | Un œuf, c'est tout ? | Only an egg?
+B: Telur dan air panas. | Un œuf et de l'eau chaude. | An egg and hot water.
+A: Datang ke rumah saya hari Ahad. Kita masak sama-sama. | Viens chez moi dimanche. On cuisinera ensemble. | Come to my house on Sunday. We'll cook together.
+! suka + verbe | Aimer faire | To like doing | Le deuxième verbe suit directement : suka masak, mahu makan, boleh baca. Rien entre les deux. | The second verb follows directly: suka masak, mahu makan, boleh baca. Nothing in between. | 3 | suka masak
+
+= selamat-jalan | 1 | selamat jalan | Jumpa lagi | Se dire au revoir | Saying goodbye
+@ Fin du mois : Daniel rentre en France. Aina l'accompagne à la gare. | End of the month: Daniel is going back to France. Aina goes with him to the station.
+A: Awak ada tiket? | Tu as ton billet ? | Do you have your ticket?
+B: Ada, dalam beg. Kereta api pukul empat. | Oui, dans mon sac. Le train est à quatre heures. | Yes, in my bag. The train is at four.
+A: Awak akan datang lagi? | Tu reviendras ? | Will you come again?
+B: Ya, tahun depan. Saya mahu belajar lagi. | Oui, l'année prochaine. Je veux encore apprendre. | Yes, next year. I want to learn more.
+A: Bahasa Melayu awak sudah baik! | Ton malais est déjà bon ! | Your Malay is already good!
+B: Belum, belum. Sedikit-sedikit. | Pas encore, pas encore. Petit à petit. | Not yet, not yet. Little by little.
+A: Ini untuk awak. Kopi dari kampung saya. | C'est pour toi. Du café de mon village. | This is for you. Coffee from my village.
+B: Terima kasih, Aina! Selamat tinggal. | Merci, Aina ! Au revoir. | Thank you, Aina! Goodbye.
+A: Selamat jalan, Daniel. Jumpa lagi! | Au revoir, Daniel. À bientôt ! | Goodbye, Daniel. See you again!
+! selamat tinggal / selamat jalan | Qui part, qui reste | Who leaves, who stays | Celui qui part dit selamat tinggal (« reste en paix »). Celui qui reste répond selamat jalan (« bonne route »). | The one leaving says selamat tinggal (“stay safe”). The one staying answers selamat jalan (“safe journey”). | 9 | Selamat jalan
+! akan | Le futur | The future | Akan devant le verbe annonce l'avenir. Il est facultatif si un mot de temps suffit : tahun depan, esok, nanti. | Akan before the verb points to the future. It is optional when a time word is enough: tahun depan, esok, nanti. | 3 | akan datang
+
+= pasar-malam | 2 | pasar malam | Di pasar malam | Le marché de nuit | The night market
+@ Un an plus tard, Daniel est de retour. Mei Ling l'emmène au marché de nuit. | A year later, Daniel is back. Mei Ling takes him to the night market.
+A: Pasar malam ini paling besar di sini. | Ce marché de nuit est le plus grand du coin. | This night market is the biggest around here.
+B: Wah, ramai orang! Bau apa ini? | Oh, que de monde ! C'est quoi, cette odeur ? | Wow, so many people! What's that smell?
+A: Itu bau durian. Awak pernah makan durian? | C'est l'odeur du durian. Tu as déjà mangé du durian ? | That's the smell of durian. Have you ever eaten durian?
+B: Belum pernah. Rasa dia macam mana? | Jamais. Ça a quel goût ? | Never. What does it taste like?
+A: Manis dan lemak. Cuba sebiji! | Sucré et crémeux. Goûte-en un ! | Sweet and creamy. Try one!
+B: Mungkin nanti… Ada nanas atau mangga? | Peut-être plus tard… Il y a de l'ananas ou de la mangue ? | Maybe later… Is there pineapple or mango?
+A: Ada. Nanas lebih murah daripada mangga. | Oui. L'ananas est moins cher que la mangue. | Yes. Pineapple is cheaper than mango.
+B: Saya mahu nanas, betik dan kuih itu. | Je veux de l'ananas, de la papaye et ce petit gâteau. | I want pineapple, papaya and that cake.
+A: Makan di sini atau bungkus? | Sur place ou à emporter ? | Eat here or take away?
+B: Bungkus. Perut saya sudah penuh! | À emporter. J'ai déjà le ventre plein ! | Take away. My stomach is already full!
+! lebih… daripada | Plus… que | More… than | Lebih + adjectif + daripada : nanas lebih murah daripada mangga. | Lebih + adjective + daripada: nanas lebih murah daripada mangga. | 7 | lebih murah daripada
+! paling + adjectif | Le plus | The most | Paling besar : le plus grand. À l'écrit, on trouve aussi ter- : terbesar. | Paling besar: the biggest. In writing you will also see ter-: terbesar. | 1 | paling besar
+! pernah | L'expérience vécue | Past experience | Awak pernah makan durian? : as-tu déjà, une fois dans ta vie, mangé du durian ? Réponse : pernah, ou belum pernah. | Awak pernah makan durian?: have you ever eaten durian? Answer: pernah, or belum pernah. | 3 | pernah makan
+
+= kad-lrt | 2 | LRT | Naik LRT | Prendre le métro | Taking the LRT
+@ Daniel est perdu dans une station de Kuala Lumpur. Il demande à une voyageuse. | Daniel is lost in a Kuala Lumpur station. He asks a passenger.
+B: Maaf kak, macam mana mahu pergi ke KLCC? | Excusez-moi, comment aller à KLCC ? | Excuse me, how do I get to KLCC?
+A: Naik LRT dari sini, kemudian turun selepas lima stesen. | Prenez le LRT ici, puis descendez au bout de cinq stations. | Take the LRT from here, then get off after five stations.
+B: Saya perlu tukar kereta api? | Il faut que je change de train ? | Do I need to change trains?
+A: Tidak perlu. Terus sahaja. | Pas besoin. C'est direct. | No need. It's direct.
+B: Di mana saya boleh beli tiket? | Où est-ce que je peux acheter un billet ? | Where can I buy a ticket?
+A: Di sana, antara bank dan kedai kopi. | Là-bas, entre la banque et le café. | Over there, between the bank and the coffee shop.
+B: Selepas keluar dari stesen, belok ke mana? | En sortant de la station, je tourne où ? | After leaving the station, which way do I turn?
+A: Jalan terus sampai lampu isyarat, kemudian belok kiri. | Allez tout droit jusqu'au feu, puis tournez à gauche. | Go straight until the traffic light, then turn left.
+B: Boleh tunjuk pada peta? | Vous pouvez me le montrer sur le plan ? | Can you show me on the map?
+A: Boleh. KLCC di seberang taman ini. | Oui. KLCC est en face de ce parc. | Sure. KLCC is across from this park.
+! kemudian, selepas, sebelum | Mettre dans l'ordre | Putting things in order | Kemudian : ensuite. Selepas : après. Sebelum : avant. Selepas keluar : après être sorti, sans rien ajouter au verbe. | Kemudian: then. Selepas: after. Sebelum: before. Selepas keluar: after leaving, with nothing added to the verb. | 2 | kemudian turun
+! perlu / tidak perlu | Avoir besoin de | To need to | Perlu + verbe : il faut. Tidak perlu : pas besoin. Mesti est plus fort : c'est obligatoire. | Perlu + verb: need to. Tidak perlu: no need. Mesti is stronger: it is compulsory. | 4 | Tidak perlu
+
+= hari-jadi | 2 | hadiah | Selamat hari jadi! | L'anniversaire | The birthday
+@ Hana fête ses huit ans. Farid arrive avec un paquet. | Hana is turning eight. Farid arrives with a parcel.
+B: Selamat hari jadi, Hana! Umur Hana berapa sekarang? | Joyeux anniversaire, Hana ! Tu as quel âge, maintenant ? | Happy birthday, Hana! How old are you now?
+A: Lapan tahun! Abang bawa hadiah? | Huit ans ! Tu as apporté un cadeau ? | Eight! Did you bring a present?
+B: Mungkin. Cuba teka, apa dalam beg ini? | Peut-être. Devine : qu'y a-t-il dans ce sac ? | Maybe. Guess what's in this bag.
+A: Bola? | Un ballon ? | A ball?
+B: Bukan. Benda ini suka angin. | Non. Cette chose aime le vent. | No. This thing likes the wind.
+A: Layang-layang! Terima kasih, abang! | Un cerf-volant ! Merci ! | A kite! Thank you!
+B: Sama-sama. Kek sudah siap? | De rien. Le gâteau est prêt ? | You're welcome. Is the cake ready?
+A: Sudah, ibu buat sendiri. Kita mesti menyanyi dahulu! | Oui, maman l'a fait elle-même. Il faut d'abord chanter ! | Yes, Mum made it herself. We must sing first!
+B: Suara abang tidak sedap… | Je ne chante pas très bien… | My voice isn't very nice…
+A: Tidak apa, semua orang akan ketawa. | Ce n'est pas grave, tout le monde rira. | Never mind, everyone will laugh.
+! umur… berapa? | Demander l'âge | Asking someone's age | Umur awak berapa? Réponse : lapan tahun, ou saya berumur lapan tahun (ber- : avoir). | Umur awak berapa? Answer: lapan tahun, or saya berumur lapan tahun (ber-: to have). | 1 | Umur Hana berapa
+! meN- + verbe | Le verbe « habillé » | The “dressed” verb | Nyanyi devient menyanyi, tulis menulis, baca membaca. Le préfixe meN- marque une action faite par le sujet. À l'oral, on l'enlève souvent. | Nyanyi becomes menyanyi, tulis menulis, baca membaca. The prefix meN- marks an action done by the subject. Speech often drops it. | 8 | menyanyi
+
+= demam | 2 | demam | Saya demam | La fièvre | A fever
+@ Kumar appelle le travail : il ne viendra pas. Sa cheffe s'inquiète. | Kumar calls work: he won't be coming in. His boss is concerned.
+B: Selamat pagi, puan. Saya tidak boleh datang hari ini. | Bonjour, madame. Je ne peux pas venir aujourd'hui. | Good morning, ma'am. I can't come in today.
+A: Kenapa, Kumar? Awak tidak sihat? | Pourquoi, Kumar ? Vous n'êtes pas en forme ? | Why, Kumar? Aren't you well?
+B: Saya demam sejak malam tadi. Kepala saya juga sakit. | J'ai de la fièvre depuis hier soir. J'ai aussi mal à la tête. | I've had a fever since last night. My head hurts too.
+A: Sudah pergi ke klinik? | Vous êtes allé chez le médecin ? | Have you been to the clinic?
+B: Belum. Saya akan pergi selepas ini. | Pas encore. J'y vais juste après. | Not yet. I'll go right after this.
+A: Jangan lupa makan ubat dan minum banyak air. | N'oubliez pas de prendre vos médicaments et de boire beaucoup d'eau. | Don't forget to take your medicine and drink plenty of water.
+B: Baik, puan. Mungkin esok saya sudah sihat. | Bien, madame. Demain, j'irai peut-être mieux. | Yes, ma'am. Maybe I'll be well tomorrow.
+A: Jangan risau. Kalau masih demam, rehat dahulu. | Ne vous inquiétez pas. Si vous avez encore de la fièvre, reposez-vous d'abord. | Don't worry. If you still have a fever, rest first.
+B: Terima kasih, puan. | Merci, madame. | Thank you, ma'am.
+! Kalau… | Si | If | Kalau ouvre la condition ; la suite n'a besoin d'aucun mot de liaison : kalau hujan, saya tidak datang. | Kalau opens the condition; the rest needs no linking word: kalau hujan, saya tidak datang. | 8 | Kalau masih demam
+! makan ubat | « Manger » un médicament | “Eating” medicine | On ne « prend » pas un médicament, on le mange : makan ubat, même s'il est liquide. | You don't “take” medicine, you eat it: makan ubat. | 6 | makan ubat
+
+= di-restoran | 2 | menu | Pesan makanan | Au restaurant | At the restaurant
+@ Aina invite Daniel à dîner : à lui de choisir. | Dinner out: Aina is treating, Daniel chooses.
+A: Ini menu. Pilih apa yang awak suka. | Voici la carte. Choisis ce qui te plaît. | Here's the menu. Choose whatever you like.
+B: Susah! Semua nampak sedap. | C'est difficile ! Tout a l'air bon. | It's hard! Everything looks good.
+A: Awak boleh makan daging? | Tu peux manger de la viande ? | Can you eat meat?
+B: Boleh, tetapi jangan terlalu pedas. | Oui, mais pas trop épicé. | Yes, but not too spicy.
+A: Kalau begitu, saya pesan ayam dan ikan masam manis. | Alors je commande du poulet et du poisson aigre-doux. | Then I'll order chicken and sweet and sour fish.
+B: Saya mahu teh ais, kurang gula. | Je veux un thé glacé, avec peu de sucre. | I'd like an iced tea, less sugar.
+A: Orang sini makan dengan tangan. Awak mahu cuba? | Ici, on mange avec la main. Tu veux essayer ? | People here eat with their hand. Do you want to try?
+B: Mahu! Tangan kanan, betul? | Oui ! La main droite, c'est ça ? | Yes! The right hand, correct?
+A: Betul. Sudu dan garfu pun ada. | Exact. Il y a aussi une cuillère et une fourchette. | Correct. There's a spoon and a fork too.
+B: Saya sudah kenyang! Terima kasih, Aina. | Je n'ai plus faim ! Merci, Aina. | I'm full! Thank you, Aina.
+! apa yang… | Ce que… | What / whatever | Apa yang awak suka : ce que tu aimes. Yang relie la chose à ce qu'on en dit. | Apa yang awak suka: what you like. Yang links the thing to what is said about it. | 1 | apa yang awak suka
+! masam manis | Coller deux mots | Putting two words together | Deux mots côte à côte en font un nouveau : masam manis (aigre-doux), teh ais (thé glacé), hari jadi (jour + naître). | Two words side by side make a new one: masam manis (sweet and sour), teh ais (iced tea), hari jadi (birthday). | 5 | masam manis
+
+= percutian | 2 | pantai | Bercuti ke pantai | Les vacances | The holiday
+@ Mei Ling rentre de Langkawi. Farid veut tout savoir. | Mei Ling is back from Langkawi. Farid wants to know everything.
+B: Awak baru balik bercuti? Kulit awak gelap! | Tu rentres de vacances ? Tu as bronzé ! | Are you just back from holiday? You're tanned!
+A: Ya, saya melawat Langkawi dengan keluarga. | Oui, j'ai visité Langkawi en famille. | Yes, I visited Langkawi with my family.
+B: Seronok? | C'était bien ? | Was it fun?
+A: Seronok sangat! Pantai bersih, langit biru. | Super ! La plage était propre, le ciel bleu. | So much fun! The beach was clean, the sky was blue.
+B: Awak berenang setiap hari? | Tu as nagé tous les jours ? | Did you swim every day?
+A: Setiap pagi. Petang kami naik bot ke pulau lain. | Chaque matin. L'après-midi, on prenait le bateau vers d'autres îles. | Every morning. In the afternoon we took a boat to other islands.
+B: Ada masalah? | Il y a eu des problèmes ? | Any problems?
+A: Seekor monyet ambil topi ayah saya! | Un singe a pris le chapeau de mon père ! | A monkey took my father's hat!
+B: Monyet itu lari? | Et il s'est enfui ? | Did the monkey run away?
+A: Ya, naik pokok. Dia nampak lebih kacak daripada ayah! | Oui, dans un arbre. Il était plus beau que mon père avec ! | Yes, up a tree. It looked better in it than Dad!
+! ber- + mot | Avoir, faire, être dans l'action | To have, to do | Ber- s'ajoute au début : bercuti (être en vacances), berenang (nager), berumur (avoir un âge), berjalan (marcher). | Ber- is added at the front: bercuti (to be on holiday), berenang (to swim), berumur (to be aged), berjalan (to walk). | 5 | berenang
+! baru + verbe | Venir de | To have just | Baru devant un verbe : c'est tout récent. Baru balik, je viens de rentrer. | Baru before a verb: it has just happened. Baru balik, just got back. | 1 | baru balik
+
+= rumah-kotor | 2 | bersih | Membersihkan rumah | Le grand ménage | Cleaning the house
+@ Les invités arrivent dans une heure. L'appartement est dans un état… | Guests are arriving in an hour. The flat is a mess…
+A: Amir! Tetamu sampai pukul lapan. Rumah kita kotor! | Amir ! Les invités arrivent à huit heures. Notre maison est sale ! | Amir! The guests arrive at eight. Our house is dirty!
+B: Jangan marah. Saya cuci pinggan sekarang. | Ne te fâche pas. Je lave les assiettes maintenant. | Don't get angry. I'll wash the plates now.
+A: Baik. Saya bersihkan dapur dan bilik. | Bon. Moi, je nettoie la cuisine et la chambre. | Good. I'll clean the kitchen and the bedroom.
+B: Baju ini letak di mana? | Je mets ces vêtements où ? | Where do I put these clothes?
+A: Di atas katil. Tolong buka tingkap juga. | Sur le lit. Ouvre aussi la fenêtre, s'il te plaît. | On the bed. Please open the window too.
+B: Ada surat lama di bawah televisyen. | Il y a une vieille lettre sous la télévision. | There's an old letter under the television.
+A: Surat dari siapa? | Une lettre de qui ? | A letter from whom?
+B: Dari awak! Sebelum kita berkahwin. | De toi ! D'avant notre mariage. | From you! From before we got married.
+A: Jangan baca sekarang… eh, baca kuat sikit! | Ne la lis pas maintenant… bon, lis un peu plus fort ! | Don't read it now… oh, read it a bit louder!
+! -kan | Rendre… | To make… | Bersih : propre. Bersihkan : rendre propre, nettoyer. Le suffixe -kan fait de l'état une action. | Bersih: clean. Bersihkan: to make clean. The suffix -kan turns a state into an action. | 3 | bersihkan
+! kuat sikit | Un peu plus | A bit more | Adjectif + sikit (ou sedikit) : perlahan sikit, cepat sikit, murah sikit. | Adjective + sikit (or sedikit): perlahan sikit, cepat sikit, murah sikit. | 9 | kuat sikit
+
+= peperiksaan | 2 | peperiksaan | Sebelum peperiksaan | Avant l'examen | Before the exam
+@ La veille de l'examen, Sofia panique un peu. | The day before the exam, Sofia is panicking a little.
+A: Peperiksaan esok! Saya takut. | L'examen, c'est demain ! J'ai peur. | The exam is tomorrow! I'm scared.
+B: Jangan takut. Awak rajin, awak mesti boleh. | N'aie pas peur. Tu es travailleuse, tu vas y arriver. | Don't be scared. You're hard-working, you'll make it.
+A: Saya selalu lupa perkataan baru. | J'oublie toujours les mots nouveaux. | I always forget new words.
+B: Cuba tulis setiap perkataan tiga kali. | Essaie d'écrire chaque mot trois fois. | Try writing each word three times.
+A: Soalan semalam susah tak? | Les questions d'hier étaient difficiles ? | Were yesterday's questions hard?
+B: Ada yang mudah, ada yang susah. | Certaines faciles, d'autres difficiles. | Some easy, some hard.
+A: Boleh guna kamus? | On peut utiliser un dictionnaire ? | Can we use a dictionary?
+B: Tidak boleh. Ingat, jawab soalan mudah dahulu. | Non. Souviens-toi : réponds d'abord aux questions faciles. | No. Remember, answer the easy questions first.
+A: Awak pandai mengajar! | Tu es un bon prof ! | You're good at teaching!
+B: Saya cuma malas belajar sendiri. | C'est juste que je suis trop paresseux pour réviser seul. | I'm just too lazy to study alone.
+! ada yang… ada yang… | Certains… d'autres… | Some… others… | Ada yang mudah, ada yang susah : il y en a de faciles, il y en a de difficiles. | Ada yang mudah, ada yang susah: some are easy, some are hard. | 6 | ada yang susah
+! pandai + verbe | Être doué pour | To be good at | Pandai mengajar, pandai masak, pandai berenang : on sait bien le faire. | Pandai mengajar, pandai masak, pandai berenang: you do it well. | 9 | pandai mengajar
+
+= jiran | 2 | jiran | Jiran baru | Les voisins | The neighbours
+@ Quelqu'un frappe à la porte avec un plat dans les mains. | Someone knocks at the door, carrying a dish.
+B: Hai, saya Amir. Kami jiran baru, rumah sebelah. | Bonjour, je suis Amir. Nous sommes les nouveaux voisins d'à côté. | Hi, I'm Amir. We're the new neighbours, next door.
+A: Oh, selamat datang! Sila masuk. | Oh, bienvenue ! Entrez, je vous en prie. | Oh, welcome! Please come in.
+B: Terima kasih. Isteri saya buat kuih untuk puan. | Merci. Ma femme a préparé des gâteaux pour vous. | Thank you. My wife made some cakes for you.
+A: Baik sungguh! Encik ada anak? | C'est si gentil ! Vous avez des enfants ? | How kind! Do you have children?
+B: Ada, seorang bayi. Kadang-kadang dia menangis malam-malam. | Oui, un bébé. Parfois, il pleure la nuit. | Yes, a baby. Sometimes it cries at night.
+A: Tidak apa, saya jarang dengar. Telinga saya sudah tua! | Pas de souci, j'entends rarement. Mes oreilles sont vieilles ! | No worries, I rarely hear. My ears are old!
+B: Kalau puan perlu apa-apa, panggil sahaja kami. | Si vous avez besoin de quoi que ce soit, appelez-nous. | If you need anything, just call us.
+A: Terima kasih. Hari Sabtu saya jemput keluarga encik makan di sini. | Merci. Samedi, j'invite votre famille à manger ici. | Thank you. On Saturday I invite your family to eat here.
+B: Kami pasti datang! | Nous viendrons, c'est sûr ! | We'll certainly come!
+! apa-apa | N'importe quoi, quelque chose | Anything | Un mot interrogatif redoublé devient indéfini : apa-apa (quoi que ce soit), siapa-siapa (n'importe qui), bila-bila (n'importe quand). | A doubled question word becomes indefinite: apa-apa (anything), siapa-siapa (anyone), bila-bila (any time). | 7 | apa-apa
+! kami, pas kita | Nous, sans vous | We, not you | Amir parle de sa famille à la voisine : elle n'en fait pas partie, il dit donc kami. | Amir is talking about his family to the neighbour: she is not part of it, so he says kami. | 9 | Kami
+
+= tawar | 2 | diskaun | Harga pelancong | Négocier | Bargaining
+@ Daniel veut un cerf-volant. La vendeuse l'a pris pour un touriste. | Daniel wants a kite. The seller took him for a tourist.
+B: Kak, berapa harga layang-layang ini? | Bonjour, combien coûte ce cerf-volant ? | Hello, how much is this kite?
+A: Yang besar lapan puluh ringgit. | Le grand est à quatre-vingts ringgits. | The big one is eighty ringgit.
+B: Lapan puluh! Itu harga pelancong, kak. | Quatre-vingts ! C'est un prix pour touristes, ça. | Eighty! That's a tourist price.
+A: Eh, encik pandai cakap Melayu! | Oh, vous parlez bien malais ! | Oh, you speak good Malay!
+B: Sikit-sikit. Boleh bagi diskaun? | Un petit peu. Vous pouvez me faire une réduction ? | A little. Can you give me a discount?
+A: Untuk encik, lima puluh. | Pour vous, cinquante. | For you, fifty.
+B: Kalau beli dua? | Et si j'en prends deux ? | What if I buy two?
+A: Dua, sembilan puluh. Harga paling murah! | Deux, quatre-vingt-dix. Le prix le plus bas ! | Two for ninety. The cheapest price!
+B: Baik. Alamak, dompet saya di hotel! | D'accord. Zut, mon portefeuille est à l'hôtel ! | All right. Oh no, my wallet is at the hotel!
+A: Tidak apa, encik boleh bayar dengan telefon. | Pas grave, vous pouvez payer avec votre téléphone. | No problem, you can pay with your phone.
+! pandai cakap Melayu | Recevoir un compliment | Taking a compliment | On vous le dira souvent. Réponse modeste : sikit-sikit (un petit peu), ou masih belajar (j'apprends encore). | You will hear it often. A modest answer: sikit-sikit (a little), or masih belajar (still learning). | 5 | Sikit-sikit
+! yang besar | Le grand (parmi d'autres) | The big one | Yang + adjectif choisit dans un groupe : yang besar, yang kecil, yang paling murah. | Yang + adjective picks one out of a group: yang besar, yang kecil, yang paling murah. | 2 | Yang besar
+
+= cerita-dahulu | 2 | dahulu | Semasa nenek muda | Quand grand-mère était jeune | When grandma was young
+@ Un soir de pluie, Farid écoute sa grand-mère. | On a rainy evening, Farid listens to his grandmother.
+B: Nenek, dahulu kampung ini macam mana? | Grand-mère, il était comment, ce village, autrefois ? | Grandma, what was this village like in the old days?
+A: Dahulu tidak ada lampu. Malam sangat gelap. | Autrefois, il n'y avait pas de lumière. La nuit était très noire. | There were no lights back then. Nights were very dark.
+B: Nenek tidak takut? | Tu n'avais pas peur ? | Weren't you scared?
+A: Takut juga, kerana ada harimau dalam hutan. | Si, un peu, parce qu'il y avait un tigre dans la forêt. | A little, because there was a tiger in the forest.
+B: Harimau! Nenek pernah jumpa? | Un tigre ! Tu en as déjà rencontré un ? | A tiger! Did you ever meet it?
+A: Sekali sahaja, dekat sungai. Nenek lari cepat sekali! | Une seule fois, près de la rivière. J'ai couru très vite ! | Only once, near the river. I ran very fast!
+B: Kemudian? | Et ensuite ? | And then?
+A: Nenek jatuh, dan datuk kamu menolong nenek. | Je suis tombée, et ton grand-père m'a aidée. | I fell, and your grandfather helped me.
+B: Jadi harimau itu yang kenalkan nenek dengan datuk! | Alors c'est ce tigre qui t'a présenté grand-père ! | So it was the tiger that introduced you to grandpa!
+A: Ya, datuk masih takut sampai sekarang… dengan nenek! | Oui, et grand-père a encore peur aujourd'hui… de moi ! | Yes, and grandpa is still afraid to this day… of me!
+! dahulu | Autrefois / d'abord | In the past / first | En début de phrase : autrefois. Après un verbe : d'abord (makan dahulu, mangeons d'abord). À l'oral : dulu. | At the start: in the past. After a verb: first (makan dahulu, eat first). In speech: dulu. | 2 | Dahulu
+! tolong → menolong | Quand la lettre disparaît | The letter that disappears | Devant t, p, k et s, meN- avale la première lettre : tolong → menolong, pakai → memakai, sapu → menyapu. | Before t, p, k and s, meN- swallows the first letter: tolong → menolong, pakai → memakai, sapu → menyapu. | 8 | menolong
+
+= jemputan | 2 | jemput | Rumah terbuka | La fête de l'Aïd | Open house for Eid
+@ Pour l'Aïd, les familles malaises ouvrent leur porte à tout le monde. | For Eid, Malay families open their doors to everyone.
+A: Selamat Hari Raya! Jemput masuk, Daniel. | Bonne fête de l'Aïd ! Entre, Daniel. | Happy Eid! Come in, Daniel.
+B: Selamat Hari Raya, Aina. Cantik rumah awak! | Bonne fête, Aina. Ta maison est belle ! | Happy Eid, Aina. Your house is beautiful!
+A: Terima kasih. Kasut letak di luar, ya. | Merci. Laisse tes chaussures dehors, d'accord ? | Thank you. Leave your shoes outside, okay?
+B: Baik. Ramai tetamu! Awak kenal semua orang? | D'accord. Que d'invités ! Tu connais tout le monde ? | Sure. So many guests! Do you know everyone?
+A: Hampir semua. Yang itu jiran saya, yang ini kawan ayah. | Presque. Celui-là, c'est mon voisin, celui-ci, un ami de mon père. | Almost. That one is my neighbour, this one is my father's friend.
+B: Apa yang saya perlu cakap kepada ibu awak? | Qu'est-ce que je dois dire à ta mère ? | What should I say to your mother?
+A: Cakap sahaja «maaf zahir dan batin». Kemudian, makan! | Dis juste « pardon pour tout ». Ensuite, mange ! | Just say “forgive me for everything”. Then eat!
+B: Itu yang paling penting? | C'est le plus important ? | Is that the most important part?
+A: Betul. Kalau awak tidak makan, ibu sedih. | Exact. Si tu ne manges pas, maman est triste. | Right. If you don't eat, Mum will be sad.
+B: Saya tidak mahu ibu awak sedih. Mana pinggan? | Je ne veux pas que ta mère soit triste. Où sont les assiettes ? | I don't want your mother to be sad. Where are the plates?
+! Jemput + verbe | Inviter avec chaleur | A warm invitation | Comme sila, en plus chaleureux : jemput masuk, jemput makan. Jemput veut aussi dire « inviter ». | Like sila, but warmer: jemput masuk, jemput makan. Jemput also means “to invite”. | 1 | Jemput masuk
+! maaf zahir dan batin | La formule de l'Aïd | The Eid phrase | Mot à mot « pardon, extérieur et intérieur » : on se demande pardon pour les torts de l'année, visibles ou non. | Word for word “sorry, outside and inside”: people ask forgiveness for the wrongs of the year, visible or not. | 7 | maaf zahir dan batin

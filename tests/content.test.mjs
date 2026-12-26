@@ -1,0 +1,74 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+import { createRequire } from 'node:module';
+import { ROOT, syllables, pronounce, affix } from '../scripts/lib.mjs';
+import { check } from '../scripts/check.mjs';
+import { buildData } from '../scripts/data.mjs';
+
+const require = createRequire(import.meta.url), data = buildData(), at = f => path.join(ROOT, f);
+
+test('sources : aucun mot inconnu ni hors niveau, chaque mot a son exemple', () => {
+  const { errors, unused } = check();
+  assert.deepEqual(errors, []);
+  assert.deepEqual(unused, []);
+});
+test('syllabes', () => {
+  for (const [w, s] of [['makan', 'ma-kan'], ['bunga', 'bu-nga'], ['tinggal', 'ting-gal'], ['pulau', 'pu-lau'], ['banyak', 'ba-nyak'], ['air', 'a-ir']]) assert.equal(syllables(w).join('-'), s);
+});
+test('prononciation : « e » muet, « é » ouvert, « a » final affaibli', () => {
+  assert.equal(pronounce('empat', {}), 'əm·pat');
+  assert.equal(pronounce('saya', {}), 'sa·yə');
+  assert.equal(data.byId.get('meja').say, 'mé·jə');
+});
+test('affixes', () => {
+  assert.equal(affix('tulis', 'menulis'), 'meN- + tulis');
+  assert.equal(affix('bersih', 'membersihkan'), 'meN- + bersih + -kan');
+  assert.equal(affix('cawan', 'secawan'), 'se- + cawan');
+  assert.equal(affix('tidak', 'tak'), null);
+});
+test('chaque image existe, et chaque animation se dessine sans erreur à plusieurs instants', () => {
+  const Scenes = require('../scenes.js');
+  require('../scenes-my.js');
+  const ctx = new Proxy({}, { get: (o, k) => (k in o ? o[k] : k === 'measureText' ? () => ({ width: 10 }) : k === 'canvas' ? { width: 200, height: 200 } : () => ({ addColorStop() {} })), set: (o, k, v) => { o[k] = v; return true; } });
+  globalThis.Path2D ??= class { constructor() { return new Proxy({}, { get: () => () => {} }); } };
+  for (const w of data.words.filter(x => x.pic)) {
+    if (w.pic.img) { assert.ok(fs.existsSync(at(`assets/img/${w.id}.webp`)), w.ms); continue; }
+    assert.ok(Scenes.has(w.pic.k), `${w.ms} : ${w.pic.k}`);
+    for (const s of [0, 1.4, 3.7]) Scenes.draw(ctx, w.pic.k, s, 200);
+  }
+});
+test('aucun caractère chinois ne reste dans un dessin employé', () => {
+  const src = fs.readFileSync(at('scenes.js'), 'utf8');
+  for (const w of data.words.filter(x => x.pic && !x.pic.img)) {
+    const i = src.indexOf(`'${w.pic.k}': () =>`);
+    if (i >= 0) assert.doesNotMatch(src.slice(i, src.indexOf('\n', i)), /glyph\(/, w.ms);
+  }
+});
+test('sons : un fichier par mot, réplique et phrase', () => {
+  const index = JSON.parse(fs.readFileSync(at('audio/index.json'), 'utf8'));
+  const missing = data.audio.filter(a => !index[a.file] || !fs.existsSync(at(`audio/${a.file}.mp3`)) || fs.statSync(at(`audio/${a.file}.mp3`)).size < 1500).map(a => a.file);
+  assert.deepEqual(missing, []);
+  assert.equal(Object.keys(index).length, data.audio.length);
+});
+test('pages construites : liens et ressources locales existent, aucun identifiant en double', { skip: !fs.existsSync(at('index.html')) }, () => {
+  const files = fs.readdirSync(ROOT).filter(f => f.endsWith('.html')).concat(['mot', 'textes', 'contes', 'dialogues', 'grammaire'].flatMap(d => fs.readdirSync(at(d)).map(f => `${d}/${f}`)));
+  assert.ok(files.length > 500);
+  const seen = new Map(), exists = f => seen.get(f) ?? (seen.set(f, fs.existsSync(at(f))), seen.get(f));
+  for (const f of files) {
+    const html = fs.readFileSync(at(f), 'utf8'), ids = [...html.matchAll(/ id="([^"]+)"/g)].map(m => m[1]);
+    assert.equal(new Set(ids).size, ids.length, f);
+    assert.doesNotMatch(html, /undefined|\[object|NaN/, f);
+    for (const [, u] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
+      if (/^(https?:|#|mailto:)/.test(u)) continue;
+      const target = path.posix.normalize(path.posix.join(path.posix.dirname(f), u.split(/[?#]/)[0]));
+      assert.ok(exists(target), `${f} -> ${u}`);
+    }
+    for (const [, a] of html.matchAll(/data-(?:play|say)="([^"]+)"/g)) assert.ok(exists(`audio/${a}.mp3`), `${f} : son ${a}`);
+  }
+});
+test('les scripts du site se lisent sans erreur', () => {
+  for (const f of fs.readdirSync(ROOT).filter(x => x.endsWith('.js'))) new vm.Script(fs.readFileSync(at(f), 'utf8'), { filename: f });
+});

@@ -1,0 +1,66 @@
+# Phrases d'exemple pour les mots qu'aucun dialogue ni texte n'emploie : mot | malais | fr | en
+selamat petang | Selamat petang, puan. Sila masuk. | Bon après-midi, madame. Entrez, je vous en prie. | Good afternoon, madam. Please come in.
+selamat malam | Selamat malam. Jumpa esok! | Bonne nuit. À demain ! | Good night. See you tomorrow!
+suami | Suami saya kerja di bank. | Mon mari travaille dans une banque. | My husband works in a bank.
+ribu | Kereta ini lima puluh ribu ringgit. | Cette voiture coûte cinquante mille ringgits. | This car costs fifty thousand ringgit.
+jual | Kedai itu jual roti dan kopi. | Ce magasin vend du pain et du café. | That shop sells bread and coffee.
+tutup | Tolong tutup pintu. | Ferme la porte, s'il te plaît. | Please close the door.
+dahaga | Saya dahaga. Ada air? | J'ai soif. Il y a de l'eau ? | I'm thirsty. Is there any water?
+komputer | Komputer saya sangat lama. | Mon ordinateur est très vieux. | My computer is very old.
+teksi | Kita naik teksi atau bas? | On prend un taxi ou le bus ? | Shall we take a taxi or the bus?
+basikal | Dia pergi ke sekolah dengan basikal. | Il va à l'école à vélo. | He goes to school by bicycle.
+tengah hari | Kami makan pukul dua belas tengah hari. | Nous mangeons à midi. | We eat at twelve noon.
+minggu | Saya tinggal di sini dua minggu. | Je reste ici deux semaines. | I'm staying here for two weeks.
+bulan | Dia datang bulan depan. | Il vient le mois prochain. | He is coming next month.
+sedang | Jangan masuk, ayah sedang tidur. | N'entre pas, papa est en train de dormir. | Don't go in, Dad is sleeping.
+tinggi | Abang saya sangat tinggi. | Mon grand frère est très grand. | My older brother is very tall.
+panjang | Jalan ini panjang sekali. | Cette route est très longue. | This road is very long.
+Inggeris | Awak boleh cakap bahasa Inggeris? | Tu parles anglais ? | Can you speak English?
+anda | Sila tulis nama anda di sini. | Écrivez votre nom ici. | Please write your name here.
+ialah | Kuala Lumpur ialah bandar yang besar. | Kuala Lumpur est une grande ville. | Kuala Lumpur is a big city.
+penjual | Penjual itu memberi saya diskaun. | Le vendeur m'a fait une réduction. | The seller gave me a discount.
+lahir | Saya lahir di Melaka. | Je suis né à Malacca. | I was born in Malacca.
+mata | Mata bayi itu besar dan hitam. | Les yeux du bébé sont grands et noirs. | The baby's eyes are big and black.
+hidung | Hidung awak merah! Awak demam? | Ton nez est rouge ! Tu as de la fièvre ? | Your nose is red! Do you have a fever?
+gigi | Saya sakit gigi. | J'ai mal aux dents. | I have toothache.
+badan | Berenang baik untuk badan. | Nager, c'est bon pour le corps. | Swimming is good for the body.
+rambut | Rambut kakak saya panjang. | Ma grande sœur a les cheveux longs. | My older sister has long hair.
+gambar | Boleh saya ambil gambar? | Je peux prendre une photo ? | May I take a photo?
+kertas | Ambil sehelai kertas dan tulis nama awak. | Prends une feuille de papier et écris ton nom. | Take a sheet of paper and write your name.
+barang | Barang di pasar malam murah. | Les articles du marché de nuit sont bon marché. | Things at the night market are cheap.
+seluar | Seluar ini terlalu panjang. | Ce pantalon est trop long. | These trousers are too long.
+pisau | Hati-hati, pisau itu baru! | Attention, ce couteau est neuf ! | Careful, that knife is new!
+masjid | Masjid itu putih dan sangat cantik. | Cette mosquée est blanche et très belle. | That mosque is white and very beautiful.
+simpang | Di simpang, belok kanan. | Au carrefour, tournez à droite. | At the junction, turn right.
+motosikal | Dia pergi kerja naik motosikal. | Il va au travail à moto. | He goes to work by motorcycle.
+lalu | Minggu lalu saya pergi ke Langkawi. | La semaine dernière, je suis allé à Langkawi. | Last week I went to Langkawi.
+sen | Roti ini lapan puluh sen. | Ce pain coûte quatre-vingts sen. | This bread is eighty sen.
+resit | Boleh saya minta resit? | Je peux avoir le reçu ? | Can I have the receipt?
+cuaca | Cuaca hari ini baik. | Il fait beau aujourd'hui. | The weather is good today.
+matahari | Matahari di sini kuat, pakai topi! | Le soleil est fort ici, mets un chapeau ! | The sun is strong here, wear a hat!
+awan | Ada banyak awan hitam di langit. | Il y a beaucoup de nuages noirs dans le ciel. | There are many black clouds in the sky.
+bintang | Di kampung, kita nampak banyak bintang. | Au village, on voit beaucoup d'étoiles. | In the village you can see many stars.
+gajah | Gajah makan banyak pisang. | Les éléphants mangent beaucoup de bananes. | Elephants eat a lot of bananas.
+hantar | Saya hantar anak ke sekolah. | Je dépose mon enfant à l'école. | I take my child to school.
+terima | Dia menerima surat dari Perancis. | Il a reçu une lettre de France. | He received a letter from France.
+harap | Saya harap awak cepat sihat. | J'espère que tu iras vite mieux. | I hope you get well soon.
+mula | Kelas bermula pukul sembilan. | Le cours commence à neuf heures. | The class starts at nine.
+tari | Mereka menari sampai malam. | Ils ont dansé jusqu'au soir. | They danced until night.
+filem | Jom tengok filem malam ini! | Allons voir un film ce soir ! | Let's watch a film tonight!
+muzik | Saya belajar sambil dengar muzik. | J'étudie en écoutant de la musique. | I study while listening to music.
+badminton | Orang Malaysia suka badminton. | Les Malaisiens aiment le badminton. | Malaysians love badminton.
+sukan | Awak suka sukan apa? | Quel sport aimes-tu ? | What sport do you like?
+berita | Datuk membaca berita setiap pagi. | Grand-père lit les nouvelles chaque matin. | Grandpa reads the news every morning.
+universiti | Dia belajar di universiti di Kuala Lumpur. | Elle étudie dans une université à Kuala Lumpur. | She studies at a university in Kuala Lumpur.
+Cina | Jiran saya bercakap bahasa Cina. | Mon voisin parle chinois. | My neighbour speaks Chinese.
+muda | Guru kami masih muda. | Notre professeur est encore jeune. | Our teacher is still young.
+pendek | Rambut dia pendek. | Il a les cheveux courts. | His hair is short.
+rendah | Meja ini terlalu rendah. | Cette table est trop basse. | This table is too low.
+sama | Baju kita sama! | On a la même chemise ! | We have the same shirt!
+lambat | Maaf, saya lambat. | Désolé, je suis en retard. | Sorry, I'm late.
+awal | Esok kita perlu bangun awal. | Demain, il faut se lever tôt. | Tomorrow we need to get up early.
+semasa | Dia datang semasa saya tidur. | Il est venu pendant que je dormais. | He came while I was sleeping.
+seperti | Dia berlari seperti harimau. | Il court comme un tigre. | He runs like a tiger.
+walaupun | Dia bekerja walaupun demam. | Il travaille bien qu'il ait de la fièvre. | He works although he has a fever.
+helai | Saya beli dua helai baju. | J'achète deux chemises. | I'm buying two shirts.
+keping | Tolong beli tiga keping tiket. | Achète trois billets, s'il te plaît. | Please buy three tickets.

@@ -1,0 +1,407 @@
+# = id | niveau | mot-image | titre malais | titre fr | titre en | genre (texte ou conte)
+# @ résumé fr | résumé en
+# malais | fr | en        (une ligne vide ouvre un nouveau paragraphe)
+# + mot | fr | en         (mot propre à ce texte, expliqué dans la page)
+# ? question malais | fr | en >> réponse malais | fr | en
+
+= kucing-dan-susu | 1 | kucing | Kucing dan susu | Le chat et le lait | The cat and the milk | texte
+@ Une tasse de lait, un chat gourmand, un coup de téléphone. Qui a bu le lait ? | A cup of milk, a greedy cat, a phone call. Who drank the milk?
+Saya ada seekor kucing. | J'ai un chat. | I have a cat.
+Kucing saya kecil dan putih. | Mon chat est petit et blanc. | My cat is small and white.
+Dia sangat suka susu. | Il adore le lait. | He loves milk.
+
+Pagi ini ada secawan susu di atas meja. | Ce matin, il y a une tasse de lait sur la table. | This morning there is a cup of milk on the table.
+Kawan saya telefon, dan saya pergi ke luar. | Un ami m'appelle, et je sors. | A friend calls me and I go outside.
+Saya balik lima minit kemudian. | Je reviens cinq minutes plus tard. | I come back five minutes later.
+Susu tidak ada lagi! | Il n'y a plus de lait ! | There is no milk left!
+
+Kucing duduk di bawah kerusi. | Le chat est assis sous la chaise. | The cat is sitting under the chair.
+«Siapa minum susu saya?» | « Qui a bu mon lait ? » | “Who drank my milk?”
+Kucing tidak cakap, tetapi mulut dia putih. | Le chat ne dit rien, mais il a la bouche blanche. | The cat says nothing, but his mouth is white.
++ kemudian | plus tard | later
++ mulut | bouche | mouth
+? Di mana susu itu? | Où était le lait ? | Where was the milk? >> Di atas meja. | Sur la table. | On the table.
+? Siapa minum susu itu? | Qui a bu le lait ? | Who drank the milk? >> Kucing. | Le chat. | The cat.
+
+= pagi-di-kampung | 1 | kampung | Pagi di kampung | Un matin au village | Morning in the village | texte
+@ Le jour se lève chez les grands-parents d'Aina. | Day breaks at Aina's grandparents' house.
+Nenek dan datuk saya tinggal di kampung. | Ma grand-mère et mon grand-père habitent dans un village. | My grandmother and grandfather live in a village.
+Rumah mereka kecil, tetapi cantik. | Leur maison est petite, mais jolie. | Their house is small but pretty.
+Di depan rumah ada pokok pisang dan banyak bunga. | Devant la maison, il y a des bananiers et beaucoup de fleurs. | In front of the house there are banana trees and many flowers.
+
+Nenek bangun pukul lima pagi. | Grand-mère se lève à cinq heures du matin. | Grandma gets up at five in the morning.
+Dia masak nasi dan ikan untuk sarapan. | Elle cuisine du riz et du poisson pour le petit déjeuner. | She cooks rice and fish for breakfast.
+Datuk minum kopi panas di luar. | Grand-père boit un café chaud dehors. | Grandpa drinks hot coffee outside.
+Dia dengar burung. | Il écoute les oiseaux. | He listens to the birds.
+
+Saya bangun pukul sepuluh. | Moi, je me lève à dix heures. | I get up at ten.
+Nasi sudah sejuk, dan ayam makan ikan saya. | Le riz est déjà froid, et la poule mange mon poisson. | The rice is already cold, and the chicken is eating my fish.
+? Nenek bangun pukul berapa? | À quelle heure se lève la grand-mère ? | What time does grandma get up? >> Pukul lima pagi. | À cinq heures du matin. | At five in the morning.
+? Datuk buat apa di luar? | Que fait le grand-père dehors ? | What does grandpa do outside? >> Dia minum kopi dan dengar burung. | Il boit un café et écoute les oiseaux. | He drinks coffee and listens to the birds.
+
+= telefon-cikgu | 1 | telefon | Telefon untuk cikgu | Un coup de fil au professeur | A phone call to the teacher | texte
+@ Un élève n'a pas envie d'aller en classe. Il téléphone, mais il se trahit. | A pupil does not feel like going to school. He phones in, but gives himself away.
+Hari ini hari Isnin. | Aujourd'hui, c'est lundi. | Today is Monday.
+Ali tidak mahu pergi ke sekolah. | Ali ne veut pas aller à l'école. | Ali does not want to go to school.
+Dia ambil telefon ibu. | Il prend le téléphone de sa mère. | He takes his mother's phone.
+
+«Selamat pagi, cikgu. Ali sakit hari ini. Dia tidak boleh datang.» | « Bonjour, monsieur. Ali est malade aujourd'hui. Il ne peut pas venir. » | “Good morning, teacher. Ali is ill today. He can't come.”
+«Oh! Siapa yang cakap ini?» tanya cikgu. | « Oh ! Qui est à l'appareil ? » demande le professeur. | “Oh! Who is speaking?” asks the teacher.
+«Ini… ayah saya!» | « C'est… mon père ! » | “This is… my father!”
+
+Cikgu tunggu sedikit. | Le professeur attend un peu. | The teacher waits a little.
+«Baik, ayah Ali. Jumpa Ali pukul lapan.» | « Bien, papa d'Ali. Je vois Ali à huit heures. » | “All right, Ali's father. I'll see Ali at eight.”
+? Kenapa Ali telefon cikgu? | Pourquoi Ali téléphone-t-il au professeur ? | Why does Ali phone the teacher? >> Dia tidak mahu pergi ke sekolah. | Il ne veut pas aller à l'école. | He does not want to go to school.
+? Apa yang salah? | Où est l'erreur ? | What went wrong? >> Dia cakap «ayah saya», bukan «saya ayah Ali». | Il dit « mon père » au lieu de « je suis le père d'Ali ». | He says “my father”, not “I am Ali's father”.
+
+= baju-merah | 1 | merah | Baju merah | La chemise rouge | The red shirt | texte
+@ Mei Ling achète une chemise rouge que sa sœur trouve laide. Le lendemain, la chemise a disparu. | Mei Ling buys a red shirt that her sister dislikes. The next day, the shirt is gone.
+Mei Ling beli baju baru. | Mei Ling achète une chemise neuve. | Mei Ling buys a new shirt.
+Baju itu merah dan sangat murah. | La chemise est rouge et très bon marché. | The shirt is red and very cheap.
+«Tidak cantik,» kata kakak dia. | « Elle n'est pas belle », dit sa grande sœur. | “It's not pretty,” says her older sister.
+«Warna itu untuk orang tua.» | « Cette couleur, c'est pour les vieux. » | “That colour is for old people.”
+
+Esok pagi, Mei Ling cari baju merah itu. | Le lendemain matin, Mei Ling cherche la chemise rouge. | The next morning, Mei Ling looks for the red shirt.
+Di dalam bilik tidak ada. Di luar juga tidak ada. | Elle n'est pas dans la chambre. Elle n'est pas dehors non plus. | It is not in the room. It is not outside either.
+
+Petang itu, kakak balik dari pejabat. | Ce soir-là, sa sœur rentre du bureau. | That evening, her sister comes home from the office.
+Dia pakai baju merah! | Elle porte la chemise rouge ! | She is wearing the red shirt!
+«Semua orang di pejabat suka warna ini,» kata dia. | « Tout le monde au bureau aime cette couleur », dit-elle. | “Everyone at the office likes this colour,” she says.
++ kata | dire (dans un récit) | to say (in a story)
++ tua | vieux ; âgé | old
++ pakai | porter (un vêtement) | to wear
+? Baju Mei Ling warna apa? | De quelle couleur est la chemise ? | What colour is the shirt? >> Merah. | Rouge. | Red.
+? Siapa ambil baju itu? | Qui a pris la chemise ? | Who took the shirt? >> Kakak dia. | Sa grande sœur. | Her older sister.
+
+= hujan-petang | 1 | hujan | Hujan petang | La pluie de l'après-midi | Afternoon rain | texte
+@ Daniel attend la fin de l'averse devant un magasin, avec un inconnu. | Daniel waits for the rain to stop outside a shop, with a stranger.
+Pukul empat petang, hujan datang. | À quatre heures de l'après-midi, la pluie arrive. | At four in the afternoon, the rain comes.
+Daniel tunggu di depan sebuah kedai. | Daniel attend devant un magasin. | Daniel waits in front of a shop.
+Seorang lelaki juga tunggu di situ. | Un homme attend là, lui aussi. | A man is waiting there too.
+
+«Awak dari mana?» tanya lelaki itu. | « Vous venez d'où ? » demande l'homme. | “Where are you from?” asks the man.
+«Dari Perancis. Hujan ini lama tak?» | « De France. Ça dure longtemps, cette pluie ? » | “From France. Does this rain last long?”
+«Satu jam. Sudah minum kopi?» | « Une heure. Vous avez déjà bu un café ? » | “An hour. Have you had coffee yet?”
+«Belum.» | « Pas encore. » | “Not yet.”
+
+Mereka duduk, minum kopi dan cakap. | Ils s'assoient, boivent un café et parlent. | They sit down, drink coffee and talk.
+Pukul lima, hujan tidak ada lagi. | À cinq heures, il n'y a plus de pluie. | At five, the rain is gone.
+Pukul enam, mereka duduk di situ lagi. | À six heures, ils sont encore assis là. | At six, they are still sitting there.
+? Di mana Daniel tunggu? | Où Daniel attend-il ? | Where does Daniel wait? >> Di depan sebuah kedai. | Devant un magasin. | In front of a shop.
+? Mereka minum apa? | Que boivent-ils ? | What do they drink? >> Kopi. | Du café. | Coffee.
+
+= naik-kapal-terbang | 1 | kapal terbang | Nenek naik kapal terbang | Grand-mère prend l'avion | Grandma takes a plane | texte
+@ À soixante-dix ans, une grand-mère prend l'avion pour la première fois. | At seventy, a grandmother takes a plane for the first time.
+Nenek saya tujuh puluh tahun. | Ma grand-mère a soixante-dix ans. | My grandmother is seventy.
+Hari ini dia naik kapal terbang dengan saya. | Aujourd'hui, elle prend l'avion avec moi. | Today she is taking a plane with me.
+«Kapal terbang ini sangat besar,» kata nenek. | « Cet avion est très grand », dit grand-mère. | “This plane is very big,” says grandma.
+«Bagaimana dia boleh naik?» | « Comment peut-il monter ? » | “How can it go up?”
+
+Nenek duduk dan tengok ke luar. | Grand-mère s'assied et regarde dehors. | Grandma sits down and looks outside.
+«Tengok, orang di bawah sangat kecil!» | « Regarde, les gens en bas sont tout petits ! » | “Look, the people down there are so small!”
+«Nenek, kita belum naik,» kata saya. | « Grand-mère, on n'a pas encore décollé », dis-je. | “Grandma, we haven't taken off yet,” I say.
+«Itu semut.» | « Ce sont des fourmis. » | “Those are ants.”
++ kata | dire (dans un récit) | to say (in a story)
++ semut | fourmi | ant
+? Nenek pergi dengan siapa? | Avec qui part la grand-mère ? | Who is grandma travelling with? >> Dengan saya. | Avec moi. | With me.
+? Siapa yang kecil di bawah? | Qui est tout petit, en bas ? | Who is so small down there? >> Semut, bukan orang. | Des fourmis, pas des gens. | Ants, not people.
+
+= pasar-pagi | 1 | pasar | Ayah pergi ke pasar | Papa va au marché | Dad goes to the market | texte
+@ Maman demande trois choses. Papa revient avec tout autre chose. | Mum asks for three things. Dad comes back with something else entirely.
+Hari Ahad, ibu masak. | Dimanche, maman cuisine. | On Sunday, Mum cooks.
+«Tolong beli ikan, sayur dan telur,» kata ibu. | « Achète du poisson, des légumes et des œufs, s'il te plaît », dit maman. | “Please buy fish, vegetables and eggs,” says Mum.
+«Boleh!» kata ayah. | « D'accord ! » dit papa. | “Okay!” says Dad.
+
+Di pasar ada banyak orang. | Au marché, il y a beaucoup de monde. | There are many people at the market.
+Ayah jumpa kawan lama. | Papa rencontre un vieil ami. | Dad meets an old friend.
+Mereka minum teh dan cakap dua jam. | Ils boivent un thé et parlent deux heures. | They drink tea and talk for two hours.
+
+Ayah balik pukul dua belas. | Papa rentre à midi. | Dad comes home at twelve.
+«Mana ikan?» tanya ibu. | « Où est le poisson ? » demande maman. | “Where is the fish?” asks Mum.
+«Maaf, ikan tidak ada. Tetapi ini kawan saya. Dia lapar!» | « Désolé, pas de poisson. Mais voici mon ami. Il a faim ! » | “Sorry, no fish. But this is my friend. He's hungry!”
++ kata | dire (dans un récit) | to say (in a story)
+? Ibu mahu apa? | Que veut la mère ? | What does Mum want? >> Ikan, sayur dan telur. | Du poisson, des légumes et des œufs. | Fish, vegetables and eggs.
+? Ayah jumpa siapa? | Qui le père rencontre-t-il ? | Who does Dad meet? >> Kawan lama. | Un vieil ami. | An old friend.
+
+= anjing-tunggu | 1 | anjing | Anjing yang tunggu | Le chien qui attend | The dog who waits | texte
+@ Chaque soir, un chien noir attend le bus de six heures. | Every evening, a black dog waits for the six o'clock bus.
+Di depan stesen bas ada seekor anjing hitam. | Devant la gare routière, il y a un chien noir. | In front of the bus station there is a black dog.
+Pukul enam petang, dia selalu duduk di situ. | À six heures du soir, il est toujours assis là. | At six in the evening, he is always sitting there.
+Dia tunggu seorang budak perempuan. | Il attend une petite fille. | He is waiting for a little girl.
+
+Bas datang. Banyak orang turun. | Le bus arrive. Beaucoup de gens descendent. | The bus comes. Many people get off.
+Budak itu turun juga. | La petite fille descend aussi. | The girl gets off too.
+Anjing itu sangat gembira! | Le chien est si content ! | The dog is so happy!
+
+Hari Sabtu tidak ada sekolah. | Le samedi, il n'y a pas d'école. | There is no school on Saturday.
+Tetapi anjing itu tidak tahu. | Mais le chien ne le sait pas. | But the dog doesn't know.
+Pukul enam petang, budak itu datang ke stesen. | À six heures du soir, la petite fille vient à la gare. | At six in the evening, the girl comes to the station.
+Dia naik bas, dan turun lagi. | Elle monte dans le bus, puis en redescend. | She gets on the bus, and gets off again.
++ turun | descendre | to get off
+? Anjing itu tunggu siapa? | Qui le chien attend-il ? | Who is the dog waiting for? >> Seorang budak perempuan. | Une petite fille. | A little girl.
+? Kenapa budak itu datang hari Sabtu? | Pourquoi la fille vient-elle le samedi ? | Why does the girl come on Saturday? >> Kerana anjing itu tunggu dia. | Parce que le chien l'attend. | Because the dog is waiting for her.
+
+= payung-kuning | 2 | payung | Payung kuning | Le parapluie jaune | The yellow umbrella | texte
+@ Un parapluie passe de main en main sous l'averse. | An umbrella passes from hand to hand in the rain.
+Setiap hari Kumar membawa payung kuning ke pejabat. | Chaque jour, Kumar emporte un parapluie jaune au bureau. | Every day Kumar takes a yellow umbrella to the office.
+Pada suatu petang, hujan turun kuat sekali. | Un après-midi, il pleut très fort. | One afternoon, it rains very hard.
+Kumar nampak seorang ibu dengan bayi di seberang jalan. | Kumar voit une mère et son bébé de l'autre côté de la rue. | Kumar sees a mother with a baby across the street.
+«Ambil payung saya, puan,» kata Kumar. | « Prenez mon parapluie, madame », dit Kumar. | “Take my umbrella, ma'am,” says Kumar.
+
+Seminggu kemudian, hujan turun lagi. | Une semaine plus tard, il pleut de nouveau. | A week later, it rains again.
+Kali ini Kumar tidak ada payung. | Cette fois, Kumar n'a pas de parapluie. | This time Kumar has no umbrella.
+Seorang budak lelaki datang dan tersenyum. | Un garçon s'approche en souriant. | A boy comes up, smiling.
+«Encik boleh pakai payung ini. Seorang jiran beri kepada saya.» | « Vous pouvez prendre ce parapluie. Une voisine me l'a donné. » | “You can use this umbrella. A neighbour gave it to me.”
+
+Kumar ketawa. | Kumar rit. | Kumar laughs.
+Payung itu kuning. | Le parapluie est jaune. | The umbrella is yellow.
++ suatu | un certain | a certain
++ kata | dire (dans un récit) | to say (in a story)
++ seminggu | une semaine | one week
+? Kumar beri payung kepada siapa? | À qui Kumar donne-t-il son parapluie ? | Who does Kumar give his umbrella to? >> Kepada seorang ibu dengan bayi. | À une mère avec un bébé. | To a mother with a baby.
+? Kenapa Kumar ketawa? | Pourquoi Kumar rit-il ? | Why does Kumar laugh? >> Kerana payung itu payung dia. | Parce que ce parapluie, c'est le sien. | Because the umbrella is his own.
+
+= nyamuk | 2 | nyamuk | Nyamuk di dalam bilik | Le moustique | The mosquito | texte
+@ Trois heures du matin, un homme, un moustique. | Three in the morning, one man, one mosquito.
+Pukul tiga pagi, Amir belum tidur. | À trois heures du matin, Amir ne dort pas encore. | At three in the morning, Amir is still awake.
+Ada seekor nyamuk di dalam bilik. | Il y a un moustique dans la chambre. | There is a mosquito in the bedroom.
+Dia mendengar nyamuk itu dekat telinga kiri. | Il entend le moustique près de son oreille gauche. | He hears the mosquito near his left ear.
+Kemudian dekat telinga kanan. | Puis près de son oreille droite. | Then near his right ear.
+
+Amir marah. Dia membuka lampu dan mengambil kasut. | Amir se fâche. Il allume la lampe et attrape une chaussure. | Amir gets angry. He turns on the light and grabs a shoe.
+Nyamuk itu duduk di atas televisyen. | Le moustique est posé sur la télévision. | The mosquito is sitting on the television.
+Amir berjalan perlahan-lahan… | Amir s'approche tout doucement… | Amir walks up very slowly…
+
+Sekarang nyamuk itu masih hidup. | À présent, le moustique est toujours vivant. | Now the mosquito is still alive.
+Tetapi Amir perlu membeli televisyen baru. | Mais Amir doit acheter une nouvelle télévision. | But Amir needs to buy a new television.
+? Kenapa Amir tidak boleh tidur? | Pourquoi Amir n'arrive-t-il pas à dormir ? | Why can't Amir sleep? >> Kerana ada nyamuk di dalam bilik. | Parce qu'il y a un moustique dans la chambre. | Because there is a mosquito in the bedroom.
+? Kenapa dia perlu televisyen baru? | Pourquoi lui faut-il une nouvelle télévision ? | Why does he need a new television? >> Kasut dia jatuh kuat di atas televisyen. | Sa chaussure est tombée très fort sur la télévision. | His shoe landed hard on the television.
+
+= warung-pak-man | 2 | kedai kopi | Kedai kopi Pak Man | Le café de Pak Man | Pak Man's coffee shop | texte
+@ Dans ce café, il n'y a pas de menu, et c'est très bien ainsi. | There is no menu in this coffee shop, and that is just fine.
+Kedai kopi Pak Man kecil dan sudah tua. | Le café de Pak Man est petit et ancien. | Pak Man's coffee shop is small and old.
+Tidak ada menu di atas meja. | Il n'y a pas de carte sur les tables. | There is no menu on the tables.
+Pak Man selalu ingat apa yang orang suka. | Pak Man se souvient toujours de ce que les gens aiment. | Pak Man always remembers what people like.
+
+«Teh ais kurang gula untuk cikgu,» kata dia. | « Un thé glacé peu sucré pour le professeur », dit-il. | “Iced tea, less sugar, for the teacher,” he says.
+«Kopi panas dan roti untuk pemandu bas.» | « Un café chaud et du pain pour le chauffeur de bus. » | “Hot coffee and bread for the bus driver.”
+
+Semalam seorang pelancong masuk dan tanya tentang menu. | Hier, un touriste est entré et a demandé la carte. | Yesterday a tourist came in and asked for a menu.
+Pak Man melihat muka dia, kemudian membawa nasi lemak dan air kelapa. | Pak Man a regardé son visage, puis a apporté un nasi lemak et de l'eau de coco. | Pak Man looked at his face, then brought nasi lemak and coconut water.
+Pelancong itu makan sampai habis. | Le touriste a tout mangé. | The tourist ate everything.
+«Bagaimana encik tahu?» tanya dia. | « Comment avez-vous su ? » demande-t-il. | “How did you know?” he asks.
+«Mudah. Hari ini itu sahaja yang ada.» | « Facile. Aujourd'hui, il n'y avait que ça. » | “Easy. That's all we have today.”
++ kata | dire (dans un récit) | to say (in a story)
++ melihat | regarder ; voir | to look at; to see
++ muka | visage | face
+? Kenapa tidak ada menu? | Pourquoi n'y a-t-il pas de carte ? | Why is there no menu? >> Kerana Pak Man ingat apa yang orang suka. | Parce que Pak Man se souvient de ce que les gens aiment. | Because Pak Man remembers what people like.
+? Pelancong itu makan apa? | Que mange le touriste ? | What does the tourist eat? >> Nasi lemak. | Du nasi lemak. | Nasi lemak.
+
+= bola-di-taman | 2 | bola | Bola di taman | Un ballon au parc | A ball in the park | texte
+@ Il manque un joueur. La dame âgée sur le banc a une idée. | They are one player short. The old lady on the bench has an idea.
+Setiap petang, budak-budak bermain bola di taman. | Chaque après-midi, des enfants jouent au ballon dans le parc. | Every afternoon, children play football in the park.
+Hari ini mereka sembilan orang sahaja. | Aujourd'hui, ils ne sont que neuf. | Today there are only nine of them.
+«Kita perlu seorang lagi,» kata Ravi. | « Il nous faut encore une personne », dit Ravi. | “We need one more,” says Ravi.
+
+Seorang nenek duduk di bawah pokok. | Une grand-mère est assise sous un arbre. | A grandmother is sitting under a tree.
+«Nenek boleh main,» kata dia. | « Je peux jouer », dit-elle. | “I can play,” she says.
+Budak-budak ketawa. | Les enfants rient. | The children laugh.
+Tetapi mereka tidak ada orang lain. | Mais ils n'ont personne d'autre. | But they have nobody else.
+
+Nenek itu berlari perlahan, tetapi kaki dia sangat pandai. | La grand-mère court lentement, mais ses pieds sont très habiles. | The grandmother runs slowly, but her feet are very clever.
+Satu, dua, tiga bola masuk! | Un, deux, trois buts ! | One, two, three goals!
+«Siapa ajar nenek?» tanya Ravi. | « Qui vous a appris ? » demande Ravi. | “Who taught you?” asks Ravi.
+«Dahulu nenek bermain untuk negara,» jawab dia. | « Autrefois, je jouais pour l'équipe nationale », répond-elle. | “I used to play for my country,” she answers.
++ kata | dire (dans un récit) | to say (in a story)
+? Kenapa mereka perlu seorang lagi? | Pourquoi leur faut-il encore quelqu'un ? | Why do they need one more? >> Kerana mereka sembilan orang sahaja. | Parce qu'ils ne sont que neuf. | Because there are only nine of them.
+? Kenapa nenek itu pandai main bola? | Pourquoi la grand-mère joue-t-elle si bien ? | Why is the grandmother so good? >> Dahulu dia bermain untuk negara. | Autrefois, elle jouait pour l'équipe nationale. | She used to play for her country.
+
+= sang-kancil | 2 | sungai | Sang Kancil dan buaya | Sang Kancil et les crocodiles | Sang Kancil and the crocodiles | conte
+@ Le plus petit animal de la forêt veut traverser une rivière pleine de crocodiles. | The smallest animal in the forest wants to cross a river full of crocodiles.
+Sang Kancil seekor haiwan kecil, tetapi sangat pandai. | Sang Kancil est un petit animal, mais très malin. | Sang Kancil is a small animal, but very clever.
+Pada suatu hari, dia lapar. | Un jour, il a faim. | One day, he is hungry.
+Di seberang sungai ada pokok dengan banyak buah. | De l'autre côté de la rivière, il y a un arbre chargé de fruits. | Across the river there is a tree full of fruit.
+Tetapi di dalam sungai ada banyak buaya! | Mais dans la rivière, il y a beaucoup de crocodiles ! | But there are many crocodiles in the river!
+
+Sang Kancil fikir, kemudian dia memanggil: | Sang Kancil réfléchit, puis il appelle : | Sang Kancil thinks, then he calls out:
+«Hai buaya! Raja mahu memberi daging kepada semua buaya.» | « Hé, crocodiles ! Le roi veut offrir de la viande à tous les crocodiles. » | “Hey, crocodiles! The king wants to give meat to every crocodile.”
+«Tetapi saya mesti mengira berapa ekor buaya di sini.» | « Mais je dois compter combien vous êtes. » | “But I must count how many of you there are.”
+
+Buaya sangat gembira. | Les crocodiles sont ravis. | The crocodiles are delighted.
+Mereka beratur dari sini sampai ke seberang. | Ils se mettent en file d'une rive à l'autre. | They line up from one bank to the other.
+Sang Kancil melompat di atas kepala mereka. | Sang Kancil saute sur leurs têtes. | Sang Kancil jumps on their heads.
+«Satu, dua, tiga… lekuk! Jantan, betina, saya ketuk!» | « Un, deux, trois… toc ! Mâle ou femelle, je cogne ! » | “One, two, three… knock! Male, female, I tap!”
+
+Sampai di seberang, Sang Kancil ketawa. | Arrivé de l'autre côté, Sang Kancil éclate de rire. | Once across, Sang Kancil laughs.
+«Terima kasih! Tidak ada daging hari ini!» | « Merci ! Pas de viande aujourd'hui ! » | “Thank you! No meat today!”
+Buaya marah, tetapi Sang Kancil sudah makan buah. | Les crocodiles sont furieux, mais Sang Kancil mange déjà les fruits. | The crocodiles are angry, but Sang Kancil is already eating the fruit.
++ Sang Kancil | le chevrotain, héros rusé des contes malais | the mouse-deer, trickster hero of Malay tales
++ haiwan | animal | animal
++ suatu | un certain | a certain
++ buaya | crocodile | crocodile
++ raja | roi | king
++ mengira | compter | to count
++ beratur | faire la queue | to line up
++ melompat | sauter | to jump
++ lekuk | (bruit) toc | (sound) knock
++ jantan | mâle | male
++ betina | femelle | female
++ ketuk | cogner | to knock
+? Kenapa Sang Kancil mahu pergi ke seberang? | Pourquoi Sang Kancil veut-il traverser ? | Why does Sang Kancil want to cross? >> Kerana ada banyak buah di sana. | Parce qu'il y a beaucoup de fruits là-bas. | Because there is a lot of fruit there.
+? Raja memberi daging? | Le roi offre-t-il de la viande ? | Does the king give meat? >> Tidak. Itu cerita Sang Kancil sahaja. | Non. C'est juste une histoire de Sang Kancil. | No. It's only Sang Kancil's story.
+
+= pak-pandir | 2 | garam | Pak Pandir dan garam | Pak Pandir et le sel | Pak Pandir and the salt | conte
+@ Pak Pandir, le nigaud du folklore malais, achète du sel et cherche où le ranger. | Pak Pandir, the fool of Malay folklore, buys salt and looks for somewhere to keep it.
+Pak Pandir baik, tetapi tidak begitu pandai. | Pak Pandir est gentil, mais pas très malin. | Pak Pandir is kind, but not very bright.
+Isteri dia Mak Andeh. | Sa femme s'appelle Mak Andeh. | His wife is Mak Andeh.
+«Tolong beli garam di bandar,» kata Mak Andeh. | « Achète du sel en ville, s'il te plaît », dit Mak Andeh. | “Please buy salt in town,” says Mak Andeh.
+
+Pak Pandir membeli garam dan berjalan balik. | Pak Pandir achète le sel et rentre à pied. | Pak Pandir buys the salt and walks home.
+Beg garam itu berat dan dia penat. | Le sac de sel est lourd et il est fatigué. | The bag of salt is heavy and he is tired.
+Di tepi jalan ada sungai. | Au bord de la route, il y a une rivière. | There is a river by the road.
+«Saya letak garam di dalam sungai dahulu,» fikir dia. | « Je vais d'abord poser le sel dans la rivière », pense-t-il. | “I'll put the salt in the river for now,” he thinks.
+«Tidak ada orang akan nampak.» | « Personne ne le verra. » | “Nobody will see it.”
+
+Esoknya, Mak Andeh perlu garam. | Le lendemain, Mak Andeh a besoin de sel. | The next day, Mak Andeh needs salt.
+Pak Pandir pergi ke sungai, tetapi beg itu kosong! | Pak Pandir va à la rivière, mais le sac est vide ! | Pak Pandir goes to the river, but the bag is empty!
+Dia minum air sungai itu. | Il boit l'eau de la rivière. | He drinks the river water.
+«Masin! Sungai ini pencuri!» | « C'est salé ! Cette rivière est une voleuse ! » | “Salty! This river is a thief!”
++ kata | dire (dans un récit) | to say (in a story)
++ berat | lourd | heavy
++ tepi | bord | edge; side
++ kosong | vide | empty
++ masin | salé | salty
++ pencuri | voleur | thief
+? Pak Pandir letak garam di mana? | Où Pak Pandir pose-t-il le sel ? | Where does Pak Pandir put the salt? >> Di dalam sungai. | Dans la rivière. | In the river.
+? Kenapa beg itu kosong? | Pourquoi le sac est-il vide ? | Why is the bag empty? >> Kerana garam sudah hilang di dalam air. | Parce que le sel a disparu dans l'eau. | Because the salt has vanished in the water.
++ hilang | disparaître | to vanish
+
+= si-tanggang | 2 | bot | Si Tanggang | Si Tanggang, le fils ingrat | Si Tanggang, the ungrateful son | conte
+@ Un pauvre garçon devient un riche capitaine et ne veut plus reconnaître sa mère. | A poor boy becomes a rich captain and refuses to recognise his mother.
+Dahulu ada seorang budak bernama Tanggang. | Il était une fois un garçon nommé Tanggang. | Once there was a boy named Tanggang.
+Dia tinggal dengan ibu dan ayah di tepi laut. | Il vivait avec sa mère et son père au bord de la mer. | He lived with his mother and father by the sea.
+Mereka tidak ada banyak wang. | Ils n'avaient pas beaucoup d'argent. | They did not have much money.
+
+Pada suatu hari, sebuah kapal besar datang. | Un jour, un grand bateau arriva. | One day, a big ship came.
+Tanggang naik kapal itu dan bekerja kuat. | Tanggang monta à bord et travailla dur. | Tanggang went aboard and worked hard.
+Selepas beberapa tahun, dia menjadi kaya. | Au bout de quelques années, il devint riche. | After a few years, he became rich.
+Dia berkahwin dengan anak raja. | Il épousa la fille du roi. | He married the king's daughter.
+
+Kemudian kapal Tanggang sampai ke kampung lama. | Puis le bateau de Tanggang arriva au vieux village. | Then Tanggang's ship reached the old village.
+Ibu dia datang dengan bot kecil dan membawa pisang. | Sa mère vint dans une petite barque et apporta des bananes. | His mother came in a small boat, bringing bananas.
+«Anakku!» panggil ibu. | « Mon enfant ! » appela-t-elle. | “My child!” she called.
+Tetapi Tanggang malu. «Orang tua ini bukan ibu saya!» | Mais Tanggang avait honte. « Cette vieille femme n'est pas ma mère ! » | But Tanggang was ashamed. “This old woman is not my mother!”
+
+Ibu menangis dan melihat ke langit. | La mère pleura et regarda le ciel. | The mother cried and looked up at the sky.
+Angin datang, langit menjadi gelap. | Le vent se leva, le ciel s'obscurcit. | The wind came, the sky grew dark.
+Kapal itu menjadi batu, dan Tanggang juga menjadi batu. | Le bateau se changea en pierre, et Tanggang aussi. | The ship turned to stone, and so did Tanggang.
++ bernama | s'appeler | to be named
++ tepi | bord | edge; side
++ suatu | un certain | a certain
++ kapal | navire | ship
++ beberapa | quelques | several
++ kaya | riche | rich
++ raja | roi | king
++ anakku | mon enfant | my child
++ malu | avoir honte | ashamed
++ melihat | regarder ; voir | to look at; to see
++ batu | pierre | stone
+? Kenapa Tanggang malu? | Pourquoi Tanggang a-t-il honte ? | Why is Tanggang ashamed? >> Kerana ibu dia tidak kaya. | Parce que sa mère n'est pas riche. | Because his mother is not rich.
+? Tanggang menjadi apa? | En quoi Tanggang est-il changé ? | What does Tanggang turn into? >> Batu. | En pierre. | Stone.
+
+= bawang-putih | 2 | ikan | Bawang Putih Bawang Merah | Bawang Putih et Bawang Merah | Bawang Putih and Bawang Merah | conte
+@ Deux demi-sœurs, un poisson qui parle, une balançoire enchantée : le Cendrillon malais. | Two stepsisters, a talking fish, an enchanted swing: the Malay Cinderella.
+Bawang Putih seorang gadis yang baik dan rajin. | Bawang Putih est une jeune fille gentille et travailleuse. | Bawang Putih is a kind, hard-working girl.
+Dia tinggal dengan ibu tiri dan kakak tiri, Bawang Merah. | Elle vit avec sa belle-mère et sa demi-sœur, Bawang Merah. | She lives with her stepmother and her stepsister, Bawang Merah.
+Setiap hari dia mesti memasak dan mencuci baju. | Chaque jour, elle doit cuisiner et laver le linge. | Every day she has to cook and wash the clothes.
+Bawang Merah malas dan selalu marah. | Bawang Merah est paresseuse et toujours en colère. | Bawang Merah is lazy and always angry.
+
+Di sungai, Bawang Putih jumpa seekor ikan emas. | À la rivière, Bawang Putih rencontre un poisson d'or. | At the river, Bawang Putih meets a golden fish.
+«Jangan menangis,» kata ikan itu. «Saya kawan awak.» | « Ne pleure pas, dit le poisson. Je suis ton ami. » | “Don't cry,” says the fish. “I am your friend.”
+Tetapi ibu tiri menangkap ikan itu dan memasak dia. | Mais la belle-mère attrape le poisson et le fait cuire. | But the stepmother catches the fish and cooks it.
+
+Bawang Putih menanam tulang ikan di bawah pokok. | Bawang Putih enterre les arêtes au pied d'un arbre. | Bawang Putih buries the fish bones under a tree.
+Esoknya, ada buaian cantik di pokok itu. | Le lendemain, une belle balançoire pend à l'arbre. | The next day, a beautiful swing hangs from the tree.
+Bawang Putih duduk dan menyanyi, dan buaian itu bergerak sendiri. | Bawang Putih s'assied et chante, et la balançoire bouge toute seule. | Bawang Putih sits and sings, and the swing moves by itself.
+
+Seorang putera raja mendengar lagu itu. | Un prince entend la chanson. | A prince hears the song.
+Bawang Merah juga cuba, tetapi buaian itu tidak bergerak. | Bawang Merah essaie aussi, mais la balançoire ne bouge pas. | Bawang Merah tries too, but the swing does not move.
+Putera itu tahu siapa gadis yang sebenar. | Le prince sait qui est la vraie jeune fille. | The prince knows who the real girl is.
+Dia berkahwin dengan Bawang Putih, dan mereka hidup gembira. | Il épouse Bawang Putih, et ils vivent heureux. | He marries Bawang Putih, and they live happily.
++ Bawang Putih | « ail », nom de l'héroïne | “garlic”, the heroine's name
++ Bawang Merah | « oignon rouge », sa demi-sœur | “red onion”, her stepsister
++ gadis | jeune fille | young woman
++ tiri | par alliance (belle-, demi-) | step-
++ emas | or | gold
++ kata | dire (dans un récit) | to say (in a story)
++ menangkap | attraper | to catch
++ menanam | planter ; enterrer | to plant; to bury
++ tulang | os ; arête | bone
++ buaian | balançoire | swing
++ bergerak | bouger | to move
++ putera | prince | prince
++ raja | roi | king
++ sebenar | véritable | real
+? Siapa kawan Bawang Putih di sungai? | Qui est l'ami de Bawang Putih à la rivière ? | Who is Bawang Putih's friend at the river? >> Seekor ikan emas. | Un poisson d'or. | A golden fish.
+? Bagaimana putera itu tahu? | Comment le prince le sait-il ? | How does the prince know? >> Buaian itu bergerak untuk Bawang Putih sahaja. | La balançoire ne bouge que pour Bawang Putih. | The swing moves only for Bawang Putih.
+
+= puteri-gunung-ledang | 2 | gunung | Puteri Gunung Ledang | La princesse du mont Ledang | The princess of Mount Ledang | conte
+@ Le sultan de Malacca veut épouser une princesse magique. Elle pose sept conditions. | The Sultan of Malacca wants to marry a magical princess. She sets seven conditions.
+Di atas Gunung Ledang tinggal seorang puteri. | Sur le mont Ledang vit une princesse. | On Mount Ledang lives a princess.
+Semua orang bercakap tentang dia, kerana dia sangat cantik. | Tout le monde parle d'elle, car elle est très belle. | Everyone talks about her, because she is very beautiful.
+Sultan Melaka mahu berkahwin dengan puteri itu. | Le sultan de Malacca veut épouser la princesse. | The Sultan of Malacca wants to marry the princess.
+
+Orang sultan naik gunung itu. | Les hommes du sultan gravissent la montagne. | The sultan's men climb the mountain.
+Di sana mereka jumpa seorang nenek. | Là-haut, ils rencontrent une vieille femme. | There they meet an old woman.
+«Puteri mahu tujuh hadiah,» kata nenek itu. | « La princesse veut sept cadeaux », dit la vieille femme. | “The princess wants seven gifts,” says the old woman.
+«Jambatan emas dari Melaka sampai ke gunung ini.» | « Un pont d'or de Malacca jusqu'à cette montagne. » | “A bridge of gold from Malacca to this mountain.”
+«Tujuh dulang hati nyamuk.» | « Sept plateaux de cœurs de moustiques. » | “Seven trays of mosquito hearts.”
+«Dan semangkuk darah anak sultan.» | « Et un bol du sang du fils du sultan. » | “And a bowl of the blood of the sultan's son.”
+
+Sultan boleh memberi emas, tetapi dia sayang anak dia. | Le sultan peut donner de l'or, mais il aime son fils. | The sultan can give gold, but he loves his son.
+Akhirnya dia faham: puteri itu tidak mahu berkahwin. | Il comprend enfin : la princesse ne veut pas se marier. | At last he understands: the princess does not want to marry.
+Itu cara dia menjawab «tidak». | C'était sa façon de répondre « non ». | It was her way of answering “no”.
++ puteri | princesse | princess
++ Gunung Ledang | le mont Ledang (1 276 m, dans le Johor) | Mount Ledang (1,276 m, in Johor)
++ sultan | sultan | sultan
++ kata | dire (dans un récit) | to say (in a story)
++ jambatan | pont | bridge
++ emas | or | gold
++ dulang | plateau | tray
++ hati | cœur ; foie | heart; liver
++ semangkuk | un bol de | a bowl of
++ darah | sang | blood
++ akhirnya | finalement | in the end
++ cara | façon | way
+? Puteri mahu berapa hadiah? | Combien de cadeaux la princesse veut-elle ? | How many gifts does the princess want? >> Tujuh. | Sept. | Seven.
+? Kenapa puteri mahu hadiah yang susah? | Pourquoi demande-t-elle des cadeaux impossibles ? | Why does she ask for such hard gifts? >> Kerana dia tidak mahu berkahwin. | Parce qu'elle ne veut pas se marier. | Because she does not want to marry.
+
+= singapura-todak | 2 | pandai | Budak pandai dan ikan todak | L'enfant malin et les espadons | The clever boy and the swordfish | conte
+@ Des poissons au bec pointu attaquent Singapour. Un enfant trouve la solution, et le payera cher. | Sharp-nosed fish attack Singapore. A child finds the answer, and pays dearly for it.
+Dahulu Singapura ada masalah besar. | Autrefois, Singapour avait un gros problème. | Long ago, Singapore had a big problem.
+Beribu-ribu ikan todak melompat dari laut dan menyerang orang di pantai. | Des milliers d'espadons sautaient de la mer et attaquaient les gens sur la plage. | Thousands of swordfish leapt from the sea and attacked people on the beach.
+Raja takut dan tidak tahu apa yang perlu dibuat. | Le roi avait peur et ne savait que faire. | The king was afraid and did not know what to do.
+
+Seorang budak bernama Hang Nadim datang. | Un enfant nommé Hang Nadim s'approcha. | A child named Hang Nadim came forward.
+«Guna batang pisang,» kata dia. | « Servez-vous de troncs de bananier », dit-il. | “Use banana trunks,” he said.
+Orang kampung meletakkan batang pisang di pantai. | Les villageois disposèrent des troncs de bananier sur la plage. | The villagers put banana trunks along the beach.
+Ikan todak melompat, dan mulut mereka masuk ke dalam batang itu! | Les espadons sautèrent, et leur bec se planta dans les troncs ! | The swordfish leapt, and their bills stuck in the trunks!
+
+Semua orang gembira, tetapi raja tidak. | Tout le monde se réjouit, sauf le roi. | Everyone was happy, except the king.
+«Budak ini terlalu pandai,» fikir raja. | « Cet enfant est trop malin », pensa le roi. | “This boy is too clever,” thought the king.
+«Kalau dia besar nanti, dia akan mengambil tempat saya.» | « Quand il sera grand, il prendra ma place. » | “When he grows up, he will take my place.”
+Raja membunuh budak itu. | Le roi fit tuer l'enfant. | The king had the boy killed.
+Orang kata, tanah di bukit itu masih merah sampai hari ini. | On dit que la terre de cette colline est encore rouge aujourd'hui. | They say the earth on that hill is still red to this day.
++ ikan todak | espadon ; poisson au bec pointu | swordfish; needle-nosed fish
++ beribu-ribu | des milliers | thousands
++ melompat | sauter | to jump
++ menyerang | attaquer | to attack
++ raja | roi | king
++ dibuat | être fait | to be done
++ bernama | s'appeler | to be named
++ kata | dire (dans un récit) | to say (in a story)
++ membunuh | tuer | to kill
++ tanah | terre | earth; soil
++ bukit | colline | hill
+? Apa masalah Singapura? | Quel est le problème de Singapour ? | What is Singapore's problem? >> Ikan todak menyerang orang di pantai. | Les espadons attaquent les gens sur la plage. | Swordfish attack people on the beach.
+? Kenapa raja takut kepada budak itu? | Pourquoi le roi a-t-il peur de l'enfant ? | Why is the king afraid of the boy? >> Kerana budak itu terlalu pandai. | Parce que l'enfant est trop malin. | Because the boy is too clever.

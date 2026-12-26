@@ -1,0 +1,501 @@
+# mot | nature | français | english | image | options
+# image : la clé du dessin de xuehanyu (illustration ou animation), « *nom » = scenes-my.js, vide = pas d'image
+# options (séparées par « ; ») : f=formes acceptées dans les phrases ; e=graphie avec é pour le « e » ouvert (sinon e = [ə]) ;
+#   c=classificateur ; s=découpage en syllabes imposé ; a=1 : le « a » final reste un [a] ; n=note fr // note en
+## 1 salut
+selamat|adj|sain et sauf ; (mot des souhaits)|safe; (greeting word)|*selamat|n=« Selamat » ouvre tous les souhaits : selamat pagi, selamat makan (bon appétit), selamat hari jadi (joyeux anniversaire). // “Selamat” opens every wish: selamat pagi, selamat makan (enjoy your meal), selamat hari jadi (happy birthday).
+selamat pagi|expr|bonjour (le matin)|good morning|早
+selamat petang|expr|bon après-midi|good afternoon|下午
+selamat malam|expr|bonsoir ; bonne nuit|good evening; good night|*malam
+selamat datang|expr|bienvenue|welcome|请
+selamat tinggal|expr|au revoir (dit par celui qui part)|goodbye (said by the one leaving)||n=Celui qui part dit « selamat tinggal » à celui qui reste, et celui qui reste répond « selamat jalan ». // The one leaving says “selamat tinggal” to the one staying, who answers “selamat jalan”.
+selamat jalan|expr|au revoir ; bon voyage (dit à celui qui part)|goodbye; have a good trip (said to the one leaving)|再见
+jumpa lagi|expr|à bientôt|see you again|
+apa khabar|expr|comment ça va ?|how are you?|怎么样|n=On répond « khabar baik » : les nouvelles sont bonnes. // The answer is “khabar baik”: the news is good.
+khabar baik|expr|ça va bien|I'm fine|好
+terima kasih|expr|merci|thank you|谢谢
+sama-sama|expr|de rien|you're welcome|不客气
+maaf|expr|pardon ; désolé|sorry|对不起
+tidak apa|expr|ce n'est pas grave|it's all right; never mind|没关系|f=tak apa
+tolong|v|s'il te plaît (pour demander un service) ; aider|please (asking for help); to help|帮|f=menolong;n=« Tolong » demande un service, « sila » invite l'autre à faire quelque chose pour lui-même. // “Tolong” asks for a favour, “sila” invites someone to do something for themselves.
+sila|part|je vous en prie ; veuillez|please (inviting)|位
+ya|expr|oui|yes|对
+tidak|adv|non ; ne… pas (verbe, adjectif)|no; not (verb, adjective)|不|f=tak;n=À l'oral, on dit surtout « tak ». // In speech, people mostly say “tak”.
+bukan|adv|non ; ce n'est pas (nom)|no; is not (noun)|错|n=« Bukan » nie un nom : bukan guru. « Tidak » nie un verbe ou un adjectif : tidak mahal. // “Bukan” negates a noun: bukan guru. “Tidak” negates a verb or adjective: tidak mahal.
+## 1 personne
+saya|pron|je ; moi ; mon|I; me; my|我
+awak|pron|tu ; toi ; ton|you; your|你|n=Avec un inconnu, on dit plutôt « encik » (monsieur) ou « cik » / « puan » (madame). // With strangers, prefer “encik” (sir) or “cik” / “puan” (madam).
+dia|pron|il ; elle|he; she|他|n=« Dia » vaut pour un homme comme pour une femme. // “Dia” is used for men and women alike.
+kita|pron|nous (toi compris)|we (including you)|我们
+kami|pron|nous (sans toi)|we (not including you)|们|n=« Kita » inclut la personne à qui l'on parle, « kami » l'exclut. // “Kita” includes the person you talk to, “kami” leaves them out.
+mereka|pron|ils ; elles|they|他们|e=meréka
+encik|n|monsieur|Mr; sir|先生
+puan|n|madame (femme mariée)|Mrs; madam|女士
+cik|n|mademoiselle ; madame|Miss; Ms|女朋友
+nama|n|nom|name|*nama
+orang|n|personne ; gens|person; people|人|f=seorang;n=Sert aussi à compter les personnes : dua orang guru. // Also used to count people: dua orang guru.
+keluarga|n|famille|family|家人|c=buah
+ibu|n|mère ; maman|mother; mum|妈妈|f=emak,mak
+ayah|n|père ; papa|father; dad|爸爸|f=bapa
+abang|n|grand frère|older brother|哥哥|n=On appelle aussi « abang » un homme un peu plus âgé que soi, par exemple un vendeur. // “Abang” is also used to address a man slightly older than you, such as a vendor.
+kakak|n|grande sœur|older sister|姐姐|f=kak
+adik|n|petit frère ; petite sœur|younger brother or sister|弟弟
+anak|n|enfant (de quelqu'un)|child (of someone)|儿子
+budak|n|enfant|child; kid|孩子
+nenek|n|grand-mère|grandmother|奶奶|e=nénék
+datuk|n|grand-père|grandfather|爷爷|f=atuk
+suami|n|mari|husband|丈夫
+isteri|n|femme ; épouse|wife|妻子|s=is-te-ri
+kawan|n|ami|friend|朋友
+lelaki|n|homme ; garçon|man; boy; male|男
+perempuan|n|femme ; fille|woman; girl; female|女
+guru|n|professeur|teacher|老师|f=cikgu;n=On appelle son professeur « cikgu ». // Pupils call their teacher “cikgu”.
+murid|n|élève|pupil|小学生
+pelajar|n|étudiant|student|学生
+doktor|n|médecin|doctor|医生
+## 1 nombre
+sifar|num|zéro|zero|零|f=kosong
+satu|num|un|one|一
+dua|num|deux|two|二
+tiga|num|trois|three|三
+empat|num|quatre|four|四
+lima|num|cinq|five|五
+enam|num|six|six|六
+tujuh|num|sept|seven|七
+lapan|num|huit|eight|八
+sembilan|num|neuf|nine|九
+sepuluh|num|dix|ten|十
+belas|num|-ze ; dix-… (de 12 à 19)|-teen (12 to 19)||f=sebelas;n=Onze se dit « sebelas », puis dua belas (12), tiga belas (13)… // Eleven is “sebelas”, then dua belas (12), tiga belas (13)…
+puluh|num|dizaine : dua puluh = 20|tens: dua puluh = 20|
+ratus|num|centaine ; cent|hundred|百|f=seratus;n=« Un » devient « se- » : seratus (100), seribu (1000). // “One” becomes “se-”: seratus (100), seribu (1000).
+ribu|num|millier ; mille|thousand|千|f=seribu
+banyak|adj|beaucoup|many; much|多
+sedikit|adv|un peu ; peu|a little; few|少|f=sikit
+semua|pron|tous ; tout|all; everything|都
+buah|clf|fruit ; (classificateur des grandes choses)|fruit; (counter for large things)|水果|f=sebuah,buah-buahan;n=Sert à compter les maisons, voitures, livres… : dua buah rumah. // Used to count houses, cars, books…: dua buah rumah.
+ekor|clf|queue ; (classificateur des animaux)|tail; (counter for animals)|狗|f=seekor;e=ékor;n=Sert à compter les animaux : tiga ekor kucing. // Used to count animals: tiga ekor kucing.
+## 1 question
+apa|q|quoi ; que|what|什么|f=apakah
+siapa|q|qui|who|谁|f=siapakah
+mana|q|où ; quel|where; which|哪里|n=« Di mana » : où (on est) ; « ke mana » : où (on va) ; « dari mana » : d'où. // “Di mana”: where (at); “ke mana”: where to; “dari mana”: where from.
+bila|q|quand|when|时间
+berapa|q|combien|how many; how much|多少
+kenapa|q|pourquoi|why|为什么
+bagaimana|q|comment|how|怎么|f=macam mana;s=ba-gai-ma-na
+## 1 lieu
+ini|pron|ceci ; ce… -ci|this|这
+itu|pron|cela ; ce… -là|that|那
+sini|adv|ici|here|这里
+sana|adv|là-bas|there|那里|f=situ
+di|prep|à ; dans (où l'on est)|at; in (location)|在
+ke|prep|à ; vers (où l'on va)|to (direction)|去
+dari|prep|de ; depuis (d'où l'on vient)|from|从|f=daripada
+dalam|prep|dans ; à l'intérieur|in; inside|里
+luar|n|dehors|outside|外
+atas|n|dessus ; sur|on; on top|上面
+bawah|n|dessous ; sous|under; below|下面
+depan|n|devant ; prochain|front; next|前面|f=hadapan;n=« Tahun depan », l’année devant nous : l’an prochain. « Tahun lalu » : l’an dernier. // “Tahun depan”, the year ahead: next year. “Tahun lalu”: last year.
+belakang|n|derrière|back; behind|后面
+sebelah|n|à côté ; côté|beside; side|旁边
+kiri|n|gauche|left|左
+kanan|n|droite|right|右
+dekat|adj|proche ; près de|near|近
+jauh|adj|loin|far|远
+tempat|n|endroit ; place|place|*tempat
+rumah|n|maison|house; home|家|c=buah
+bilik|n|chambre ; pièce|room|房间|c=buah
+tandas|n|toilettes|toilet|洗手间
+sekolah|n|école|school|学校|c=buah
+kelas|n|classe ; cours|class|教室
+pejabat|n|bureau (lieu)|office|公司
+hospital|n|hôpital|hospital|医院
+kedai|n|magasin|shop|商店|c=buah
+pasar|n|marché|market|*pasar
+restoran|n|restaurant|restaurant|饭店|e=réstoran
+hotel|n|hôtel|hotel|酒店|e=hotél
+stesen|n|gare ; station|station|车站|e=stésén
+lapangan terbang|n|aéroport|airport|机场
+bandar|n|ville|town; city|*bandar
+kampung|n|village|village|*kampung
+jalan|n|route ; rue|road; street|路|f=berjalan;n=« Berjalan », c'est marcher. // “Berjalan” means to walk.
+laut|n|mer|sea|*laut
+pulau|n|île|island|*pulau|c=buah
+## 1 verbe
+ada|v|avoir ; il y a ; être là|to have; there is; to be present|有
+makan|v|manger|to eat|吃
+minum|v|boire|to drink|喝
+tidur|v|dormir|to sleep|睡觉
+bangun|v|se lever ; se réveiller|to get up; to wake up|起床
+mandi|v|se laver ; se doucher|to take a shower|*mandi
+pergi|v|aller ; partir|to go|出门|f=pi
+datang|v|venir|to come|来
+balik|v|rentrer ; retourner|to go back; to return|回
+duduk|v|s'asseoir ; habiter|to sit; to live|坐
+tinggal|v|habiter ; rester|to live; to stay|住
+baca|v|lire|to read|读|f=membaca
+tulis|v|écrire|to write|写|f=menulis
+dengar|v|écouter ; entendre|to listen; to hear|听|f=mendengar
+tengok|v|regarder ; voir|to look; to watch|看|e=téngok
+cakap|v|parler ; dire|to speak; to say|说话|f=bercakap
+belajar|v|apprendre ; étudier|to learn; to study|学习
+kerja|n|travail ; travailler|work; to work|工作|f=bekerja
+main|v|jouer|to play|玩|f=bermain
+beli|v|acheter|to buy|买|f=membeli
+jual|v|vendre|to sell|卖|f=menjual
+bayar|v|payer|to pay|*bayar|f=membayar
+suka|v|aimer (bien)|to like|喜欢
+mahu|v|vouloir|to want|要|f=nak;n=À l'oral, on dit surtout « nak ». // In speech, people mostly say “nak”.
+boleh|v|pouvoir ; d'accord|can; may; okay|可以|e=boléh;n=« Boleh ? — Boleh ! » : c'est la question et la réponse les plus utiles du pays. // “Boleh? — Boleh!”: the most useful question and answer in the country.
+tahu|v|savoir|to know|知道
+faham|v|comprendre|to understand|懂
+buka|v|ouvrir ; allumer|to open; to turn on|开|f=membuka,dibuka
+tutup|v|fermer ; éteindre|to close; to turn off|*tutup|f=menutup,ditutup
+masak|v|cuisiner ; cuit, mûr|to cook; cooked, ripe|做饭|f=memasak
+tunggu|v|attendre|to wait|等|f=menunggu
+beri|v|donner|to give|给|f=memberi,bagi
+ambil|v|prendre|to take|拿|f=mengambil
+masuk|v|entrer|to enter|进
+naik|v|monter ; prendre (un transport)|to go up; to ride|上
+buat|v|faire|to do; to make|做|f=membuat
+cari|v|chercher|to look for|找|f=mencari
+tanya|v|demander ; poser une question|to ask|问|f=bertanya
+jumpa|v|rencontrer ; retrouver|to meet; to find|见|f=berjumpa
+sayang|v|aimer ; chéri|to love; dear|爱
+## 1 nourriture
+nasi|n|riz (cuit)|(cooked) rice|*nasi
+nasi lemak|n|nasi lemak (riz au lait de coco)|nasi lemak (coconut milk rice)|*nasilemak
+air|n|eau ; boisson|water; drink|水|s=a-ir
+teh|n|thé|tea|茶|e=téh
+kopi|n|café (boisson)|coffee|咖啡
+susu|n|lait|milk|牛奶
+roti|n|pain|bread|面包
+ayam|n|poule ; poulet|chicken|*ayam|c=ekor
+ikan|n|poisson|fish|鱼|c=ekor
+telur|n|œuf|egg|鸡蛋|c=biji
+sayur|n|légumes|vegetables|菜
+mi|n|nouilles|noodles|面
+epal|n|pomme|apple|苹果|e=épal;c=biji
+pisang|n|banane|banana|*pisang|c=biji
+sarapan|n|petit déjeuner|breakfast|早饭
+sedap|adj|bon ; délicieux|tasty; delicious|好吃
+lapar|adj|qui a faim|hungry|*lapar
+dahaga|adj|qui a soif|thirsty|*dahaga
+manis|adj|sucré|sweet|*manis
+pedas|adj|épicé ; piquant|spicy; hot|*pedas
+## 1 objet
+meja|n|table|table|桌子|e=méja;c=buah
+kerusi|n|chaise|chair|椅子|c=buah
+pintu|n|porte|door|门
+buku|n|livre|book|书|c=buah
+pen|n|stylo|pen|笔|e=pén;c=batang
+beg|n|sac|bag|书包|e=bég;c=buah
+telefon|n|téléphone|telephone|手机|f=menelefon;e=téléfon;c=buah
+komputer|n|ordinateur|computer|电脑|c=buah;s=kom-pu-ter
+baju|n|vêtement ; chemise|clothes; shirt|衣服|c=helai
+kasut|n|chaussure|shoe|*kasut
+duit|n|argent|money|钱|f=wang
+harga|n|prix|price|*harga
+ringgit|n|ringgit (monnaie de Malaisie)|ringgit (Malaysian currency)|元
+kunci|n|clé|key|*kunci
+cawan|n|tasse|cup|杯子|f=secawan
+jam|n|heure (durée) ; montre|hour; clock; watch|手表
+tiket|n|billet|ticket|票|e=tikét;c=keping
+kereta|n|voiture|car|车|e=keréta;c=buah
+bas|n|bus|bus|公交车|c=buah
+kereta api|n|train|train|火车|e=keréta api
+kapal terbang|n|avion|aeroplane|飞机|c=buah
+teksi|n|taxi|taxi|出租车|e=téksi;c=buah
+basikal|n|vélo|bicycle|*basikal|c=buah
+## 1 temps
+hari|n|jour|day|日
+hari ini|adv|aujourd'hui|today|今天
+semalam|adv|hier|yesterday|昨天|f=kelmarin
+esok|adv|demain|tomorrow|明天|e=ésok
+sekarang|adv|maintenant|now|现在
+nanti|adv|tout à l'heure ; plus tard|later|
+kemudian|adv|ensuite|then; afterwards|后
+pagi|n|matin|morning|早上
+tengah hari|n|midi|noon|中午
+petang|n|après-midi ; soirée|afternoon; evening|*petang
+malam|n|soir ; nuit|evening; night|晚上
+pukul|n|… heures (à l'horloge)|o'clock|点|n=« Pukul tiga » : trois heures. « Tiga jam » : pendant trois heures. // “Pukul tiga”: three o'clock. “Tiga jam”: for three hours.
+minit|n|minute|minute|分钟
+minggu|n|semaine|week|星期
+bulan|n|mois ; lune|month; moon|月
+tahun|n|an ; année|year|年|f=setahun
+Isnin|n|lundi|Monday|*w1
+Selasa|n|mardi|Tuesday|*w2
+Rabu|n|mercredi|Wednesday|*w3
+Khamis|n|jeudi|Thursday|*w4
+Jumaat|n|vendredi|Friday|*w5|s=ju-ma-at
+Sabtu|n|samedi|Saturday|*w6
+Ahad|n|dimanche|Sunday|*w7
+sudah|adv|déjà ; (action accomplie)|already; (completed action)|已经|f=dah
+belum|adv|pas encore|not yet|*belum
+akan|adv|(futur) aller faire|will; going to|快要
+sedang|adv|en train de|in the middle of|正在|f=tengah
+## 1 description
+besar|adj|grand ; gros|big|大
+kecil|adj|petit|small|小
+baru|adj|nouveau ; neuf ; tout juste|new; just now|新|f=baharu
+lama|adj|vieux (chose) ; longtemps|old (thing); a long time|一会儿
+baik|adj|bon ; bien ; gentil|good; well; kind|不错
+cantik|adj|beau ; joli|beautiful; pretty|漂亮
+mahal|adj|cher|expensive|贵
+murah|adj|bon marché|cheap|便宜
+panas|adj|chaud|hot|热
+sejuk|adj|froid ; frais|cold; cool|冷
+tinggi|adj|haut ; grand (taille)|tall; high|高
+panjang|adj|long|long|长
+sakit|adj|malade ; qui a mal|ill; sore|生病
+penat|adj|fatigué|tired|累|f=letih
+sibuk|adj|occupé|busy|忙
+gembira|adj|content ; joyeux|happy|高兴
+cepat|adj|rapide ; vite|fast; quick|快
+perlahan|adj|lent ; doucement|slow; softly|慢|f=perlahan-lahan
+betul|adj|juste ; correct ; vrai|right; correct|真
+salah|adj|faux ; tort|wrong|*salah
+warna|n|couleur|colour|颜色|f=berwarna
+merah|adj|rouge|red|红色|e=mérah
+biru|adj|bleu|blue|*biru
+hijau|adj|vert|green|绿色
+kuning|adj|jaune|yellow|*kuning
+putih|adj|blanc|white|白色
+hitam|adj|noir|black|黑色
+## 1 corps
+kepala|n|tête|head|头
+perut|n|ventre|stomach; belly|*perut
+## 1 nature
+hujan|n|pluie ; pleuvoir|rain; to rain|雨
+bunga|n|fleur|flower|花
+pokok|n|arbre|tree|*pokok|c=batang
+kucing|n|chat|cat|猫|c=ekor
+anjing|n|chien|dog|狗|c=ekor
+burung|n|oiseau|bird|鸟|c=ekor
+## 1 langue
+bahasa|n|langue|language|说
+Melayu|adj|malais|Malay|*melayu|n=« Bahasa Melayu » : la langue malaise, langue nationale de la Malaisie, du Brunei et de Singapour. // “Bahasa Melayu”: the Malay language, national language of Malaysia, Brunei and Singapore.
+Inggeris|adj|anglais|English|*inggeris|s=Ing-ge-ris
+Perancis|adj|français ; France|French; France|*perancis
+## 1 petit mot
+dan|conj|et|and|和
+atau|conj|ou|or|还是
+tetapi|conj|mais|but|但是|f=tapi
+kerana|conj|parce que|because|因为|f=sebab
+dengan|prep|avec|with|跟
+untuk|prep|pour|for|送
+yang|conj|qui ; que ; celui qui|who; which; the one that|哪|n=« Baju yang merah » : la chemise qui est rouge, la rouge. // “Baju yang merah”: the shirt that is red, the red one.
+juga|adv|aussi|also; too|也
+sangat|adv|très|very|很|n=« Sangat » se place avant l'adjectif, « sekali » après : sangat besar, besar sekali. // “Sangat” goes before the adjective, “sekali” after it: sangat besar, besar sekali.
+sekali|adv|très (après l'adjectif) ; une fois|very (after the adjective); once|非常
+terlalu|adv|trop|too (much)|太
+sahaja|adv|seulement|only|只|f=saja
+lagi|adv|encore ; plus|again; more|再
+selalu|adv|toujours ; souvent|always; often|经常
+jangan|adv|ne… pas ! (interdiction)|don't!|别
+jom|part|allons-y ; on y va|let's; let's go|一起
+## 2 personne
+anda|pron|vous (écrit, publicité)|you (writing, adverts)|您
+ialah|v|être (entre deux noms)|is; are (between nouns)|是|n=À l'oral, on l'omet : Dia guru. À l'écrit : Dia ialah guru. // Left out in speech: Dia guru. In writing: Dia ialah guru.
+bayi|n|bébé|baby|*bayi
+jiran|n|voisin|neighbour|*jiran
+tetamu|n|invité|guest|介绍
+pelancong|n|touriste|tourist|旅游
+pemandu|n|chauffeur|driver|打车|f=memandu;n=« Pe- » désigne celui qui fait l'action : memandu (conduire) → pemandu. // “Pe-” names the person who does it: memandu (to drive) → pemandu.
+penjual|n|vendeur|seller; vendor|*penjual|f=peniaga
+umur|n|âge|age|岁|f=berumur
+lahir|v|naître|to be born|小时候|f=dilahirkan
+kahwin|v|se marier|to get married|*kahwin|f=berkahwin
+hari jadi|n|anniversaire|birthday|生日
+hadiah|n|cadeau|present; gift|*hadiah
+## 2 corps
+mata|n|œil|eye|眼睛
+telinga|n|oreille|ear|听见
+hidung|n|nez|nose|*hidung
+mulut|n|bouche|mouth|口
+gigi|n|dent|tooth|*gigi
+tangan|n|main ; bras|hand; arm|手
+kaki|n|pied ; jambe|foot; leg|*kaki
+badan|n|corps|body|身体
+rambut|n|cheveux|hair|*rambut
+demam|n|fièvre ; avoir de la fièvre|fever; to have a fever|病
+ubat|n|médicament|medicine|药
+klinik|n|cabinet médical ; clinique|clinic|看病
+sihat|adj|en bonne santé|healthy|运动
+## 2 maison
+dapur|n|cuisine|kitchen|*dapur
+tingkap|n|fenêtre|window|*tingkap
+katil|n|lit|bed|床
+televisyen|n|télévision|television|电视|e=télévisyén
+lampu|n|lampe|lamp; light|*lampu
+gambar|n|photo ; image|picture; photo|画|c=keping
+surat|n|lettre ; courrier|letter|*surat
+kertas|n|papier|paper|*kertas|c=keping
+barang|n|affaires ; marchandise|things; goods|东西|f=barang-barang
+seluar|n|pantalon|trousers|裤子|c=helai
+topi|n|chapeau ; casquette|hat; cap|*topi
+payung|n|parapluie|umbrella|*payung
+dompet|n|portefeuille|wallet|*dompet|e=dompét
+pinggan|n|assiette|plate|*pinggan
+sudu|n|cuillère|spoon|*sudu
+garfu|n|fourchette|fork|*garpu|f=garpu
+pisau|n|couteau|knife|*pisau
+bersih|adj|propre|clean|*bersih|f=membersihkan
+kotor|adj|sale|dirty|*kotor
+cuci|v|laver ; nettoyer|to wash; to clean|洗|f=mencuci
+pakai|v|porter ; utiliser|to wear; to use|穿|f=memakai
+guna|v|utiliser|to use|*guna|f=menggunakan,gunakan
+## 2 nourriture
+daging|n|viande|meat|肉
+kuih|n|petit gâteau traditionnel|traditional cake; snack|*kuih
+kek|n|gâteau|cake|*kek|e=kék
+ais|n|glace ; glaçons|ice|*ais|s=ais
+gula|n|sucre|sugar|*gula
+garam|n|sel|salt|*garam
+durian|n|durian|durian|*durian|c=biji
+kelapa|n|noix de coco|coconut|*kelapa|c=biji
+nanas|n|ananas|pineapple|*nanas|c=biji
+betik|n|papaye|papaya|*betik|c=biji
+mangga|n|mangue|mango|*mangga|c=biji
+kenyang|adj|rassasié|full (after eating)|*kenyang
+masam|adj|acide|sour|*masam
+pesan|v|commander ; laisser un message|to order; to leave a message|*pesan|f=memesan
+menu|n|menu ; carte|menu|*menu|e=ménu
+bungkus|v|emballer ; à emporter|to wrap; to take away|包|f=membungkus,sebungkus
+## 2 ville
+bank|n|banque|bank|*bank|c=buah
+masjid|n|mosquée|mosque|*masjid|c=buah
+pasar malam|n|marché de nuit|night market|*pasarmalam
+kedai kopi|n|café (lieu)|coffee shop|*kedaikopi
+taman|n|parc ; jardin|park; garden|*taman
+negara|n|pays|country|国|c=buah
+simpang|n|carrefour|junction|*simpang|f=persimpangan
+lampu isyarat|n|feu de circulation|traffic light|*lampuisyarat
+terus|adv|tout droit ; directement|straight on; directly|往
+belok|v|tourner|to turn|*belok|e=bélok;f=membelok
+antara|prep|entre|between|*antara
+seberang|n|en face ; de l'autre côté|opposite side; across|过去
+motosikal|n|moto|motorcycle|*motosikal|c=buah
+bot|n|bateau|boat|*bot|c=buah
+LRT|n|métro aérien (LRT)|light rail (LRT)|地铁|s=LRT;f=MRT
+turun|v|descendre|to go down; to get off|下
+keluar|v|sortir|to go out; to exit|出
+sampai|v|arriver ; jusqu'à|to arrive; until|到
+lalu|v|passer ; dernier (passé)|to pass; last|过|f=melalui
+peta|n|carte ; plan|map|*peta
+diskaun|n|réduction|discount|*diskaun|s=dis-kaun
+sen|n|sen (centime)|sen (cent)|*sen|e=sén
+resit|n|reçu ; ticket de caisse|receipt|*resit|e=résit
+## 2 nature
+cuaca|n|temps (météo)|weather|天气
+matahari|n|soleil|sun|晴
+langit|n|ciel|sky|天
+angin|n|vent|wind|*angin
+awan|n|nuage|cloud|阴
+gunung|n|montagne|mountain|*gunung
+sungai|n|rivière ; fleuve|river|*sungai
+hutan|n|forêt ; jungle|forest; jungle|*hutan
+pantai|n|plage|beach|*pantai
+bintang|n|étoile|star|*bintang
+harimau|n|tigre|tiger|*harimau|c=ekor
+gajah|n|éléphant|elephant|*gajah|c=ekor
+monyet|n|singe|monkey|*monyet|e=monyét;c=ekor
+nyamuk|n|moustique|mosquito|*nyamuk|c=ekor
+## 2 verbe
+hantar|v|envoyer ; déposer|to send; to drop off|打开|f=menghantar
+terima|v|recevoir ; accepter|to receive; to accept|*terima|f=menerima
+bawa|v|apporter ; emporter ; conduire|to bring; to carry; to drive|*bawa|f=membawa
+letak|v|poser ; mettre|to put|*letak|f=meletakkan
+lupa|v|oublier|to forget|忘|f=melupakan
+ingat|v|se souvenir ; penser que|to remember; to think|记得
+fikir|v|penser ; réfléchir|to think|想|f=berfikir
+rasa|v|sentir ; trouver que ; goût|to feel; to taste|觉得|f=merasa,berasa
+harap|v|espérer|to hope|希望|f=berharap
+mula|v|commencer|to start|开始|f=bermula,mulai
+habis|v|finir ; épuisé|to finish; used up|完
+siap|v|prêt ; terminé|ready; done|准备
+tukar|v|changer ; échanger|to change; to exchange|*tukar|f=menukar,bertukar
+pilih|v|choisir|to choose|哪些|f=memilih
+cuba|v|essayer|to try||f=mencuba
+ajar|v|enseigner|to teach|教|f=mengajar
+jawab|v|répondre|to answer|*jawab|f=menjawab
+panggil|v|appeler|to call|叫|f=memanggil,dipanggil
+lari|v|courir|to run|跑步|f=berlari
+renang|v|nager|to swim|游泳|f=berenang
+nyanyi|v|chanter|to sing|唱|f=menyanyi
+tari|v|danser|to dance|跳舞|f=menari
+ketawa|v|rire|to laugh|笑
+menangis|v|pleurer|to cry|*menangis
+senyum|v|sourire|to smile|快乐|f=tersenyum
+rehat|v|se reposer ; pause|to rest; break|休息|f=berehat;e=réhat
+jemput|v|inviter ; aller chercher|to invite; to pick up|*jemput|f=menjemput
+lawat|v|visiter|to visit|外国|f=melawat
+cuti|n|vacances ; congé|holiday; leave|*cuti|f=bercuti
+jatuh|v|tomber|to fall|*jatuh|f=terjatuh
+hidup|v|vivre ; vie ; vivant|to live; life; alive|动
+## 2 loisir
+lagu|n|chanson|song|歌
+filem|n|film|film|电影
+muzik|n|musique|music|*muzik
+bola|n|balle ; ballon ; football|ball; football|足球|c=biji
+badminton|n|badminton|badminton|*badminton
+sukan|n|sport|sport|篮球|f=bersukan
+layang-layang|n|cerf-volant|kite|*layang
+cerita|n|histoire|story|有意思|f=bercerita
+berita|n|nouvelles ; informations|news|*berita
+## 2 étude
+universiti|n|université|university|大学|c=buah
+peperiksaan|n|examen|exam|考试|s=pe-pe-rik-sa-an
+soalan|n|question|question|问题|s=so-a-lan
+perkataan|n|mot|word|*perkataan|s=per-ka-ta-an
+kamus|n|dictionnaire|dictionary|本|c=buah
+mudah|adj|facile|easy|*mudah
+susah|adj|difficile|difficult|*susah
+penting|adj|important|important|啊|f=pentingnya
+Cina|adj|chinois ; Chine|Chinese; China|*cina
+## 2 description
+muda|adj|jeune|young|小朋友
+tua|adj|vieux ; âgé|old (person)|*tua
+pendek|adj|court ; petit (taille)|short|*pendek|e=péndék
+rendah|adj|bas|low|*rendah
+kuat|adj|fort|strong; loud|*kuat
+sedih|adj|triste|sad|*sedih
+marah|adj|en colère ; se fâcher|angry|*marah
+takut|adj|avoir peur|afraid|*takut
+pandai|adj|doué ; intelligent|clever; good at|会
+rajin|adj|travailleur|hard-working|上班
+malas|adj|paresseux|lazy|没意思
+seronok|adj|amusant ; super|fun; enjoyable|好玩儿
+penuh|adj|plein|full|*penuh
+sama|adj|pareil ; même|same|*sama|f=bersama,bersama-sama
+lain|adj|autre ; différent|other; different|*lain|s=la-in
+lambat|adj|en retard ; lent|late; slow|晚|f=lewat
+awal|adj|tôt ; en avance|early|*awal
+gelap|adj|sombre|dark|*gelap
+## 2 petit mot
+lebih|adv|plus (comparaison)|more|比
+paling|adv|le plus|the most|最
+sikit-sikit|adv|petit à petit|little by little|一点儿
+hampir|adv|presque|almost|离
+mungkin|adv|peut-être|maybe|可能
+mesti|adv|devoir ; il faut|must|正
+perlu|adv|avoir besoin de ; falloir|to need; necessary|让
+pernah|adv|avoir déjà (fait) une fois|ever; have once|过
+masih|adv|encore ; toujours|still|还
+setiap|adj|chaque|every; each|每|f=tiap-tiap
+kadang-kadang|adv|parfois|sometimes|有时
+jarang|adv|rarement|rarely|*jarang
+tadi|adv|tout à l'heure (passé)|just now; earlier|*tadi
+dahulu|adv|autrefois ; d'abord|in the past; first|从小|f=dulu
+sebelum|prep|avant (de)|before|前|f=sebelumnya
+selepas|prep|après|after|下课|f=lepas
+semasa|conj|pendant ; quand|while; when|时候|f=ketika
+kalau|conj|si|if|*kalau|f=jika
+jadi|conj|alors ; donc ; devenir|so; to become|所以|f=menjadi
+tentang|prep|au sujet de|about|事
+seperti|prep|comme|like; such as|这样|f=macam
+walaupun|conj|bien que|although|虽然|s=wa-lau-pun
+helai|clf|(classificateur : tissu, feuille)|(counter: cloth, sheets)|件|f=sehelai
+batang|clf|(classificateur : choses longues)|(counter: long things)|条|f=sebatang
+biji|clf|(classificateur : petites choses rondes) ; graine|(counter: small round things); seed|个|f=sebiji
+keping|clf|(classificateur : choses plates)|(counter: flat things)|*keping|f=sekeping
