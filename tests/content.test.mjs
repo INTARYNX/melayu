@@ -7,6 +7,7 @@ import { createRequire } from 'node:module';
 import { ROOT, syllables, pronounce, affix } from '../scripts/lib.mjs';
 import { check } from '../scripts/check.mjs';
 import { buildData } from '../scripts/data.mjs';
+import { enPath, frPath } from '../scripts/english.mjs';
 
 const require = createRequire(import.meta.url), data = buildData(), at = f => path.join(ROOT, f);
 
@@ -61,7 +62,7 @@ test('sons : un fichier par mot, réplique et phrase', () => {
   assert.equal(Object.keys(index).length, data.audio.length);
 });
 test('pages construites : liens et ressources locales existent, aucun identifiant en double', { skip: !fs.existsSync(at('index.html')) }, () => {
-  const files = fs.readdirSync(ROOT).filter(f => f.endsWith('.html')).concat(['mot', 'textes', 'contes', 'dialogues', 'grammaire'].flatMap(d => [d, 'en/' + d]).concat('en').flatMap(d => fs.readdirSync(at(d)).filter(f => f.endsWith('.html')).map(f => `${d}/${f}`)));
+  const files = fs.readdirSync(ROOT).filter(f => f.endsWith('.html')).concat(['mot', 'textes', 'contes', 'dialogues', 'grammaire', 'en', 'en/word', 'en/texts', 'en/folk-tales', 'en/dialogues', 'en/grammar'].flatMap(d => fs.readdirSync(at(d)).filter(f => f.endsWith('.html')).map(f => `${d}/${f}`)));
   assert.ok(files.length > 500);
   const seen = new Map(), exists = f => seen.get(f) ?? (seen.set(f, fs.existsSync(at(f))), seen.get(f));
   for (const f of files) {
@@ -85,7 +86,11 @@ test('référencement : chaque page a sa sœur dans l’autre langue, un titre c
   const all = new Set(urls);
   for (const u of urls) {
     const en = u.startsWith('en/'), html = fs.readFileSync(at(u === '' || u.endsWith('/') ? u + 'index.html' : u), 'utf8'), one = rx => html.match(rx)?.[1];
-    assert.ok(all.has(en ? u.slice(3) : 'en/' + u), u);
+    const twin = l => one(new RegExp(`hreflang="${l}" href="https://[^/]+/([^"]*)"`));
+    assert.equal(twin(en ? 'en' : 'fr'), u);
+    assert.ok(all.has(twin(en ? 'fr' : 'en')), u);
+    assert.equal(enPath(twin('fr')), twin('en'), u); assert.equal(frPath(twin('en')), twin('fr'), u);
+    if (en) assert.doesNotMatch(u, /^en\/(mot|textes|contes|grammaire|vocabulaire|sons)/);
     assert.equal(one(/<html lang="(\w+)"/), en ? 'en' : 'fr', u);
     assert.ok(one(/rel="canonical" href="https:\/\/[^/]+\/([^"]*)"/) === u, u);
     assert.equal((html.match(/hreflang="(fr|en|x-default)" href="https/g) || []).length, 3, u);

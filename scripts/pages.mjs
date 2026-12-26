@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { ROOT, SARAWAK, isSarawak } from './lib.mjs';
-import { toEnglish, fitTitle, fitDesc, jsonLd } from './english.mjs';
+import { enPath, toEnglish, fitTitle, fitDesc, jsonLd } from './english.mjs';
 import { sarawakPages } from './sarawak-page.mjs';
 
 const { CATS } = createRequire(import.meta.url)('../dict-search.js');
@@ -34,14 +34,16 @@ export function site({ config, version, data }) {
 
   // ---------------------------------------------------------------- habillage commun
   const canon = file => file.replace(/(^|\/)index\.html$/, '$1');
-  /** `file` : l'adresse de la page française ; la version anglaise est la même sous en/. `trail` : le fil d'Ariane, pour les moteurs de recherche. */
+  /** Qui a choisi l'anglais passe tout de suite à la page anglaise ; hors ligne, core.js traduit la page française sur place. */
+  const TWIN = `<script>try{const p=new URLSearchParams(location.search),l=p.get('lang')||JSON.parse(localStorage.getItem('melayu.lang'));if(!l)localStorage.setItem('melayu.lang','"fr"');else if(l==='en'&&navigator.onLine){p.delete('lang');const q=p.toString();location.replace(document.documentElement.dataset.alt+(q?'?'+q:'')+location.hash)}}catch{}</script>\n`;
+  /** `file` : l'adresse de la page française ; enPath() donne celle de la version anglaise. `trail` : le fil d'Ariane, pour les moteurs de recherche. */
   const head = ({ lang, root, file, title, desc, css, index = true, trail }) => {
-    const alt = lang === 'en' ? `${root}${file}` : `${root}en/${file}`, own = lang === 'en' ? `en/${canon(file)}` : canon(file), pages = lang === 'en' ? root.replace('../', '') : root;
+    const alt = lang === 'en' ? `${root}${file}` : `${root}${enPath(file)}`, own = canon(lang === 'en' ? enPath(file) : file), words = lang === 'en' ? `${root}en/word/` : `${root}mot/`;
     return `<!DOCTYPE html>
-<html lang="${lang}" data-root="${root}" data-pages="${pages}" data-alt="${alt}" data-v="${version}">
+<html lang="${lang}" data-root="${root}" data-words="${words}" data-alt="${alt}" data-v="${version}">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+${lang === 'en' ? '' : TWIN}<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta name="author" content="${esc(config.author)}">
@@ -49,8 +51,8 @@ export function site({ config, version, data }) {
 <meta name="theme-color" content="#ffffff">
 ${url ? `<link rel="canonical" href="${url}/${own}">
 <link rel="alternate" hreflang="fr" href="${url}/${canon(file)}">
-<link rel="alternate" hreflang="en" href="${url}/en/${canon(file)}">
-<link rel="alternate" hreflang="x-default" href="${url}/en/${canon(file)}">
+<link rel="alternate" hreflang="en" href="${url}/${canon(enPath(file))}">
+<link rel="alternate" hreflang="x-default" href="${url}/${canon(enPath(file))}">
 <meta property="og:url" content="${url}/${own}">
 <meta property="og:image" content="${url}/social.png">
 <meta property="og:image:width" content="1200">
@@ -76,7 +78,7 @@ ${url ? jsonLd({ url, lang, file, own, trail, name: config.name, title, desc, ca
   const footLinks = (root, file, lang) => `<nav aria-label="Lire et réviser" data-en-label="Read and review" class="footer-levels">
     <a href="${root}textes/index.html" data-en="Texts">Textes</a> <a href="${root}contes/index.html" data-en="Folk tales">Contes</a> <a href="${root}dialogues/index.html" data-en="Dialogues">Dialogues</a> <a href="${root}grammaire/index.html" data-en="Grammar">Grammaire</a>
     <a href="${root}vocabulaire-1.html" data-en="Vocabulary 1">Vocabulaire 1</a> <a href="${root}vocabulaire-2.html" data-en="Vocabulary 2">Vocabulaire 2</a> <a href="${root}sarawak.html" data-en="Sarawak Malay">Malais de Sarawak</a>
-    ${lang === 'en' ? `<a href="${root}../${file}" hreflang="fr" lang="fr">Français</a>` : `<a href="${root}en/${file}" hreflang="en" lang="en">English</a>`}</nav>`;
+    ${lang === 'en' ? `<a href="${root}../${file}" hreflang="fr" lang="fr">Français</a>` : `<a href="${root}${enPath(file)}" hreflang="en" lang="en">English</a>`}</nav>`;
   const credit = `<span class="promise">${t('span', 'Entièrement gratuit · sans publicité · sans traçage', 'Completely free · no ads · no tracking')}</span>
     <span>© ${esc(config.name)}, ${t('span', 'un projet', 'a project by')} <a href="${config.authorUrl}" target="_blank" rel="noopener">${esc(config.author)}</a></span>`;
 
@@ -106,7 +108,7 @@ ${foot ? `  <footer class="seo-footer">${footLinks(root, file, lang)}${credit}</
 `;
   }
   const out = new Map();
-  const add = p => { out.set(p.file, page(p, 'fr')); out.set('en/' + p.file, page(p, 'en')); };
+  const add = p => { out.set(p.file, page(p, 'fr')); out.set(enPath(p.file), page(p, 'en')); };
 
   // ---------------------------------------------------------------- dictionnaire, quiz, leçons
   add({

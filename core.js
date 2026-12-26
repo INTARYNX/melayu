@@ -3,7 +3,7 @@
 // Aucune dépendance. <html data-root> donne le chemin vers la racine du site ("" ou "../").
 // =========================================================================
 const ROOT = document.documentElement.dataset.root || '';
-const PAGES = document.documentElement.dataset.pages ?? ROOT;            // les pages de la même langue : en/ a les siennes
+const WORDS = document.documentElement.dataset.words ?? ROOT + 'mot/';   // les pages de mots de la même langue
 const VERSION = document.documentElement.dataset.v || '';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -16,7 +16,7 @@ const Store = {
 const Lang = (() => {
   let forced = null;                                   // un lien peut imposer la langue : ?lang=en
   try { const p = new URLSearchParams(location.search).get('lang'); if (p === 'fr' || p === 'en') forced = p; } catch {}
-  // Une page anglaise (en/…) n'existe qu'en anglais ; une page française sait encore se traduire sur place, pour qui a déjà choisi l'anglais.
+  // Une page anglaise (en/…) n'existe qu'en anglais ; une page française renvoie vers elle qui a choisi l'anglais (script en tête de page), et se traduit sur place hors ligne.
   const english = document.documentElement.lang === 'en';
   if (english && !Store.get('lang')) Store.set('lang', 'en');
   let lang = english ? 'en' : forced || (Store.get('lang') === 'en' ? 'en' : 'fr');
@@ -168,7 +168,7 @@ const WordPop = (() => {
       if (!w) return;
       const same = w.ms.toLowerCase() === el.textContent.toLowerCase();
       const form = !same && w.forms.find(f => f.ms === el.textContent.toLowerCase());
-      html = `<b lang="ms">${esc(el.textContent)}</b>${same ? '' : ` · ${form?.of ? esc(form.of) : `<span lang="ms">${esc(w.ms)}</span>`}`}<br>${esc(w[Lang.get()])}<br><a href="${PAGES}mot/${w.id}.html" data-sheet="${w.id}">${L('Voir la fiche', 'Open the word')}</a>`;
+      html = `<b lang="ms">${esc(el.textContent)}</b>${same ? '' : ` · ${form?.of ? esc(form.of) : `<span lang="ms">${esc(w.ms)}</span>`}`}<br>${esc(w[Lang.get()])}<br><a href="${WORDS}${w.id}.html" data-sheet="${w.id}">${L('Voir la fiche', 'Open the word')}</a>`;
     } else html = `<b lang="ms">${esc(el.dataset.gm)}</b><br>${esc(L(el.dataset.gfr, el.dataset.gen))}`;
     hide();
     pop = document.createElement('div');
