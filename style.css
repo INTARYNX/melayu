@@ -83,12 +83,12 @@ button:focus-visible, a:focus-visible, select:focus-visible { outline-offset: 2p
 
 .pinyin, .say-as { font-family: var(--pinyin); }
 
-/* Fond : dégradé clair et semis de losanges inspiré du songket (tissu broché malais), en CSS pur. */
+/* Fond : dégradé clair et batik malais très pâle (bunga raya et rinceaux). */
 #paper-bg {
   position: fixed; inset: 0; z-index: 0; pointer-events: none;
   background: radial-gradient(ellipse at 45% 30%, #f7f9fd 0%, #eef2fa 60%, #dfe6f5 100%);
 }
-#paper-bg::before { content: ""; position: absolute; inset: 0; background: url(songket.svg) 0 0 / 56px 56px repeat; opacity: 0.55; }
+#paper-bg::before { content: ""; position: absolute; inset: 0; background: url(batik.svg) 50% 0 / 280px repeat; opacity: 0.13; }
 
 /* =========================================================================
    APP SHELL
@@ -524,6 +524,8 @@ footer {
   font-size: 0.75rem;
   line-height: 1.8;
 }
+/* lisière de batik */
+footer::before { content: ""; display: block; height: 18px; margin-bottom: 0.75rem; background: url(lisiere.svg) 50% 100% / 36px 18px repeat-x; opacity: 0.35; }
 footer a { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 2px; }
 @media (max-width: 800px) { footer { font-size: 0.68rem; } }
 

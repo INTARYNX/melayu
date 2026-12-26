@@ -14,7 +14,8 @@ for (const n of [192, 512]) await shoot(`icon-${n}.png`, n, n, svg.replace('<svg
 await shoot('apple-touch-icon.png', 180, 180, square.replace('<svg ', '<svg width="180" height="180" '));
 await shoot('icon-maskable-512.png', 512, 512, `<div style="width:512px;height:512px;background:#2a3c98;display:grid;place-items:center">${inner.replace('<svg ', '<svg width="400" height="400" ')}</div>`);
 await shoot('social.png', 1200, 630, `<style>@font-face{font-family:M;src:url(${b64('fonts/manrope-latin-wght-normal.woff2', 'font/woff2')});font-weight:200 800}
-  body{width:1200px;height:630px;background:url(${b64('songket.svg', 'image/svg+xml')}) 0 0/84px,#eef2fa;font-family:M;color:#161a33;padding:80px;display:flex;flex-direction:column;justify-content:center}
+  body{width:1200px;height:630px;background:#eef2fa;position:relative;font-family:M;color:#161a33;padding:80px;display:flex;flex-direction:column;justify-content:center}
+  body::before{content:'';position:absolute;inset:0;z-index:-1;background:url(${b64('batik.svg', 'image/svg+xml')}) 0 0/340px;opacity:.2}
   .p{display:flex;gap:28px;margin-top:54px}.p div{width:190px;background:#fff;border-radius:28px;padding:16px 12px 20px;text-align:center;font-weight:800;font-size:30px}.p img{width:140px;height:140px;object-fit:contain}</style>
   <div style="display:flex;align-items:center;gap:28px">${svg.replace('<svg ', '<svg width="120" height="120" ')}<div><div style="font-size:88px;font-weight:800;letter-spacing:-4px;color:#2a3c98;line-height:1">bahasa melayu</div><div style="font-size:38px;font-weight:650;margin-top:10px">Apprendre le malais librement</div></div></div>
   <div class="p">${['epal', 'kucing', 'payung', 'buku', 'kapal-terbang'].filter(w => fs.existsSync(at(`assets/img/${w}.webp`))).map(w => `<div><img src="${b64(`assets/img/${w}.webp`, 'image/webp')}"><br>${w.replace('-', ' ')}</div>`).join('')}</div>`);
