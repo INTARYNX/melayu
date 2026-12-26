@@ -88,7 +88,7 @@ button:focus-visible, a:focus-visible, select:focus-visible { outline-offset: 2p
   position: fixed; inset: 0; z-index: 0; pointer-events: none;
   background: radial-gradient(ellipse at 45% 30%, #f7f9fd 0%, #eef2fa 60%, #dfe6f5 100%);
 }
-#paper-bg::before { content: ""; position: absolute; inset: 0; background: url(batik.svg) 50% 0 / 280px repeat; opacity: 0.13; }
+#paper-bg::before { content: ""; position: absolute; inset: 0; background: url(batik.svg?v=2) 50% 0 / 280px repeat; opacity: 0.13; }
 
 /* =========================================================================
    APP SHELL

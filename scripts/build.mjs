@@ -34,7 +34,7 @@ write('robots.txt', `User-agent: *\nAllow: /\n${url ? `Sitemap: ${url}/sitemap.x
 if (url) write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${[...pages.keys()].map(f => `  <url><loc>${url}/${f.replace(/(^|\/)index\.html$/, '$1')}</loc></url>`).join('\n')}\n</urlset>\n`);
 else fs.rmSync(at('sitemap.xml'), { force: true });
 
-const shell = ['index.html', 'app.html', 'quiz.html', 'lessons.html', 'sons.html', 'favicon.svg', 'batik.svg', 'lisiere.svg', ...[...code, 'fonts/manrope.css', 'data/words.json', 'data/lessons.json'].map(f => `${f}?v=${version}`), `vendor/fontawesome/all.min.css?v=${version}`,
+const shell = ['index.html', 'app.html', 'quiz.html', 'lessons.html', 'sons.html', 'favicon.svg', 'batik.svg?v=2', 'lisiere.svg', ...[...code, 'fonts/manrope.css', 'data/words.json', 'data/lessons.json'].map(f => `${f}?v=${version}`), `vendor/fontawesome/all.min.css?v=${version}`,
   'vendor/fontawesome/webfonts/fa-solid-900.woff2', 'fonts/manrope-latin-wght-normal.woff2'];
 write('sw.js', fs.readFileSync(at('scripts/sw.template.js'), 'utf8').replace('__VERSION__', version).replace('__SHELL__', JSON.stringify(shell)));
 console.log(`${data.words.length} mots, ${data.lessons.length} dialogues, ${data.texts.length} textes et contes, ${pages.size} pages, version ${version}`);
