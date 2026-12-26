@@ -3,6 +3,7 @@
 // Aucune dépendance. <html data-root> donne le chemin vers la racine du site ("" ou "../").
 // =========================================================================
 const ROOT = document.documentElement.dataset.root || '';
+const PAGES = document.documentElement.dataset.pages ?? ROOT;            // les pages de la même langue : en/ a les siennes
 const VERSION = document.documentElement.dataset.v || '';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -15,7 +16,10 @@ const Store = {
 const Lang = (() => {
   let forced = null;                                   // un lien peut imposer la langue : ?lang=en
   try { const p = new URLSearchParams(location.search).get('lang'); if (p === 'fr' || p === 'en') forced = p; } catch {}
-  let lang = forced || (Store.get('lang') === 'en' ? 'en' : 'fr');
+  // Une page anglaise (en/…) n'existe qu'en anglais ; une page française sait encore se traduire sur place, pour qui a déjà choisi l'anglais.
+  const english = document.documentElement.lang === 'en';
+  if (english && !Store.get('lang')) Store.set('lang', 'en');
+  let lang = english ? 'en' : forced || (Store.get('lang') === 'en' ? 'en' : 'fr');
   const listeners = [];
   /** Textes fixes de la page : le français est dans le HTML, l'anglais dans data-en, data-en-html ou data-en-label. */
   function fixed(root = document) {
@@ -45,7 +49,16 @@ const Lang = (() => {
     apply();
     listeners.forEach(f => f(l));
   }
-  document.addEventListener('click', e => { const b = e.target.closest?.('.lang-switch [data-lang]'); if (b && b.dataset.lang !== lang) set(b.dataset.lang); });
+  /** Passe à la page sœur ; sur place si on revient au français d'une page française, ou hors ligne. */
+  function choose(l) {
+    const stay = english ? l === 'en' : l === 'fr' || !navigator.onLine;
+    if (stay) { set(l); return; }
+    Store.set('lang', l);
+    const q = new URLSearchParams(location.search);
+    q.delete('lang');
+    location.href = document.documentElement.dataset.alt + (q.size ? '?' + q : '') + location.hash;
+  }
+  document.addEventListener('click', e => { const b = e.target.closest?.('.lang-switch [data-lang]'); if (b && b.dataset.lang !== lang) choose(b.dataset.lang); });
   return { get: () => lang, set, apply, fixed, onChange: f => listeners.push(f) };
 })();
 /** L('texte', 'text') : le texte dans la langue de l'interface. */
@@ -155,7 +168,7 @@ const WordPop = (() => {
       if (!w) return;
       const same = w.ms.toLowerCase() === el.textContent.toLowerCase();
       const form = !same && w.forms.find(f => f.ms === el.textContent.toLowerCase());
-      html = `<b lang="ms">${esc(el.textContent)}</b>${same ? '' : ` · ${form?.of ? esc(form.of) : `<span lang="ms">${esc(w.ms)}</span>`}`}<br>${esc(w[Lang.get()])}<br><a href="${ROOT}mot/${w.id}.html" data-sheet="${w.id}">${L('Voir la fiche', 'Open the word')}</a>`;
+      html = `<b lang="ms">${esc(el.textContent)}</b>${same ? '' : ` · ${form?.of ? esc(form.of) : `<span lang="ms">${esc(w.ms)}</span>`}`}<br>${esc(w[Lang.get()])}<br><a href="${PAGES}mot/${w.id}.html" data-sheet="${w.id}">${L('Voir la fiche', 'Open the word')}</a>`;
     } else html = `<b lang="ms">${esc(el.dataset.gm)}</b><br>${esc(L(el.dataset.gfr, el.dataset.gen))}`;
     hide();
     pop = document.createElement('div');

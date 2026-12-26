@@ -61,7 +61,7 @@ test('sons : un fichier par mot, réplique et phrase', () => {
   assert.equal(Object.keys(index).length, data.audio.length);
 });
 test('pages construites : liens et ressources locales existent, aucun identifiant en double', { skip: !fs.existsSync(at('index.html')) }, () => {
-  const files = fs.readdirSync(ROOT).filter(f => f.endsWith('.html')).concat(['mot', 'textes', 'contes', 'dialogues', 'grammaire'].flatMap(d => fs.readdirSync(at(d)).map(f => `${d}/${f}`)));
+  const files = fs.readdirSync(ROOT).filter(f => f.endsWith('.html')).concat(['mot', 'textes', 'contes', 'dialogues', 'grammaire'].flatMap(d => [d, 'en/' + d]).concat('en').flatMap(d => fs.readdirSync(at(d)).filter(f => f.endsWith('.html')).map(f => `${d}/${f}`)));
   assert.ok(files.length > 500);
   const seen = new Map(), exists = f => seen.get(f) ?? (seen.set(f, fs.existsSync(at(f))), seen.get(f));
   for (const f of files) {
@@ -78,4 +78,23 @@ test('pages construites : liens et ressources locales existent, aucun identifian
 });
 test('les scripts du site se lisent sans erreur', () => {
   for (const f of fs.readdirSync(ROOT).filter(x => x.endsWith('.js'))) new vm.Script(fs.readFileSync(at(f), 'utf8'), { filename: f });
+});
+test('référencement : chaque page a sa sœur dans l’autre langue, un titre court et unique, un seul h1', { skip: !fs.existsSync(at('en/index.html')) }, () => {
+  const urls = [...fs.readFileSync(at('sitemap.xml'), 'utf8').matchAll(/<loc>https:\/\/[^/]+\/([^<]*)<\/loc><lastmod>(\d{4}-\d\d-\d\d)</g)].map(m => m[1]), titles = new Set(), descs = new Set();
+  assert.ok(urls.length > 1400 && urls.length % 2 === 0);
+  const all = new Set(urls);
+  for (const u of urls) {
+    const en = u.startsWith('en/'), html = fs.readFileSync(at(u === '' || u.endsWith('/') ? u + 'index.html' : u), 'utf8'), one = rx => html.match(rx)?.[1];
+    assert.ok(all.has(en ? u.slice(3) : 'en/' + u), u);
+    assert.equal(one(/<html lang="(\w+)"/), en ? 'en' : 'fr', u);
+    assert.ok(one(/rel="canonical" href="https:\/\/[^/]+\/([^"]*)"/) === u, u);
+    assert.equal((html.match(/hreflang="(fr|en|x-default)" href="https/g) || []).length, 3, u);
+    const title = one(/<title>([^<]*)</), desc = one(/name="description" content="([^"]*)"/);
+    assert.ok(title.length <= 65, `${u} : ${title}`);
+    assert.ok(!titles.has(title) && !descs.has(desc), `${u} : titre ou description en double`);
+    titles.add(title); descs.add(desc);
+    assert.equal((html.match(/<h1/g) || []).length, 1, u);
+    for (const [, j] of html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)) JSON.parse(j);
+    if (en) assert.doesNotMatch(html, /lang="fr">(?!FR<|Français<)/, u);
+  }
 });

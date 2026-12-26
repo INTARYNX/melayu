@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createRequire } from 'node:module';
 import { ROOT, SARAWAK, isSarawak } from './lib.mjs';
+import { toEnglish, fitTitle, fitDesc, jsonLd } from './english.mjs';
 import { sarawakPages } from './sarawak-page.mjs';
 
 const { CATS } = createRequire(import.meta.url)('../dict-search.js');
@@ -32,8 +33,12 @@ export function site({ config, version, data }) {
   const both = e => `<span class="tr-fr" lang="fr">${esc(e.fr)}</span><span class="tr-en" lang="en">${esc(e.en)}</span>`;
 
   // ---------------------------------------------------------------- habillage commun
-  const head = ({ root, file, title, desc, css, index = true }) => `<!DOCTYPE html>
-<html lang="fr" data-root="${root}" data-v="${version}">
+  const canon = file => file.replace(/(^|\/)index\.html$/, '$1');
+  /** `file` : l'adresse de la page française ; la version anglaise est la même sous en/. `trail` : le fil d'Ariane, pour les moteurs de recherche. */
+  const head = ({ lang, root, file, title, desc, css, index = true, trail }) => {
+    const alt = lang === 'en' ? `${root}${file}` : `${root}en/${file}`, own = lang === 'en' ? `en/${canon(file)}` : canon(file), pages = lang === 'en' ? root.replace('../', '') : root;
+    return `<!DOCTYPE html>
+<html lang="${lang}" data-root="${root}" data-pages="${pages}" data-alt="${alt}" data-v="${version}">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -42,13 +47,17 @@ export function site({ config, version, data }) {
 <meta name="author" content="${esc(config.author)}">
 <meta name="robots" content="${index ? 'index, follow, max-image-preview:large' : 'noindex'}">
 <meta name="theme-color" content="#ffffff">
-${url ? `<link rel="canonical" href="${url}/${file.replace(/(^|\/)index\.html$/, '$1')}">
-<meta property="og:url" content="${url}/${file.replace(/(^|\/)index\.html$/, '$1')}">
+${url ? `<link rel="canonical" href="${url}/${own}">
+<link rel="alternate" hreflang="fr" href="${url}/${canon(file)}">
+<link rel="alternate" hreflang="en" href="${url}/en/${canon(file)}">
+<link rel="alternate" hreflang="x-default" href="${url}/en/${canon(file)}">
+<meta property="og:url" content="${url}/${own}">
 <meta property="og:image" content="${url}/social.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 ` : ''}<meta property="og:type" content="website">
+<meta property="og:locale" content="${lang === 'en' ? 'en_GB' : 'fr_FR'}">
 <meta property="og:site_name" content="${esc(config.name)}">
 <meta property="og:title" content="${esc(title)}">
 <meta property="og:description" content="${esc(desc)}">
@@ -58,20 +67,25 @@ ${url ? `<link rel="canonical" href="${url}/${file.replace(/(^|\/)index\.html$/,
 <link rel="manifest" href="${root}site.webmanifest">
 <link rel="stylesheet" href="${root}fonts/manrope.css?v=${version}">
 ${css.map(f => `<link rel="stylesheet" href="${root}${f}?v=${version}">`).join('\n')}
-</head>`;
+${url ? jsonLd({ url, lang, file, own, trail, name: config.name, title, desc, canon }) : ''}</head>`;
+  };
   const langSwitch = `<div class="lang-switch" role="group" aria-label="Langue" data-en-label="Language"><button type="button" data-lang="fr" class="active" aria-pressed="true" aria-label="Français" lang="fr">FR</button><button type="button" data-lang="en" aria-pressed="false" aria-label="English" lang="en">EN</button></div>`;
   const scripts = (root, list) => list.map(f => `<script defer src="${root}${f}?v=${version}"></script>`).join('\n');
   const SCENES = ['scenes-kit.js', 'scenes.js', 'scenes-my.js'];
   const NAV = [['index.html', 'house', 'Accueil', 'Home'], ['app.html', 'book-open', 'Dictionnaire', 'Dictionary'], ['quiz.html', 'images', 'Quiz', 'Quiz'], ['lessons.html', 'comments', 'Leçons', 'Lessons'], ['sons.html', 'headphones', 'Sons', 'Sounds']];
-  const footLinks = root => `<nav aria-label="Lire et réviser" data-en-label="Read and review" class="footer-levels">
+  const footLinks = (root, file, lang) => `<nav aria-label="Lire et réviser" data-en-label="Read and review" class="footer-levels">
     <a href="${root}textes/index.html" data-en="Texts">Textes</a> <a href="${root}contes/index.html" data-en="Folk tales">Contes</a> <a href="${root}dialogues/index.html" data-en="Dialogues">Dialogues</a> <a href="${root}grammaire/index.html" data-en="Grammar">Grammaire</a>
-    <a href="${root}vocabulaire-1.html" data-en="Vocabulary 1">Vocabulaire 1</a> <a href="${root}vocabulaire-2.html" data-en="Vocabulary 2">Vocabulaire 2</a> <a href="${root}sarawak.html" data-en="Sarawak Malay">Malais de Sarawak</a></nav>`;
+    <a href="${root}vocabulaire-1.html" data-en="Vocabulary 1">Vocabulaire 1</a> <a href="${root}vocabulaire-2.html" data-en="Vocabulary 2">Vocabulaire 2</a> <a href="${root}sarawak.html" data-en="Sarawak Malay">Malais de Sarawak</a>
+    ${lang === 'en' ? `<a href="${root}../${file}" hreflang="fr" lang="fr">Français</a>` : `<a href="${root}en/${file}" hreflang="en" lang="en">English</a>`}</nav>`;
   const credit = `<span class="promise">${t('span', 'Entièrement gratuit · sans publicité · sans traçage', 'Completely free · no ads · no tracking')}</span>
     <span>© ${esc(config.name)}, ${t('span', 'un projet', 'a project by')} <a href="${config.authorUrl}" target="_blank" rel="noopener">${esc(config.author)}</a></span>`;
 
-  function page({ file, title, desc, css = [], js = [], nav = '', body, foot = true, index }) {
-    const root = '../'.repeat(file.split('/').length - 1);
-    return `${head({ root, file, title, desc, css: ['vendor/fontawesome/all.min.css', 'style.css', ...css], index })}
+  let trail = null;                                      // noté par crumbs() pendant l'écriture de la page
+  function page({ file, title, desc, css = [], js = [], nav = '', body, foot = true, index }, lang) {
+    // root : vers les pages de la même langue ; files : vers la racine du site (styles, scripts, sons)
+    const root = '../'.repeat(file.split('/').length - 1), files = lang === 'en' ? '../' + root : root, n = lang === 'en' ? 1 : 0;
+    trail = null;
+    const main = body(root), html = `
 <body>
 <div id="paper-bg" aria-hidden="true"></div>
 <div class="app">
@@ -82,21 +96,22 @@ ${css.map(f => `<link rel="stylesheet" href="${root}${f}?v=${version}">`).join('
   <nav class="site-nav" aria-label="Navigation">
     ${NAV.map(([h, i, fr, en]) => `<a href="${root}${h}"${h === nav ? ' aria-current="page"' : ''}>${icon(i)}${t('span', fr, en)}</a>`).join('\n    ')}
   </nav>
-${body(root)}
-${foot ? `  <footer class="seo-footer">${footLinks(root)}${credit}</footer>` : ''}
+${main}
+${foot ? `  <footer class="seo-footer">${footLinks(root, file, lang)}${credit}</footer>` : ''}
 </div>
-${scripts(root, [...SCENES, 'core.js', ...js])}
+`;
+    return `${head({ lang, root: files, file, title: fitTitle(title[n], config.name), desc: fitDesc(desc[n]), css: ['vendor/fontawesome/all.min.css', 'style.css', ...css], index, trail })}${lang === 'en' ? toEnglish(html, file) : html}${scripts(files, [...SCENES, 'core.js', ...js])}
 </body>
 </html>
 `;
   }
   const out = new Map();
-  const add = p => out.set(p.file, page(p));
+  const add = p => { out.set(p.file, page(p, 'fr')); out.set('en/' + p.file, page(p, 'en')); };
 
   // ---------------------------------------------------------------- dictionnaire, quiz, leçons
   add({
-    file: 'app.html', nav: 'app.html', title: `Dictionnaire malais – français – anglais | ${config.name}`, js: ['dict-search.js', 'app.js'],
-    desc: `${standard.length} mots malais de base et ${count(SARAWAK)} mots du malais de Sarawak, avec image, prononciation, sens en français et en anglais, formes et phrases d'exemple.`,
+    file: 'app.html', nav: 'app.html', title: ['Dictionnaire malais – français – anglais', 'Malay dictionary with pictures and audio'], js: ['dict-search.js', 'app.js'],
+    desc: [`${standard.length} mots malais de base et ${count(SARAWAK)} mots du malais de Sarawak, avec image, prononciation, sens en français et en anglais, et exemples.`, `${standard.length} basic Malay words and ${count(SARAWAK)} Sarawak Malay words, with pictures, pronunciation, English meaning, word forms and example sentences.`],
     body: () => `  <main>
     <aside class="sidebar"><h1 class="sr-only" data-en="Malay dictionary">Dictionnaire malais</h1>
       <div class="seg" id="levels" role="group" aria-label="Niveau" data-en-label="Level"><button type="button" data-level="0" data-en="All">Tout</button><button type="button" data-level="1" data-en="Level 1">Niveau 1</button><button type="button" data-level="2" data-en="Level 2">Niveau 2</button><button type="button" data-level="3">Sarawak</button></div>
@@ -109,10 +124,10 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
   </main>`,
   });
   add({
-    file: 'quiz.html', nav: 'quiz.html', title: `Quiz d'images pour apprendre le malais | ${config.name}`, css: ['quiz.css'], js: ['srs.js', 'progress.js', 'confetti.js', 'quiz-core.js', 'quiz.js'],
-    desc: 'Apprenez les mots malais par l’image, à l’oreille et à l’écrit. Chaque mot revient au bon moment.',
+    file: 'quiz.html', nav: 'quiz.html', title: ['Quiz d’images pour apprendre le malais', 'Picture quiz to learn Malay words'], css: ['quiz.css'], js: ['srs.js', 'progress.js', 'confetti.js', 'quiz-core.js', 'quiz.js'],
+    desc: ['Apprenez les mots malais par l’image, à l’oreille et à l’écrit. Chaque mot revient au bon moment.', 'Learn Malay vocabulary with pictures, by ear and in writing. Each word comes back when it is time to review it. Free, no account.'],
     body: () => `  <main class="quiz-main">
-    <div class="hub" id="hub"><p class="loading" data-en="Loading…">Chargement…</p></div>
+    <div class="hub" id="hub">${t('h1', 'Apprendre par l’image', 'Learn with pictures', 'class="hub-title"')}<p class="loading" data-en="Loading…">Chargement…</p></div>
     <section class="session" id="session" hidden aria-label="Séance" data-en-label="Session">
       <div class="session-top"><button type="button" class="btn icon" id="quit" aria-label="Quitter" data-en-label="Quit">${icon('xmark')}</button><div class="progress-track"><div class="progress-fill" id="fill"></div></div><div class="quiz-meta" id="meta"></div></div>
       <div class="quiz-stage" id="stage"></div>
@@ -121,8 +136,8 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
   </main>`,
   });
   add({
-    file: 'lessons.html', nav: 'lessons.html', title: `Leçons de malais : ${stdLessons.length} dialogues avec audio | ${config.name}`, css: ['lessons.css'], js: ['progress.js', 'confetti.js', 'practice.js', 'lessons.js'],
-    desc: `${stdLessons.length} dialogues malais simples et ${lessons.length - stdLessons.length} dialogues en malais de Sarawak, avec audio, traduction, grammaire et exercices.`,
+    file: 'lessons.html', nav: 'lessons.html', title: [`Leçons de malais : ${stdLessons.length} dialogues avec audio`, `Malay lessons: ${stdLessons.length} dialogues with audio`], css: ['lessons.css'], js: ['progress.js', 'confetti.js', 'practice.js', 'lessons.js'],
+    desc: [`${stdLessons.length} dialogues malais simples et ${lessons.length - stdLessons.length} dialogues en malais de Sarawak, avec audio, traduction, grammaire et exercices.`, `${stdLessons.length} easy Malay dialogues and ${lessons.length - stdLessons.length} in Sarawak Malay, with audio, English translation, grammar and exercises.`],
     body: root => `  <main class="lessons-main">
     <aside class="lesson-side">
       <div class="path-head"><div class="path-title"><b data-en="Conversation lessons">Leçons de conversation</b>
@@ -172,8 +187,8 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
   const need = id => { const w = byId.get(id); if (!w) throw new Error('mot absent de la liste : ' + id); return w; };
   const soundWord = (id, rx) => { const w = need(id); return `<button type="button" class="sound-word" data-play="w/${w.id}" data-ms="${esc(w.ms)}">${icon('volume-high')}<b lang="ms">${esc(w.ms).replace(rx, m => `<mark>${m}</mark>`)}</b>${t('span', w.fr.split(';')[0].trim(), w.en.split(';')[0].trim())}</button>`; };
   add({
-    file: 'sons.html', nav: 'sons.html', title: `Prononciation du malais : les sons, avec audio | ${config.name}`, js: ['sounds-core.js', 'sounds.js'],
-    desc: 'Les sons du malais qui surprennent un francophone ou un anglophone, avec des mots à écouter et un exercice d’oreille.',
+    file: 'sons.html', nav: 'sons.html', title: ['Prononciation du malais : les sons, avec audio', 'Malay pronunciation: the sounds, with audio'], js: ['sounds-core.js', 'sounds.js'],
+    desc: ['Les sons du malais qui surprennent un francophone ou un anglophone, avec des mots à écouter et un exercice d’oreille.', 'The Malay sounds that surprise English speakers, with words to listen to and an ear-training exercise.'],
     body: () => `  <main class="sounds">
     <section class="card">${t('h1', 'Les sons du malais', 'The sounds of Malay')}
       ${t('p', 'Bonne nouvelle : le malais n’a pas de tons, et il s’écrit presque comme il se prononce. Voici ce qui change. Écoute chaque mot, puis répète.', 'Good news: Malay has no tones, and it is spelt almost as it sounds. Here is what differs. Listen to each word, then repeat.')}
@@ -194,7 +209,7 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
 
   // ---------------------------------------------------------------- pages à lire
   const SEO = { css: ['seo.css'], js: ['read.js'] };
-  const crumbs = (root, list) => `<nav class="crumbs" aria-label="Fil d'Ariane" data-en-label="Breadcrumb"><a href="${root}index.html" data-en="Home">Accueil</a>${list.map(([href, fr, en]) => ` <span aria-hidden="true">›</span> ${href ? `<a href="${root}${href}" data-en="${esc(en)}">${esc(fr)}</a>` : t('span', fr, en)}`).join('')}</nav>`;
+  const crumbs = (root, list) => (trail = list) && `<nav class="crumbs" aria-label="Fil d'Ariane" data-en-label="Breadcrumb"><a href="${root}index.html" data-en="Home">Accueil</a>${list.map(([href, fr, en]) => ` <span aria-hidden="true">›</span> ${href ? `<a href="${root}${href}" data-en="${esc(en)}">${esc(fr)}</a>` : t('span', fr, en)}`).join('')}</nav>`;
   const pager = (root, prev, next) => `<nav class="seo-pager" aria-label="Page suivante, précédente" data-en-label="Previous and next page"><span>${prev ? `<a href="${root}${prev[0]}">${icon('chevron-left')} <span lang="ms">${esc(prev[1])}</span></a>` : ''}</span><span>${next ? `<a href="${root}${next[0]}"><span lang="ms">${esc(next[1])}</span> ${icon('chevron-right')}</a>` : ''}</span></nav>`;
   const badge = n => t('span', ...levelText(n), 'class="level-badge"');
   const tools = `<div class="read-tools"><button type="button" class="chip" id="playAll"></button><button type="button" class="chip" id="btnSlow" aria-pressed="false" data-en="Slow">Lent</button><button type="button" class="chip" id="btnTr" aria-pressed="true" data-en="Translation">Traduction</button></div>`;
@@ -207,7 +222,8 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
   for (const [kind, [dir, fr, en]] of Object.entries(shelf)) {
     const all = texts.filter(x => x.kind === kind);
     all.forEach((d, i) => add({
-      ...SEO, file: `${dir}/${d.id}.html`, title: `${d.title.ms} : ${d.title.fr}, texte malais avec audio | ${config.name}`, desc: d.summary.fr,
+      ...SEO, file: `${dir}/${d.id}.html`, title: [`${d.title.ms}${d.title.fr === d.title.ms ? '' : ` : ${d.title.fr}`}, ${kind} malais`, `${d.title.ms}${d.title.en === d.title.ms ? '' : `: ${d.title.en}`}, Malay ${kind === 'conte' ? 'folk tale' : 'text'}`],
+      desc: [[d.summary.fr, `${kind === 'conte' ? 'Conte' : 'Texte'} en malais facile, avec audio, traduction et questions.`], [d.summary.en, `${kind === 'conte' ? 'Folk tale' : 'Text'} in easy Malay, with audio, translation and questions.`]],
       body: root => `  <main class="seo-main">${crumbs(root, [[`${dir}/index.html`, fr, en], ['', d.title.fr, d.title.en]])}
     <article class="card">${docHead(d, root, d.summary)}${tools}
       ${d.paragraphs.map(p => `<ul class="phrases">${p.map(e => row(e)).join('')}</ul>`).join('\n      ')}
@@ -218,7 +234,8 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
   </main>`,
     }));
     add({
-      ...SEO, file: `${dir}/index.html`, title: `${fr} en malais facile, avec audio | ${config.name}`, desc: kind === 'conte' ? 'Les grands contes malais racontés avec des mots simples, avec audio et traduction.' : 'De courtes histoires en malais de base, avec audio, traduction et questions.',
+      ...SEO, file: `${dir}/index.html`, title: [`${fr} en malais facile, avec audio`, `${en} in easy Malay, with audio`],
+      desc: kind === 'conte' ? ['Les grands contes malais racontés avec des mots simples, avec audio et traduction.', 'The great Malay folk tales retold in simple words, with audio and English translation.'] : ['De courtes histoires en malais de base, avec audio, traduction et questions.', 'Short stories in basic Malay, with audio, English translation and questions.'],
       body: root => `  <main class="seo-main">${crumbs(root, [['', fr, en]])}
     <section class="card">${t('h1', fr, en)}${kind === 'conte' ? t('p', 'Les histoires que tous les enfants malaisiens connaissent, racontées ici avec nos mots et le vocabulaire des niveaux 1 et 2.', 'The stories every Malaysian child knows, retold in our own words with the vocabulary of levels 1 and 2.')
         : t('p', 'Des histoires de tous les jours, écrites avec les mots des niveaux 1 et 2. Touche un mot pour en voir le sens.', 'Everyday stories, written with the words of levels 1 and 2. Tap a word to see what it means.')}
@@ -227,7 +244,8 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
   }
 
   lessons.forEach((l, i) => add({
-    ...SEO, file: `dialogues/${l.id}.html`, title: `${l.title.fr} en malais${isSarawak(l) ? ' de Sarawak' : ''} : dialogue avec audio | ${config.name}`, desc: l.scene.fr,
+    ...SEO, file: `dialogues/${l.id}.html`, title: [`${l.title.fr} en malais${isSarawak(l) ? ' de Sarawak' : ''} : dialogue avec audio`, `${l.title.en} in ${isSarawak(l) ? 'Sarawak ' : ''}Malay: dialogue with audio`],
+    desc: [[l.scene.fr, `Dialogue en malais${isSarawak(l) ? ' de Sarawak' : ''} avec audio, traduction et grammaire.`], [l.scene.en, `${isSarawak(l) ? 'Sarawak ' : ''}Malay dialogue with audio, translation and grammar.`]],
     body: root => `  <main class="seo-main">${crumbs(root, [['dialogues/index.html', 'Dialogues', 'Dialogues'], ['', l.title.fr, l.title.en]])}
     <article class="card">${docHead(l, root, l.scene)}${tools}<ul class="phrases talk">${l.lines.map(e => row(e, e.who)).join('')}</ul>
       <p><a class="btn primary" href="${root}lessons.html#${l.id}">${t('span', 'Faire les exercices de la leçon', 'Do the lesson’s exercises')}</a></p></article>
@@ -236,7 +254,8 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
     ${pager(root, lessons[i - 1] && [`dialogues/${lessons[i - 1].id}.html`, lessons[i - 1].title.ms], lessons[i + 1] && [`dialogues/${lessons[i + 1].id}.html`, lessons[i + 1].title.ms])}</main>`,
   }));
   add({
-    ...SEO, file: 'dialogues/index.html', title: `Dialogues en malais avec audio et traduction | ${config.name}`, desc: `${lessons.length} dialogues de la vie courante, en malais standard et en malais de Sarawak, avec audio, traduction et vocabulaire.`,
+    ...SEO, file: 'dialogues/index.html', title: ['Dialogues en malais avec audio et traduction', 'Malay dialogues with audio and translation'],
+    desc: [`${lessons.length} dialogues de la vie courante, en malais standard et en malais de Sarawak, avec audio, traduction et vocabulaire.`, `${lessons.length} everyday dialogues in standard Malay and Sarawak Malay, with audio, English translation and vocabulary.`],
     body: root => `  <main class="seo-main">${crumbs(root, [['', 'Dialogues', 'Dialogues']])}<section class="card">${t('h1', 'Dialogues', 'Dialogues')}
       ${[1, 2, SARAWAK].map(n => `${n === SARAWAK ? t('h2', 'Malais de Sarawak', 'Sarawak Malay') : t('h2', ...levelText(n))}<ul class="doc-list">${lessons.filter(l => l.level === n).map(l => `<li>${pic(byId.get(l.cover), root)}<div><a href="${l.id}.html"><b lang="ms">${esc(l.title.ms)}</b></a><p>${both(l.title)}</p></div></li>`).join('')}</ul>`).join('')}</section></main>`,
   });
@@ -253,7 +272,8 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
   ];
   const seenPoint = stdLessons.flatMap(l => l.grammar.map(g => ({ g, l })));
   add({
-    ...SEO, file: 'grammaire/index.html', title: `Grammaire malaise de base, avec exemples et audio | ${config.name}`, desc: 'La grammaire malaise par l’exemple : affixes, ordre des mots, négation, temps, classificateurs.',
+    ...SEO, file: 'grammaire/index.html', title: ['Grammaire malaise de base, avec exemples et audio', 'Basic Malay grammar, with examples and audio'],
+    desc: ['La grammaire malaise par l’exemple : affixes, ordre des mots, négation, temps, classificateurs.', 'Malay grammar by example: affixes, word order, negation, time words and classifiers, each with audio.'],
     body: root => `  <main class="seo-main">${crumbs(root, [['', 'Grammaire', 'Grammar']])}
     <section class="card">${t('h1', 'La grammaire malaise', 'Malay grammar')}
       ${t('p', 'Le malais ne conjugue pas, n’accorde pas et n’a ni genre ni article. Ce qu’il faut apprendre, c’est l’ordre des mots, quelques petits mots de temps, et les familles de mots.', 'Malay has no conjugation, no agreement, no gender and no articles. What you do need is word order, a few little time words, and word families.')}
@@ -270,7 +290,8 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
   for (const n of [1, 2]) {
     const list = words.filter(w => w.level === n), cats = [...new Set(list.map(w => w.cat))];
     add({
-      ...SEO, file: `vocabulaire-${n}.html`, title: `Vocabulaire malais niveau ${n} : ${list.length} mots | ${config.name}`, desc: `Les ${list.length} mots malais du niveau ${n}, par thème, avec prononciation, français et anglais.`,
+      ...SEO, file: `vocabulaire-${n}.html`, title: [`Vocabulaire malais niveau ${n} : ${list.length} mots`, `Malay vocabulary, level ${n}: ${list.length} words`],
+      desc: [`Les ${list.length} mots malais du niveau ${n}, par thème, avec prononciation, français et anglais.`, `The ${list.length} Malay words of level ${n}, sorted by topic, with pronunciation and English meaning.`],
       body: root => `  <main class="seo-main">${crumbs(root, [['', `Vocabulaire, niveau ${n}`, `Vocabulary, level ${n}`]])}
     <section class="card">${t('h1', `Vocabulaire malais, niveau ${n}`, `Malay vocabulary, level ${n}`)}${t('p', `${list.length} mots, rangés par thème.`, `${list.length} words, sorted by topic.`)}
       <p><a class="btn primary" href="quiz.html">${t('span', 'Les apprendre avec le quiz', 'Learn them with the quiz')}</a></p>
@@ -279,7 +300,8 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
     });
   }
   words.forEach((w, i) => add({
-    ...SEO, file: `mot/${w.id}.html`, title: `${w.ms} : ${w.fr.split(';')[0].trim()} en malais${isSarawak(w) ? ' de Sarawak' : ''} | ${config.name}`, desc: `${w.ms} (${w.say}) : ${w.fr}. In English: ${w.en}. Prononciation, image et exemples.`,
+    ...SEO, file: `mot/${w.id}.html`, title: [`${w.ms} : ${w.fr.split(';')[0].replace(/\s*\([^)]*\)$/, '').trim()} en malais${isSarawak(w) ? ' de Sarawak' : ''}`, `${w.ms}: ${w.en.split(';')[0].replace(/\s*\([^)]*\)$/, '').trim()} in ${isSarawak(w) ? 'Sarawak ' : ''}Malay`],
+    desc: [[`${w.ms} (${w.say}) : ${w.fr}.`, 'Prononciation avec audio, image et phrases d’exemple.'], [`${w.ms} (${w.say}): ${w.en}.`, `${isSarawak(w) ? `Standard Malay: ${w.std}. ` : ''}Pronunciation with audio, picture and example sentences.`]],
     body: root => `  <main class="seo-main">${crumbs(root, [...(isSarawak(w) ? [['sarawak.html', 'Malais de Sarawak', 'Sarawak Malay']] : [[vocabPage(w.level), ...levelText(w.level)]]), ['', w.ms, w.ms]])}
     <article class="card"><div class="seo-head"><div><h1><span class="seo-hanzi" lang="ms">${esc(w.ms)}</span></h1><p class="seo-pinyin">${esc(w.say)} ${say('w/' + w.id, w.ms)}</p><p>${both(w)}</p>
         <p class="seo-badges">${badge(w.level)} ${t('span', ...POS[w.pos], 'class="pos-badge"')}</p></div>${pic(w, root, 'seo-picture')}</div>
@@ -292,11 +314,13 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
 
   sarawakPages({ add, SEO, words, lessons, byId, t, esc, icon, crumbs, both, pic, say, config, CATS });
 
-  out.set('index.html', home());
+  out.set('index.html', home('fr'));
+  out.set('en/index.html', home('en'));
   return out;
 
   // ---------------------------------------------------------------- accueil
-  function home() {
+  function home(lang) {
+    const files = lang === 'en' ? '../' : '';
     const pasar = lessons.find(l => l.id === 'di-pasar'), demo = [pasar.lines[4], pasar.lines[5]];
     const card = (d, dir) => `<a class="text-card" href="${dir}/${d.id}.html">${pic(byId.get(d.cover), '')}${t('span', `Niveau ${d.level}`, `Level ${d.level}`, 'class="text-level"')}<b lang="ms">${esc(d.title.ms)}</b>${t('strong', d.title.fr, d.title.en)}${t('span', d.summary.fr, d.summary.en)}</a>`;
     const kinds = k => texts.filter(x => x.kind === k), feature = (visual, fr, en, tfr, ten, href, lfr, len) => `<article class="feature">${visual}<div class="feature-text">${t('h3', fr, en)}${t('p', tfr, ten)}<a class="more" href="${href}" data-en="${esc(len)}">${esc(lfr)}</a></div></article>`;
@@ -316,8 +340,9 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
       ['Suivez les dialogues', 'Follow the dialogues', 'Les leçons replacent les mots dans une situation, avec la grammaire utile et des exercices.', 'Lessons put the words in context, with the grammar you need and exercises.'],
       ['Revenez chaque jour', 'Come back every day', 'Le quiz vous repropose chaque mot au moment de le réviser.', 'The quiz brings each word back when it is time to review it.'],
     ];
-    const title = `${config.name} : apprendre le malais librement`, desc = `Apprenez le malais de base, gratuitement et sans publicité : ${standard.length} mots en images, ${stdLessons.length} dialogues avec audio, des contes et des exercices. Avec un parcours en malais de Sarawak.`;
-    return `${head({ root: '', file: 'index.html', title, desc, css: ['index.css'] })}
+    const title = lang === 'en' ? 'Learn Malay free, with pictures and audio | ' + config.name : `${config.name} : apprendre le malais librement`;
+    const desc = lang === 'en' ? `Learn basic Malay, free and with no ads: ${standard.length} words with pictures, ${stdLessons.length} dialogues with audio, folk tales and exercises. With a Sarawak Malay track.` : `Apprenez le malais de base, gratuitement et sans publicité : ${standard.length} mots en images, ${stdLessons.length} dialogues avec audio, des contes, et le malais de Sarawak.`;
+    const html = `
 <body>
 <header class="masthead"><div class="brand-title">${LOGO}<span lang="ms">${esc(config.name)}</span></div>${langSwitch}</header>
 <main id="main">
@@ -367,8 +392,9 @@ ${scripts(root, [...SCENES, 'core.js', ...js])}
     <section class="end">${t('h2', `Commencez par les ${count(1)} mots du niveau 1`, `Start with the ${count(1)} words of level 1`)}${t('p', 'Une séance présente cinq mots nouveaux et vous les fait réviser aussitôt.', 'A session introduces five new words and has you review them straight away.')}<a href="quiz.html" class="cta-btn" data-en="Start learning">Commencer à apprendre</a></section>
   </div>
 </main>
-<footer>${footLinks('')}<p>${t('span', 'Entièrement gratuit · sans publicité · sans traçage', 'Completely free · no ads · no tracking')}</p>© ${esc(config.name)}, ${t('span', 'un projet', 'a project by')} <a href="${config.authorUrl}" target="_blank" rel="noopener">${esc(config.author)}</a></footer>
-${scripts('', [...SCENES, 'core.js', 'index.js'])}
+<footer>${footLinks('', 'index.html', lang)}<p>${t('span', 'Entièrement gratuit · sans publicité · sans traçage', 'Completely free · no ads · no tracking')}</p>© ${esc(config.name)}, ${t('span', 'un projet', 'a project by')} <a href="${config.authorUrl}" target="_blank" rel="noopener">${esc(config.author)}</a></footer>
+`;
+    return `${head({ lang, root: files, file: 'index.html', title, desc, css: ['index.css'] })}${lang === 'en' ? toEnglish(html, 'index.html') : html}${scripts(files, [...SCENES, 'core.js', 'index.js'])}
 </body>
 </html>
 `;

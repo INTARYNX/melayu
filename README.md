@@ -64,6 +64,8 @@ Le site est publié sur https://melayu.intarynx.com. L'adresse est dans `site.co
 | `.\deploy.ps1` | publie, puis vérifie le site en ligne |
 | `.\deploy.ps1 -Rollback` | remet la version précédente |
 
+Chaque page existe en français et, sous `en/`, en anglais : `scripts/english.mjs` tire la seconde de la première (les textes `data-en`) et le build échoue s'il reste un texte non traduit. Les deux sont reliées par `hreflang`. Les dates du sitemap viennent du dernier commit des sources.
+
 Les liens sont relatifs : le site marche aussi dans un sous-dossier. Il n'y a ni statistiques de visite ni rappel quotidien, contrairement à xuehanyu.org.
 
 ## Licence

@@ -28,7 +28,7 @@ $target     = "$SSH_USER@$SSH_HOST"
 $sshOptions = @('-i', $SSH_KEY, '-o', 'BatchMode=yes', '-o', 'ConnectTimeout=15')
 
 # Seul ce qui est nommé ici est publié : un nouveau fichier de travail ne part jamais en ligne par erreur.
-$folders    = 'assets', 'audio', 'contes', 'data', 'dialogues', 'fonts', 'grammaire', 'mot', 'textes', 'vendor'
+$folders    = 'assets', 'audio', 'contes', 'data', 'dialogues', 'en', 'fonts', 'grammaire', 'mot', 'textes', 'vendor'
 $extensions = '.html', '.css', '.js', '.svg', '.png', '.xml', '.txt', '.webmanifest'
 $private    = 'data/audio-list.json', 'audio/index.json'
 

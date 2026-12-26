@@ -2,7 +2,7 @@
 import { isSarawak } from './lib.mjs';
 
 const SOURCES = [
-  ['https://en.wiktionary.org/wiki/Category:Sarawak_Malay_lemmas', 'Wiktionary, « Sarawak Malay »', 'les mots, leur sens et leur prononciation', 'words, meanings and pronunciation'],
+  ['https://en.wiktionary.org/wiki/Category:Sarawak_Malay_lemmas', 'Wiktionary, “Sarawak Malay”', 'les mots, leur sens et leur prononciation', 'words, meanings and pronunciation'],
   ['https://en.wikipedia.org/wiki/Sarawak_Malay', 'Wikipedia (English), “Sarawak Malay”', 'les sons et les pronoms', 'sounds and pronouns'],
   ['https://ms.wikipedia.org/wiki/Bahasa_Melayu_Sarawak', 'Wikipedia (bahasa Melayu)', 'les différences avec le malais standard', 'differences from standard Malay'],
   ['https://www.lalamove.com/en-my/blog/sarawak-phrases-you-can-use-in-daily-life', 'Lalamove Malaysia', 'les phrases de tous les jours', 'everyday phrases'],
@@ -31,8 +31,8 @@ export function sarawakPages({ add, SEO, words, lessons, t, esc, icon, crumbs, b
   const GRAMMAR = talks.flatMap(l => l.grammar.map(g => ({ g, l })));
 
   add({
-    ...SEO, file: 'sarawak.html', title: `Malais de Sarawak (Kuching) : mots, sons et dialogues avec audio | ${config.name}`,
-    desc: `Apprendre le malais de Sarawak, le parler de Kuching : ${list.length} mots avec leur équivalent en malais standard, ${talks.length} dialogues, les sons et les faux amis.`,
+    ...SEO, file: 'sarawak.html', title: ['Malais de Sarawak (Kuching) : mots, sons et dialogues', 'Learn Sarawak Malay (Kuching): words, sounds, dialogues'],
+    desc: [`Apprendre le malais de Sarawak, le parler de Kuching : ${list.length} mots avec leur équivalent en malais standard, ${talks.length} dialogues, les sons et les faux amis.`, `Learn Sarawak Malay, the speech of Kuching: ${list.length} words with their standard Malay equivalent, ${talks.length} dialogues with audio, sounds and false friends.`],
     body: root => `  <main class="seo-main">${crumbs(root, [['', 'Malais de Sarawak', 'Sarawak Malay']])}
     <section class="card">${t('h1', 'Le malais de Sarawak', 'Sarawak Malay')}
       ${t('p', 'C’est la langue de tous les jours à Kuching et dans une grande partie de Sarawak, sur l’île de Bornéo. Les gens l’appellent kelakar Sarawak, « le parler de Sarawak ». Un Malaisien de Kuala Lumpur ne le comprend pas toujours : les mots les plus courants changent.', 'It is the everyday language of Kuching and much of Sarawak, on the island of Borneo. People call it kelakar Sarawak, “Sarawak talk”. A Malaysian from Kuala Lumpur does not always understand it: the most common words differ.')}
@@ -66,7 +66,8 @@ export function sarawakPages({ add, SEO, words, lessons, t, esc, icon, crumbs, b
 
   const cats = [...new Set(list.map(w => w.cat))];
   add({
-    ...SEO, file: 'vocabulaire-sarawak.html', title: `Vocabulaire du malais de Sarawak : ${list.length} mots avec audio | ${config.name}`, desc: `${list.length} mots du malais de Sarawak, par thème, avec prononciation, équivalent en malais standard, français et anglais.`,
+    ...SEO, file: 'vocabulaire-sarawak.html', title: [`Vocabulaire du malais de Sarawak : ${list.length} mots`, `Sarawak Malay vocabulary: ${list.length} words with audio`],
+    desc: [`${list.length} mots du malais de Sarawak, par thème, avec prononciation, équivalent en malais standard, français et anglais.`, `${list.length} Sarawak Malay words sorted by topic, with audio, pronunciation, standard Malay equivalent and English meaning.`],
     body: root => `  <main class="seo-main">${crumbs(root, [['sarawak.html', 'Malais de Sarawak', 'Sarawak Malay'], ['', 'Vocabulaire', 'Vocabulary']])}
     <section class="card">${t('h1', 'Vocabulaire du malais de Sarawak', 'Sarawak Malay vocabulary')}${t('p', `${list.length} mots, rangés par thème, avec leur équivalent en malais standard.`, `${list.length} words, sorted by topic, with their standard Malay equivalent.`)}
       <p><a class="btn primary" href="quiz.html?niveau=sarawak">${t('span', 'Les apprendre avec le quiz', 'Learn them with the quiz')}</a></p>
