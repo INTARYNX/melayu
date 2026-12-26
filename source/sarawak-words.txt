@@ -27,6 +27,8 @@ ompuan|n|femme|woman|perempuan|om·pu·an|W M|f=pompuan
 laki|n|homme|man|lelaki|la·ki|W
 ninek|n|grand-parent ; grand-mère|grandparent; grandmother|nenek|ni·néʔ|W M
 mak|n|maman ; mère|mum; mother|ibu|mak|W E
+tunggal|n|cousin ; cousine|cousin|sepupu|tung·gal|W
+umor|n|âge|age|umur|u·mor|W
 gerek|n|petit ami ; petite amie|boyfriend; girlfriend|kekasih|gé·réʔ|W M|i=sayang
 ## nombre
 duak|num|deux|two|dua|du·aʔ|W P
@@ -56,6 +58,8 @@ kedei|n|magasin ; échoppe|shop; stall|kedai|kə·dé|W|f=kede
 speta|n|hôpital|hospital|hospital|spé·ta|W
 jeraya|n|route|road|jalan raya|jə·ra·ya|W P M|i=jalan
 bilit|n|pièce ; chambre|room|bilik|bi·lit|W
+dapor|n|cuisine (la pièce) ; cuisinière|kitchen; stove|dapur|da·por|W
+kebon|n|jardin ; verger|garden; orchard|kebun|kə·bon|W|i=-
 jamban|n|toilettes|toilet|tandas|jam·ban|W|n=Mot courant et direct ; « tandas » est compris partout. // Everyday, direct word; “tandas” is understood everywhere.
 penjan|n|fenêtre|window|tingkap|pən·jan|W M
 sungei|n|rivière ; fleuve|river|sungai|su·ngé|W
@@ -69,6 +73,9 @@ polah|v|faire ; fabriquer|to do; to make|buat|po·lah|W M L R E|f=molah,dipolah
 kelakar|v|parler|to speak|cakap|kə·la·kar|W P M L R|f=kelaka,klaka;n=En malais standard, « kelakar » veut dire « drôle ». // In standard Malay, “kelakar” means “funny”.
 tangga|v|regarder ; voir|to look; to see|tengok|tang·ga|W P M|f=nangga;n=En malais standard, « tangga » est un escalier. // In standard Malay, “tangga” is a staircase.
 padah|v|dire|to say; to tell|beritahu|pa·dah|W M E|i=cakap;f=madah
+tanyak|v|demander ; poser une question|to ask|tanya|ta·nyaʔ|W|f=nanyak
+lupak|v|oublier|to forget|lupa|lu·paʔ|W P
+coba|v|essayer ; s'il te plaît (devant un verbe)|to try; please (before a verb)|cuba|co·ba|W|f=cuba
 pergi|v|aller|to go|pergi|pər·gi|W M L|f=gi,pegi
 balit|v|rentrer ; revenir|to go back; to return|balik|ba·lit|W
 embak|v|apporter ; emmener ; conduire|to bring; to take along; to drive|bawa|əm·baʔ|W M|f=ngembak,mbak;n=« Embak kereta » : conduire une voiture. // “Embak kereta”: to drive a car.
@@ -82,6 +89,7 @@ berekot|v|courir|to run|lari|bé·ré·kot|W P
 nait|v|monter ; prendre (un bus)|to go up; to ride (a bus)|naik|na·it|W
 dekik|v|gravir ; grimper|to climb; to hike|daki|də·kiʔ|W M|i=gunung;f=nekik
 gugok|v|tomber|to fall|jatuh|gu·goʔ|W P M
+ilang|v|perdre ; disparaître|to lose; to disappear|hilang|i·lang|W|i=-;f=hilang
 tetak|v|rire|to laugh|ketawa|tə·taʔ|W P M|f=natak,tatak;n=En malais standard, « tetak » veut dire « trancher ». // In standard Malay, “tetak” means “to slash”.
 bulak|v|mentir|to lie (tell lies)|tipu|bu·laʔ|W P|i=-;f=mulak
 tauk|v|savoir|to know|tahu|ta·uʔ|W L
@@ -94,6 +102,9 @@ cerik|v|goûter ; essayer|to taste; to try|cuba|cə·riʔ|W|i=rasa;f=nyerik
 cayak|v|croire ; faire confiance|to believe; to trust|percaya|ca·yaʔ|W|i=-
 berayi|v|avoir envie de ; regretter (l'absence)|to crave; to miss|rindu|bə·ra·yi|W|i=-
 raon|v|se balader|to stroll around|jalan-jalan|ra·on|W M|i=taman
+abas|v|rendre visite à|to visit|lawat|a·bas|W|f=ngabas
+limpas|v|passer par ; passer devant|to pass by|lalu|lim·pas|W
+ngando|v|se réveiller tard ; faire la grasse matinée|to wake up late; to oversleep|bangun lambat|ngan·do|W|i=bangun
 ## nourriture
 aek|n|eau ; boisson|water; drink|air|a·éʔ|W P
 nasik|n|riz (cuit)|(cooked) rice|nasi|na·siʔ|W
@@ -104,6 +115,7 @@ telor|n|œuf|egg|telur|tə·lor|W
 cabik|n|piment|chilli|cili|ca·biʔ|W|i=-
 derian|n|durian|durian|durian|də·ri·an|W
 nyior|n|noix de coco|coconut|kelapa|nyi·or|W
+semangkak|n|pastèque|watermelon|tembikai|sə·mang·kaʔ|W|i=-
 nyaman|adj|bon ; délicieux|delicious|sedap|nya·man|W M L R E|n=En malais standard, « nyaman » veut dire « agréable, confortable ». // In standard Malay, “nyaman” means “comfortable, pleasant”.
 rega|n|prix|price|harga|ré·ga|W L
 tapak|n|assiette|plate|pinggan|ta·pak|W M
@@ -118,6 +130,7 @@ kinek|adv|maintenant|now|sekarang|ki·néʔ|W P L|f=kinek tok
 kelak|adv|tout à l'heure ; plus tard|later|nanti|kə·lak|W|i=-
 tek|adv|tout à l'heure (passé) ; juste avant|just now; a moment ago|tadi|téʔ|W|f=tadik
 lekak|prep|après|after|selepas|lə·kaʔ|W
+kaktok|adv|après ça ; ensuite|after this; next|selepas ini|kaʔ·toʔ|W|i=kemudian;f=katok;n=Raccourci de « lekak tok », après ceci. // Short for “lekak tok”, after this.
 lamak|adj|longtemps ; vieux (chose)|a long time; old (thing)|lama|la·maʔ|W M
 agik|adv|encore ; plus|again; still; more|lagi|a·giʔ|W M L|f=gik
 lok|adv|d'abord ; donc (adoucit une demande)|first; just (softens a request)|dahulu|loʔ|W M L E|i=-;f=dolok;n=« Nangga lok » : regarde un peu, attends de voir. // “Nangga lok”: just have a look.
@@ -128,6 +141,7 @@ tengah|adv|en train de|in the middle of (doing)|sedang|té·ngah|W
 kacak|adj|beau ; belle|beautiful; good-looking|cantik|ka·caʔ|W M L R|n=À Sarawak, « kacak » se dit d'une femme, d'un homme ou d'une chose. // In Sarawak, “kacak” is used for women, men and things.
 jaik|adj|mauvais ; laid|bad; ugly|buruk|ja·iʔ|W M|i=-
 kecik|adj|petit|small|kecil|kə·ciʔ|W P
+mudak|adj|jeune ; clair (couleur)|young; light (colour)|muda|mu·daʔ|W
 rami|adj|nombreux ; plein de monde|crowded; many (people)|ramai|ra·mi|W P|i=penuh
 gago|adj|occupé|busy|sibuk|ga·go|W M L
 kepak|adj|fatigué|tired|penat|kə·paʔ|W M

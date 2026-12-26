@@ -9,7 +9,7 @@ const cells = l => l.split('|').map(s => s.trim());
 export const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export const NAMES = ['Aina', 'Daniel', 'Hana', 'Mei Ling', 'Kumar', 'Farid', 'Sofia', 'Amir', 'Ali', 'Ravi', 'Pak Man', 'Pak Pandir', 'Mak Andeh',
-  'Tanggang', 'Hang Nadim', 'Dayang', 'Kuching', 'Sarawak', 'Santubong', 'Malaysia', 'Kuala Lumpur', 'Melaka', 'Langkawi', 'Pulau Pinang', 'Singapura'];
+  'Tanggang', 'Hang Nadim', 'Dayang', 'Kuching', 'Sarawak', 'Santubong', 'Bako', 'Malaysia', 'Kuala Lumpur', 'Melaka', 'Langkawi', 'Pulau Pinang', 'Singapura'];
 
 // ------------------------------------------------------------ prononciation
 const VOWEL = /[aeiouəé]/;

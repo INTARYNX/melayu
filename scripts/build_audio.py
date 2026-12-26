@@ -80,16 +80,24 @@ async def main():
     if "--limit" in sys.argv:
         todo = todo[: int(sys.argv[sys.argv.index("--limit") + 1])]
     sem = asyncio.Semaphore(PARALLEL)
-    results = await asyncio.gather(*(make(i, sem) for i in todo))
-    index.update({i["file"]: mark(i) for i, ok in results if ok})
+
+    def save():
+        with open(index_path, "w", encoding="utf-8", newline="\n") as f:
+            json.dump(dict(sorted(index.items())), f, indent=0)
+            f.write("\n")
+
+    results = []
+    for n in range(0, len(todo), 24):                                # par lots : une interruption ne perd que le lot en cours
+        done = await asyncio.gather(*(make(i, sem) for i in todo[n: n + 24]))
+        index.update({i["file"]: mark(i) for i, ok in done if ok})
+        results += done
+        save()
     wanted = {i["file"] for i in items}
     for gone in [f for f in index if f not in wanted]:               # phrase retirée des sources : son fichier aussi
         del index[gone]
         if os.path.exists(os.path.join(OUT, gone + ".mp3")):
             os.remove(os.path.join(OUT, gone + ".mp3"))
-    with open(index_path, "w", encoding="utf-8", newline="\n") as f:
-        json.dump(dict(sorted(index.items())), f, indent=0)
-        f.write("\n")
+    save()
     failed = [i["file"] for i, ok in results if not ok]
     print(f"{len(results) - len(failed)} fichiers produits, {len(index)}/{len(items)} présents ; échecs : {', '.join(failed) or 'aucun'}")
     return 1 if failed else 0

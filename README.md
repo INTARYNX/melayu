@@ -3,7 +3,7 @@
 *Apprendre le malais librement* : un site gratuit pour apprendre le malais de base (Malaisie), en français et en anglais. Sans publicité, sans compte, sans traçage. C'est l'équivalent de [xuehanyu.org](../xuehanyu-org), dont il reprend le design et une partie des images.
 
 - **Dictionnaire** : 472 mots (278 de niveau 1, 194 de niveau 2), avec image, syllabes et prononciation, formes (meN-, ber-, di-…), classificateur et phrases d'exemple. Recherche en malais, français ou anglais.
-- **Malais de Sarawak** : un parcours à part (niveau 3 dans le code) pour le parler de Kuching : 162 mots avec leur équivalent standard, 10 dialogues, un guide (`sarawak.html`) sur les sons, les faux amis et la grammaire. Le quiz ne mélange jamais les deux variétés.
+- **Malais de Sarawak** : un parcours à part (niveau 3 dans le code) pour le parler de Kuching : 176 mots avec leur équivalent standard, 20 dialogues, un guide (`sarawak.html`) sur les sons, les faux amis et la grammaire. Le quiz ne mélange jamais les deux variétés.
 - **Quiz d'images** : séances guidées (découvrir, reconnaître, entendre, écrire) avec révision espacée, et quatre modes libres.
 - **Leçons** : 32 dialogues avec audio, traduction, grammaire et exercices. Chaque dialogue n'emploie que les mots de son niveau.
 - **Lecture** : 12 textes et 6 contes malais, avec audio et questions. On touche un mot pour en voir le sens.

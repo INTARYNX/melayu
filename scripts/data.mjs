@@ -78,7 +78,8 @@ export function buildData() {
 function spoken(seg, byId) {
   return seg.map(s => {
     if (typeof s === 'string') return s;
-    if (/^Kuching$/.test(s.t)) return 'Kucing';
+    const as = { Kuching: 'Kucing', 'Kek lapis': 'Kék lapis' }[s.t];
+    if (as) return as;
     const w = s.w && byId.get(s.w);
     if (!w || s.t.toLowerCase() !== w.ms.toLowerCase()) return s.t;
     const say = w.say.replace(/·/g, '');
