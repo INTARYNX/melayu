@@ -1,6 +1,6 @@
-// Accueil : images animées, et la question d'essai. Les sons ([data-play]) sont gérés par core.js.
+// Accueil : dessins fixes, et la question d'essai. Les sons ([data-play]) sont gérés par core.js.
 (() => {
-  Pic.mount(document);
+  Pic.mount(document, true);
   const out = document.getElementById('tryOut');
   let last = null;
   const text = b => { out.textContent = `${b.dataset.ok === '1' ? L('Oui, ', 'Yes, ') : L('Non, ici c’est ', 'No, this is ')}${b.dataset.ms} : ${L(b.dataset.fr, b.dataset.enW)}.`; };

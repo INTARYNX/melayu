@@ -104,3 +104,8 @@ test('référencement : chaque page a sa sœur dans l’autre langue, un titre c
     if (en) assert.doesNotMatch(html, /lang="fr">(?!FR<|Français<)/, u);
   }
 });
+test('les écrans qui montrent plusieurs dessins les laissent fixes (animés, ils ralentissaient le téléphone)', () => {
+  assert.match(fs.readFileSync(at('quiz.js'), 'utf8'), /Pic\.mount\(hub, true\)/);
+  assert.match(fs.readFileSync(at('index.js'), 'utf8'), /Pic\.mount\(document, true\)/);
+  assert.match(fs.readFileSync(at('read.js'), 'utf8'), /Pic\.mount\(document, document\.querySelectorAll\('canvas\[data-scene\]'\)\.length > 1\)/);
+});

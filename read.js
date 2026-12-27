@@ -1,6 +1,6 @@
 // Pages à lire (textes, contes, dialogues, grammaire, fiches) : images, traduction masquée ou non, lecture suivie.
 (() => {
-  Pic.mount(document, false);
+  Pic.mount(document, document.querySelectorAll('canvas[data-scene]').length > 1);      // une liste reste fixe, la page d'un seul dessin est animée
   const main = document.querySelector('.seo-main'), tr = document.getElementById('btnTr'), all = document.getElementById('playAll'), slow = document.getElementById('btnSlow');
   const lines = [...document.querySelectorAll('.ph')];
   const press = (b, on) => b?.setAttribute('aria-pressed', String(on));

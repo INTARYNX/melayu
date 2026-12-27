@@ -50,7 +50,7 @@
         <div class="mode-grid">${MODES.map(([k, icon, fr, en, dfr, den]) => `<button type="button" class="mode-tab" data-start="${k}"><i class="fa-solid ${icon}"></i><b>${L(fr, en)}</b><span>${L(dfr, den)}</span></button>`).join('')}</div></div>
       <details class="card word-map-card"><summary><b>${L('Mes mots', 'My words')}</b><span class="wm-legend"><span><i class="wm-dot"></i>${L('à découvrir', 'new')}</span><span><i class="wm-dot seen"></i>${L('en cours', 'learning')}</span><span><i class="wm-dot solid"></i>${L('acquis', 'known')}</span></span></summary>
         <div class="word-map">${words.map(w => `<button type="button" class="wm${solid(w) ? ' solid' : cards[w.id] ? ' seen' : ''}" data-sheet="${w.id}" lang="ms">${esc(w.ms)}</button>`).join('')}</div></details>`;
-    Pic.mount(hub);
+    Pic.mount(hub, true);      // dessins fixes : cinq animations en continu occupaient tout le téléphone ; la fiche du mot, au toucher, est animée
   }
   hub.addEventListener('click', e => {
     const b = e.target.closest('[data-level], [data-start], [data-unfocus]');
