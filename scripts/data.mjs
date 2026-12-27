@@ -6,6 +6,9 @@ import { ROOT, affix, isSarawak, loadWords, loadSarawak, loadExtra, loadLessons,
 const EXAMPLES = 3;
 const norm = s => s.toLowerCase().replace(/[^a-zé]+/g, ' ').trim();
 
+/** Dessins de scenes-my.js trop proches pour être proposés ensemble dans une question (ceux de xuehanyu : pictures.json). */
+const ALIKE = { tinggal: ['再见', 'jumpalagi'], jumpalagi: ['再见', 'tinggal'] };
+
 export function buildData() {
   const standard = loadWords(), sarawak = loadSarawak(standard), words = [...standard, ...sarawak], pictures = JSON.parse(fs.readFileSync(path.join(ROOT, 'source/pictures.json'), 'utf8'));
   const segment = segmenter(standard, loadExtra()), segmentSwk = segmenter(sarawak, loadExtra('sarawak-extra.txt'), { words: standard, extra: loadExtra() });
@@ -59,7 +62,8 @@ export function buildData() {
     if (w.pic) {
       const key = w.pic.replace(/^\*/, ''), known = pictures[w.pic];
       if (!w.pic.startsWith('*') && !known) throw new Error(`dessin non importé : ${w.pic} (${w.ms}) — relancer scripts/import-xuehanyu.mjs`);
-      w.pic = { k: key, ...(known?.type === 'img' && { img: 1 }), ...(known?.near.length && { near: known.near }) };
+      const alike = known?.near.length ? known.near : ALIKE[key];
+      w.pic = { k: key, ...(known?.type === 'img' && { img: 1 }), ...(alike && { near: alike }) };
     } else delete w.pic;
     if (w.like && byId.get(w.like).pic) w.pic = { ...byId.get(w.like).pic, f: w.like };           // f : le fichier de l'image, au nom du mot standard
     delete w.like;

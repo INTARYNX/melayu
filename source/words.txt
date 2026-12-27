@@ -8,9 +8,9 @@ selamat pagi|expr|bonjour (le matin)|good morning|早
 selamat petang|expr|bon après-midi|good afternoon|下午
 selamat malam|expr|bonsoir ; bonne nuit|good evening; good night|*malam
 selamat datang|expr|bienvenue|welcome|请
-selamat tinggal|expr|au revoir (dit par celui qui part)|goodbye (said by the one leaving)||n=Celui qui part dit « selamat tinggal » à celui qui reste, et celui qui reste répond « selamat jalan ». // The one leaving says “selamat tinggal” to the one staying, who answers “selamat jalan”.
+selamat tinggal|expr|au revoir (dit par celui qui part)|goodbye (said by the one leaving)|*tinggal|n=Celui qui part dit « selamat tinggal » à celui qui reste, et celui qui reste répond « selamat jalan ». // The one leaving says “selamat tinggal” to the one staying, who answers “selamat jalan”.
 selamat jalan|expr|au revoir ; bon voyage (dit à celui qui part)|goodbye; have a good trip (said to the one leaving)|再见
-jumpa lagi|expr|à bientôt|see you again|
+jumpa lagi|expr|à bientôt|see you again|*jumpalagi
 apa khabar|expr|comment ça va ?|how are you?|怎么样|n=On répond « khabar baik » : les nouvelles sont bonnes. // The answer is “khabar baik”: the news is good.
 khabar baik|expr|ça va bien|I'm fine|好
 terima kasih|expr|merci|thank you|谢谢
@@ -65,8 +65,8 @@ tujuh|num|sept|seven|七
 lapan|num|huit|eight|八
 sembilan|num|neuf|nine|九
 sepuluh|num|dix|ten|十
-belas|num|-ze ; dix-… (de 12 à 19)|-teen (12 to 19)||f=sebelas;n=Onze se dit « sebelas », puis dua belas (12), tiga belas (13)… // Eleven is “sebelas”, then dua belas (12), tiga belas (13)…
-puluh|num|dizaine : dua puluh = 20|tens: dua puluh = 20|
+belas|num|-ze ; dix-… (de 12 à 19)|-teen (12 to 19)|*belas|f=sebelas;n=Onze se dit « sebelas », puis dua belas (12), tiga belas (13)… // Eleven is “sebelas”, then dua belas (12), tiga belas (13)…
+puluh|num|dizaine : dua puluh = 20|tens: dua puluh = 20|*puluh
 ratus|num|centaine ; cent|hundred|百|f=seratus;n=« Un » devient « se- » : seratus (100), seribu (1000). // “One” becomes “se-”: seratus (100), seribu (1000).
 ribu|num|millier ; mille|thousand|千|f=seribu
 banyak|adj|beaucoup|many; much|多
@@ -212,7 +212,7 @@ hari ini|adv|aujourd'hui|today|今天
 semalam|adv|hier|yesterday|昨天|f=kelmarin
 esok|adv|demain|tomorrow|明天|e=ésok
 sekarang|adv|maintenant|now|现在
-nanti|adv|tout à l'heure ; plus tard|later|
+nanti|adv|tout à l'heure ; plus tard|later|*nanti
 kemudian|adv|ensuite|then; afterwards|后
 pagi|n|matin|morning|早上
 tengah hari|n|midi|noon|中午
@@ -416,7 +416,7 @@ habis|v|finir ; épuisé|to finish; used up|完
 siap|v|prêt ; terminé|ready; done|准备
 tukar|v|changer ; échanger|to change; to exchange|*tukar|f=menukar,bertukar
 pilih|v|choisir|to choose|哪些|f=memilih
-cuba|v|essayer|to try||f=mencuba
+cuba|v|essayer|to try|*cuba|f=mencuba
 ajar|v|enseigner|to teach|教|f=mengajar
 jawab|v|répondre|to answer|*jawab|f=menjawab
 panggil|v|appeler|to call|叫|f=memanggil,dipanggil

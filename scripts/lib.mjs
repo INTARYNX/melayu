@@ -105,9 +105,9 @@ export function loadSarawak(standard) {
     const at = opts.search(/(^|;)n=/), o = Object.fromEntries((at < 0 ? opts : opts.slice(0, at)).split(';').filter(Boolean).map(x => x.split('=').map(s => s.trim())));
     const note = at < 0 ? null : opts.slice(at).replace(/^;?n=/, '').split(' // ');
     if (note && note.length !== 2) throw new Error('remarque sans traduction : ' + l);
-    const like = o.i === '-' ? null : known(o.i || std);
-    if (o.i && o.i !== '-' && !like) throw new Error(`image inconnue : ${o.i} (${ms})`);
-    words.push({ id: 'sarawak-' + slug(ms), ms, pos, fr, en, level: SARAWAK, cat, std, say, src: src.split(' '), like: like?.id, pic: '',
+    const like = o.i === '-' || o.i?.startsWith('*') ? null : known(o.i || std);
+    if (o.i && o.i !== '-' && !o.i.startsWith('*') && !like) throw new Error(`image inconnue : ${o.i} (${ms})`);
+    words.push({ id: 'sarawak-' + slug(ms), ms, pos, fr, en, level: SARAWAK, cat, std, say, src: src.split(' '), like: like?.id, pic: o.i?.startsWith('*') ? o.i : '',
       forms: o.f ? o.f.split(',').map(s => s.trim()) : [], ...(note && { note: { fr: note[0], en: note[1] } }) });
   }
   return words;

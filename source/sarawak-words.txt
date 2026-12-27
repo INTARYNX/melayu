@@ -2,12 +2,12 @@
 # mot | nature | français | english | équivalent en malais standard | prononciation | sources | options
 # prononciation : é = [e], e muet = ə, ʔ = coup de glotte (la voix est coupée net), k final = [k] tenu, a final = vrai [a]
 # sources : W = Wiktionary (catégorie « Sarawak Malay »), P = Wikipedia (en), M = Wikipedia (ms), L = phrases Lalamove Kuching, R = blog Rose & Roy, E = elon.io
-# options (séparées par « ; ») : i=mot standard dont on reprend l'image, ou - pour aucune (par défaut : l'équivalent) ; f=autres formes ; n=note fr // note en
+# options (séparées par « ; ») : i=mot standard dont on reprend l'image, « *nom » pour un dessin de scenes-my.js, ou - pour aucune (par défaut : l'équivalent) ; f=autres formes ; n=note fr // note en
 ## salut
 terimak kaseh|expr|merci|thank you|terima kasih|tə·ri·maʔ ka·séh|W L|f=makseh,trimak kaseh;n=Souvent abrégé en « makseh ». // Often shortened to “makseh”.
 aok|expr|oui|yes|ya|a·oʔ|W P M R|f=auk;n=« Ya » ne veut pas dire « oui » ici : c'est « ce…-là ». Pour dire oui, on dit « aok ». // “Ya” does not mean “yes” here: it means “that”. For yes, say “aok”.
 sik|adv|non ; ne… pas|no; not|tidak|siʔ|W P M R E|n=À la fin d'une phrase, « sik ? » pose une question : nyaman sik ? (c'est bon ?). // At the end of a sentence, “sik?” makes a question: nyaman sik? (is it good?).
-sikda|v|il n'y a pas ; ne pas avoir|there is not; not to have|tidak ada|siʔ·da|P W E|i=-;f=sik ada
+sikda|v|il n'y a pas ; ne pas avoir|there is not; not to have|tidak ada|siʔ·da|P W E|i=*tiada;f=sik ada
 iboh|adv|ne… pas (interdiction) ; surtout pas|don't|jangan|i·boh|W M|f=sikboh,siboh,boh
 lan|expr|allons-y ; viens, on…|let's go; come on|jom|lan|W M L|f=ju,juh;n=« Ju » ou « juh » a le même sens. // “Ju” or “juh” means the same.
 tulong|v|aider ; s'il te plaît (demander un service)|to help; please (asking for help)|tolong|tu·long|W L|f=nulong,tolong,nolong
@@ -19,7 +19,7 @@ kamek|pron|je ; moi ; mon|I; me; my|saya|ka·méʔ|W P M L R E|f=mek;n=Poli et n
 kitak|pron|tu ; toi ; ton|you; your|awak|ki·taʔ|W P M L R E|n=Attention : « kitak » est « toi », pas « nous » (kita). // Careful: “kitak” is “you”, not “we” (kita).
 nya|pron|il ; elle ; son|he; she; his; her|dia|nya|W P M R E
 kamek urang|pron|nous (sans toi)|we (not including you)|kami|ka·méʔ u·rang|W P E|f=kamek orang,mekrang
-kitak urang|pron|vous (plusieurs)|you (several people)|awak semua|ki·taʔ u·rang|W P E|i=-;f=kitak orang,takrang
+kitak urang|pron|vous (plusieurs)|you (several people)|awak semua|ki·taʔ u·rang|W P E|i=*kamusemua;f=kitak orang,takrang
 sidak|pron|ils ; elles|they|mereka|si·daʔ|W M R E|f=cdak
 urang|n|personne ; gens|person; people|orang|u·rang|W M
 nembiak|n|enfant ; gamin|child; kid|budak|ném·bi·ak|W M|f=biak,miak,nemiak
@@ -27,7 +27,7 @@ ompuan|n|femme|woman|perempuan|om·pu·an|W M|f=pompuan
 laki|n|homme|man|lelaki|la·ki|W
 ninek|n|grand-parent ; grand-mère|grandparent; grandmother|nenek|ni·néʔ|W M
 mak|n|maman ; mère|mum; mother|ibu|mak|W E
-tunggal|n|cousin ; cousine|cousin|sepupu|tung·gal|W
+tunggal|n|cousin ; cousine|cousin|sepupu|tung·gal|W|i=*sepupu
 umor|n|âge|age|umur|u·mor|W
 gerek|n|petit ami ; petite amie|boyfriend; girlfriend|kekasih|gé·réʔ|W M|i=sayang
 ## nombre
@@ -38,8 +38,8 @@ nam|num|six|six|enam|nam|W P
 tujoh|num|sept|seven|tujuh|tu·joh|W P
 semilan|num|neuf|nine|sembilan|sə·mi·lan|W P
 sepuloh|num|dix|ten|sepuluh|sə·pu·loh|W P
-igek|clf|(pour compter les objets)|(for counting things)|buah|i·géʔ|W|i=-;f=sigek;n=Un seul objet : sigek. Duak igek, tiga igek… // One thing: sigek. Duak igek, tiga igek…
-ikok|clf|(pour compter les animaux)|(for counting animals)|ekor|i·koʔ|W|i=-;f=sikok;n=Un seul animal : sikok pusak (un chat). // One animal: sikok pusak (one cat).
+igek|clf|(pour compter les objets)|(for counting things)|buah|i·géʔ|W|i=*kirabenda;f=sigek;n=Un seul objet : sigek. Duak igek, tiga igek… // One thing: sigek. Duak igek, tiga igek…
+ikok|clf|(pour compter les animaux)|(for counting animals)|ekor|i·koʔ|W|i=*kirahaiwan;f=sikok;n=Un seul animal : sikok pusak (un chat). // One animal: sikok pusak (one cat).
 ## question
 apa|q|quoi ; quel|what|apa|a·pa|W L|f=pa
 sapa|q|qui ; à qui|who; whose|siapa|sa·pa|W
@@ -59,7 +59,7 @@ speta|n|hôpital|hospital|hospital|spé·ta|W
 jeraya|n|route|road|jalan raya|jə·ra·ya|W P M|i=jalan
 bilit|n|pièce ; chambre|room|bilik|bi·lit|W
 dapor|n|cuisine (la pièce) ; cuisinière|kitchen; stove|dapur|da·por|W
-kebon|n|jardin ; verger|garden; orchard|kebun|kə·bon|W|i=-
+kebon|n|jardin ; verger|garden; orchard|kebun|kə·bon|W|i=*kebun
 jamban|n|toilettes|toilet|tandas|jam·ban|W|n=Mot courant et direct ; « tandas » est compris partout. // Everyday, direct word; “tandas” is understood everywhere.
 penjan|n|fenêtre|window|tingkap|pən·jan|W M
 sungei|n|rivière ; fleuve|river|sungai|su·ngé|W
@@ -81,7 +81,7 @@ balit|v|rentrer ; revenir|to go back; to return|balik|ba·lit|W
 embak|v|apporter ; emmener ; conduire|to bring; to take along; to drive|bawa|əm·baʔ|W M|f=ngembak,mbak;n=« Embak kereta » : conduire une voiture. // “Embak kereta”: to drive a car.
 ambik|v|prendre ; aller chercher|to take; to fetch|ambil|am·biʔ|W|f=ngambik
 engkah|v|poser ; mettre|to put; to place|letak|əng·kah|W M
-tikam|v|jeter ; lancer|to throw|baling|ti·kam|W P M|i=-;n=Attention : en malais standard, « tikam » veut dire « poignarder ». // Careful: in standard Malay, “tikam” means “to stab”.
+tikam|v|jeter ; lancer|to throw|baling|ti·kam|W P M|i=*baling;n=Attention : en malais standard, « tikam » veut dire « poignarder ». // Careful: in standard Malay, “tikam” means “to stab”.
 gurin|v|s'allonger|to lie down|baring|gu·rin|W P|i=katil
 tidor|v|dormir|to sleep|tidur|ti·dor|W
 mandik|v|se laver ; se baigner|to wash; to bathe|mandi|man·diʔ|W
@@ -89,18 +89,18 @@ berekot|v|courir|to run|lari|bé·ré·kot|W P
 nait|v|monter ; prendre (un bus)|to go up; to ride (a bus)|naik|na·it|W
 dekik|v|gravir ; grimper|to climb; to hike|daki|də·kiʔ|W M|i=gunung;f=nekik
 gugok|v|tomber|to fall|jatuh|gu·goʔ|W P M
-ilang|v|perdre ; disparaître|to lose; to disappear|hilang|i·lang|W|i=-;f=hilang
+ilang|v|perdre ; disparaître|to lose; to disappear|hilang|i·lang|W|i=*hilang;f=hilang
 tetak|v|rire|to laugh|ketawa|tə·taʔ|W P M|f=natak,tatak;n=En malais standard, « tetak » veut dire « trancher ». // In standard Malay, “tetak” means “to slash”.
-bulak|v|mentir|to lie (tell lies)|tipu|bu·laʔ|W P|i=-;f=mulak
+bulak|v|mentir|to lie (tell lies)|tipu|bu·laʔ|W P|i=*tipu;f=mulak
 tauk|v|savoir|to know|tahu|ta·uʔ|W L
 pake|v|porter ; utiliser ; pour|to wear; to use; for|pakai|pa·ké|W|f=make
 nunggu|v|attendre|to wait|tunggu|nung·gu|W|f=tunggu
 sampei|v|arriver ; jusqu'à|to arrive; until|sampai|sam·pé|W|f=sampe
-ekot|v|suivre ; accompagner|to follow; to come along|ikut|é·kot|W|i=-;f=ngekot,ikut
+ekot|v|suivre ; accompagner|to follow; to come along|ikut|é·kot|W|i=*ikut;f=ngekot,ikut
 tunggah|v|appeler|to call|panggil|tung·gah|W M|f=nunggah
 cerik|v|goûter ; essayer|to taste; to try|cuba|cə·riʔ|W|i=rasa;f=nyerik
-cayak|v|croire ; faire confiance|to believe; to trust|percaya|ca·yaʔ|W|i=-
-berayi|v|avoir envie de ; regretter (l'absence)|to crave; to miss|rindu|bə·ra·yi|W|i=-
+cayak|v|croire ; faire confiance|to believe; to trust|percaya|ca·yaʔ|W|i=*percaya
+berayi|v|avoir envie de ; regretter (l'absence)|to crave; to miss|rindu|bə·ra·yi|W|i=*rindu
 raon|v|se balader|to stroll around|jalan-jalan|ra·on|W M|i=taman
 abas|v|rendre visite à|to visit|lawat|a·bas|W|f=ngabas
 limpas|v|passer par ; passer devant|to pass by|lalu|lim·pas|W
@@ -108,14 +108,14 @@ ngando|v|se réveiller tard ; faire la grasse matinée|to wake up late; to overs
 ## nourriture
 aek|n|eau ; boisson|water; drink|air|a·éʔ|W P
 nasik|n|riz (cuit)|(cooked) rice|nasi|na·siʔ|W
-nasik aruk|n|nasi aruk (riz sauté sans huile, plat de Sarawak)|nasi aruk (rice fried without oil, a Sarawak dish)|nasi aruk|na·siʔ a·ruʔ|W|i=-
+nasik aruk|n|nasi aruk (riz sauté sans huile, plat de Sarawak)|nasi aruk (rice fried without oil, a Sarawak dish)|nasi aruk|na·siʔ a·ruʔ|W|i=*nasiaruk
 mi kolok|n|kolo mee (nouilles sèches, plat de Kuching)|kolo mee (dry noodles, a Kuching dish)|mi kolok|mi ko·loʔ|W L|i=mi;f=mee kolok
 manok|n|poulet ; poule|chicken|ayam|ma·nok|W P M L E
 telor|n|œuf|egg|telur|tə·lor|W
-cabik|n|piment|chilli|cili|ca·biʔ|W|i=-
+cabik|n|piment|chilli|cili|ca·biʔ|W|i=*cili
 derian|n|durian|durian|durian|də·ri·an|W
 nyior|n|noix de coco|coconut|kelapa|nyi·or|W
-semangkak|n|pastèque|watermelon|tembikai|sə·mang·kaʔ|W|i=-
+semangkak|n|pastèque|watermelon|tembikai|sə·mang·kaʔ|W|i=*tembikai
 nyaman|adj|bon ; délicieux|delicious|sedap|nya·man|W M L R E|n=En malais standard, « nyaman » veut dire « agréable, confortable ». // In standard Malay, “nyaman” means “comfortable, pleasant”.
 rega|n|prix|price|harga|ré·ga|W L
 tapak|n|assiette|plate|pinggan|ta·pak|W M
@@ -125,21 +125,21 @@ pisok|n|couteau|knife|pisau|pi·soʔ|W P|n=On dit aussi « ladin ». // People a
 aritok|n|aujourd'hui|today|hari ini|a·ri·toʔ|W L|f=ari tok,hari tok
 marek|n|hier|yesterday|semalam|ma·réʔ|W
 isok|n|demain|tomorrow|esok|i·sok|W
-lusak|n|après-demain|the day after tomorrow|lusa|lu·saʔ|W|i=-
+lusak|n|après-demain|the day after tomorrow|lusa|lu·saʔ|W|i=*lusa
 kinek|adv|maintenant|now|sekarang|ki·néʔ|W P L|f=kinek tok
-kelak|adv|tout à l'heure ; plus tard|later|nanti|kə·lak|W|i=-
+kelak|adv|tout à l'heure ; plus tard|later|nanti|kə·lak|W|i=nanti
 tek|adv|tout à l'heure (passé) ; juste avant|just now; a moment ago|tadi|téʔ|W|f=tadik
 lekak|prep|après|after|selepas|lə·kaʔ|W
 kaktok|adv|après ça ; ensuite|after this; next|selepas ini|kaʔ·toʔ|W|i=kemudian;f=katok;n=Raccourci de « lekak tok », après ceci. // Short for “lekak tok”, after this.
 lamak|adj|longtemps ; vieux (chose)|a long time; old (thing)|lama|la·maʔ|W M
 agik|adv|encore ; plus|again; still; more|lagi|a·giʔ|W M L|f=gik
-lok|adv|d'abord ; donc (adoucit une demande)|first; just (softens a request)|dahulu|loʔ|W M L E|i=-;f=dolok;n=« Nangga lok » : regarde un peu, attends de voir. // “Nangga lok”: just have a look.
+lok|adv|d'abord ; donc (adoucit une demande)|first; just (softens a request)|dahulu|loʔ|W M L E|i=*dahulu;f=dolok;n=« Nangga lok » : regarde un peu, attends de voir. // “Nangga lok”: just have a look.
 malar|adv|toujours ; sans arrêt|always; all the time|selalu|ma·lar|W|f=mala
-bok|adv|venir de ; seulement alors|just (now); only then|baru|boʔ|W L|i=-;f=baruk
+bok|adv|venir de ; seulement alors|just (now); only then|baru|boʔ|W L|i=*barusahaja;f=baruk
 tengah|adv|en train de|in the middle of (doing)|sedang|té·ngah|W
 ## description
 kacak|adj|beau ; belle|beautiful; good-looking|cantik|ka·caʔ|W M L R|n=À Sarawak, « kacak » se dit d'une femme, d'un homme ou d'une chose. // In Sarawak, “kacak” is used for women, men and things.
-jaik|adj|mauvais ; laid|bad; ugly|buruk|ja·iʔ|W M|i=-
+jaik|adj|mauvais ; laid|bad; ugly|buruk|ja·iʔ|W M|i=*buruk
 kecik|adj|petit|small|kecil|kə·ciʔ|W P
 mudak|adj|jeune ; clair (couleur)|young; light (colour)|muda|mu·daʔ|W
 rami|adj|nombreux ; plein de monde|crowded; many (people)|ramai|ra·mi|W P|i=penuh
@@ -147,19 +147,19 @@ gago|adj|occupé|busy|sibuk|ga·go|W M L
 kepak|adj|fatigué|tired|penat|kə·paʔ|W M
 manas|adj|fâché ; en colère|angry|marah|ma·nas|W M
 pande|adj|doué ; malin ; savoir (faire)|clever; able to|pandai|pan·dé|W P|f=pandey,pandei
-paloi|adj|bête ; idiot|stupid; silly|bodoh|pa·loi|W P M|i=-
-lawa|adj|arrogant ; prétentieux|arrogant; stuck-up|sombong|la·wa|W P M|i=-;n=Faux ami : ailleurs en Malaisie, « lawa » veut dire « joli ». À Sarawak, c'est un reproche ! // False friend: elsewhere in Malaysia, “lawa” means “pretty”. In Sarawak it is a criticism!
+paloi|adj|bête ; idiot|stupid; silly|bodoh|pa·loi|W P M|i=*bodoh
+lawa|adj|arrogant ; prétentieux|arrogant; stuck-up|sombong|la·wa|W P M|i=*sombong;n=Faux ami : ailleurs en Malaisie, « lawa » veut dire « joli ». À Sarawak, c'est un reproche ! // False friend: elsewhere in Malaysia, “lawa” means “pretty”. In Sarawak it is a criticism!
 lejuk|adj|lassé ; qui en a assez|bored; fed up|bosan|lə·juʔ|W M|i=malas
 sijok|adj|froid|cold|sejuk|si·jok|W
 kamah|adj|sale|dirty|kotor|ka·mah|W
 bersi|adj|propre|clean|bersih|bər·si|W
-rusak|adj|cassé ; en panne|broken; out of order|rosak|ru·sak|W M|i=-
+rusak|adj|cassé ; en panne|broken; out of order|rosak|ru·sak|W M|i=*rosak
 nyerin|adj|bruyant ; fort (son)|noisy; loud|bising|nyə·rin|W M|i=dengar
 bait|adj|bon ; gentil ; guéri|good; kind; well again|baik|ba·it|W M|n=« Bait-bait ! » : fais attention ! // “Bait-bait!”: be careful!
 mirah|adj|rouge|red|merah|mi·rah|W M
 kunin|adj|jaune|yellow|kuning|ku·nin|W P M
 ijo|adj|vert|green|hijau|i·jo|W P|f=gadong;n=On dit aussi « gadong ». // People also say “gadong”.
-engkodok|adj|violet|purple|ungu|əng·ko·doʔ|W M|i=-
+engkodok|adj|violet|purple|ungu|əng·ko·doʔ|W M|i=*ungu
 ## petit mot
 juak|adv|aussi ; quand même|also; still|juga|ju·aʔ|W P M E
 gilak|adv|très ; trop|very; too (much)|sangat|gi·laʔ|W M L E|n=Après l'adjectif : pedas gilak, trop épicé. // After the adjective: pedas gilak, too spicy.
@@ -171,24 +171,24 @@ tegal|conj|parce que ; à cause de|because; because of|kerana|tə·gal|W M|f=set
 ngan|conj|et ; avec|and; with|dengan|ngan|W
 kedak|prep|comme|like|macam|kə·daʔ|W M E|i=seperti
 nok|pron|qui ; que (relatif)|which; that|yang|noʔ|W
-empun|part|(marque la possession) ; à (moi, toi)|(shows possession); belonging to|punya|əm·pun|W P M|i=-
+empun|part|(marque la possession) ; à (moi, toi)|(shows possession); belonging to|punya|əm·pun|W P M|i=*punya
 mudahan|adv|espérons que|hopefully|mudah-mudahan|mu·da·han|W L|i=harap
 ## corps
 palak|n|tête|head|kepala|pa·laʔ|W
-geruk|n|cou ; gorge|neck; throat|leher|gə·ruʔ|W M|i=-
+geruk|n|cou ; gorge|neck; throat|leher|gə·ruʔ|W M|i=*leher
 idong|n|nez|nose|hidung|i·dong|W
 jarik|n|doigt|finger|jari|ja·riʔ|W|i=tangan
 ## nature
 pusak|n|chat|cat|kucing|pu·saʔ|W P M E
 asuk|n|chien|dog|anjing|a·suʔ|W P M
 burong|n|oiseau|bird|burung|bu·rong|W
-kenyalang|n|calao (l'oiseau emblème de Sarawak)|hornbill (Sarawak's emblem bird)|enggang|kə·nya·lang|W|i=-
+kenyalang|n|calao (l'oiseau emblème de Sarawak)|hornbill (Sarawak's emblem bird)|enggang|kə·nya·lang|W|i=*enggang
 rimo|n|tigre|tiger|harimau|ri·mo|W|f=arimo,harimo
 kerak|n|singe|monkey|monyet|kə·raʔ|W
-boyak|n|crocodile|crocodile|buaya|bo·yaʔ|W|i=-
+boyak|n|crocodile|crocodile|buaya|bo·yaʔ|W|i=*buaya
 ujan|n|pluie ; pleuvoir|rain; to rain|hujan|u·jan|W
 ## objet
 belon|n|avion|aeroplane|kapal terbang|bé·lon|W P R|n=Un ballon de baudruche, c'est « gelembong ». // A balloon is “gelembong”.
 perauk|n|barque ; pirogue|small boat|perahu|pə·ra·uʔ|W|i=bot
 tepon|n|téléphone ; téléphoner|phone; to call|telefon|té·pon|W M
-uras|n|ordures ; déchets|rubbish|sampah|u·ras|W|i=-
+uras|n|ordures ; déchets|rubbish|sampah|u·ras|W|i=*sampah

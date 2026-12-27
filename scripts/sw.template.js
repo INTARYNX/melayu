@@ -27,7 +27,8 @@ async function media(e) {
 /** Le reste : réseau d'abord, cache si le réseau manque ou se fige. */
 async function fresh(req) {
   const cached = () => caches.match(req).then(r => r || caches.match(req, { ignoreSearch: true }));
-  const net = fetch(req).then(res => keep(CACHE, req, res));
+  // reçue en entier avant de compter : une réponse figée au milieu d'un fichier bloquait la page pour toujours
+  const net = fetch(req).then(async res => { await res.clone().arrayBuffer(); return keep(CACHE, req, res); });
   const late = new Promise(ok => setTimeout(ok, 2500)).then(cached).then(r => r || net);
   return Promise.race([net.catch(async () => (await cached()) || Response.error()), late]);
 }

@@ -42,7 +42,8 @@ test('chaque image existe, et chaque animation se dessine sans erreur à plusieu
   require('../scenes-my.js');
   const ctx = new Proxy({}, { get: (o, k) => (k in o ? o[k] : k === 'measureText' ? () => ({ width: 10 }) : k === 'canvas' ? { width: 200, height: 200 } : () => ({ addColorStop() {} })), set: (o, k, v) => { o[k] = v; return true; } });
   globalThis.Path2D ??= class { constructor() { return new Proxy({}, { get: () => () => {} }); } };
-  for (const w of data.words.filter(x => x.pic)) {
+  assert.deepEqual(data.words.filter(w => !w.pic).map(w => w.ms), [], 'mots sans dessin');
+  for (const w of data.words) {
     if (w.pic.img) { assert.ok(fs.existsSync(at(`assets/img/${w.pic.f || w.id}.webp`)), w.ms); continue; }
     assert.ok(Scenes.has(w.pic.k), `${w.ms} : ${w.pic.k}`);
     for (const s of [0, 1.4, 3.7]) Scenes.draw(ctx, w.pic.k, s, 200);
