@@ -182,7 +182,7 @@ jarik|n|doigt|finger|jari|ja·riʔ|W|i=tangan
 pusak|n|chat|cat|kucing|pu·saʔ|W P M E
 asuk|n|chien|dog|anjing|a·suʔ|W P M
 burong|n|oiseau|bird|burung|bu·rong|W
-kenyalang|n|calao (l'oiseau emblème de Sarawak)|hornbill (Sarawak's emblem bird)|enggang|kə·nya·lang|W|i=*enggang
+kenyalang|n|calao rhinocéros (l'oiseau emblème de Sarawak)|rhinoceros hornbill (Sarawak's emblem bird)|enggang|kə·nya·lang|W|i=*enggang
 rimo|n|tigre|tiger|harimau|ri·mo|W|f=arimo,harimo
 kerak|n|singe|monkey|monyet|kə·raʔ|W
 boyak|n|crocodile|crocodile|buaya|bo·yaʔ|W|i=*buaya
