@@ -378,3 +378,11 @@ body.in-session .app { padding-bottom: 190px; }
 .hub .mode-grid .mode-tab { min-height: 104px; }
 @media (max-width: 560px) { .hub .mode-grid .mode-tab { min-height: 48px; } }
 @media (max-width: 385px) { .level-tabs .level-count { display: none; } }        /* trois onglets : le nombre de mots ne tient plus */
+
+/* Écrire le mot : avec le clavier ouvert, l'image, le champ et les boutons doivent tenir ensemble. */
+.write-form .dock-row .btn { flex: 1; min-height: 52px; }
+@media (max-width: 800px) {
+  .session .quiz-stage:has(.write-form) .q-image { width: min(100%, 20vh); }
+  .session .quiz-stage:has(.write-form) .quiz-card { padding: 0.6rem; }
+  .session .quiz-stage:has(.write-form) { gap: 0.6rem; }
+}

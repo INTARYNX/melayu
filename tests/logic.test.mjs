@@ -79,3 +79,10 @@ test('dictionnaire : par le mot, une forme, le français sans accents ou l’ang
 test('sons : trois mots proches, différents', () => {
   for (let s = 1; s < 40; s++) { const { word, choices } = Sounds.question(words, rng(s)); assert.equal(new Set(choices).size, 3); assert.ok(choices.includes(word) && choices.every(c => c === word || Sounds.distance(c.ms, word.ms) <= 2)); }
 });
+
+test('écrire le mot : la première lettre donnée ne se retape pas, mais la retaper ne compte pas faux', () => {
+  const { written, blank } = createRequire(import.meta.url)('../quiz-core.js'), w = { ms: 'nama' };
+  for (const ok of ['nama', 'nnama', 'Nama ']) assert.equal(written(ok, w), true, ok);
+  for (const ko of ['ama', 'nam', 'nnnama']) assert.equal(written(ko, w), false, ko);
+  assert.equal(blank('n', w), true); assert.equal(blank('', w), true); assert.equal(blank('na', w), false);
+});

@@ -55,7 +55,11 @@ const QuizCore = (() => {
   const typed = s => plain(s).replace(/[;,]/g, ' ').replace(/\s+/g, '');
   /** Le mot écrit : casse, accents, espaces et traits d'union ne comptent pas. */
   const accept = (input, w) => typed(input) === typed(w.ms);
+  /** La première lettre est déjà dans le champ : on accepte aussi qui la retape, ou qui l'efface et écrit tout. */
+  const written = (input, w) => accept(input, w) || accept(input.trim().slice(1), w);
+  /** Rien de plus que la lettre donnée. */
+  const blank = (input, w) => typed(input).length === 0 || typed(input) === typed(w.ms[0]);
 
-  return { shuffle, clash, choices, fit, learn, review, free, accept };
+  return { shuffle, clash, choices, fit, learn, review, free, accept, written, blank };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = QuizCore;

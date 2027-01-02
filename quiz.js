@@ -119,13 +119,12 @@
       };
       head.word2mean = head.word2img; head.listenmean = head.listen;
       const body = step.kind === 'write'
-        ? `<form class="write-form" autocomplete="off"><input id="typed" type="text" lang="ms" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="${L('Le mot malais', 'The Malay word')}" placeholder="${esc(w.ms[0])}…"></form>`
+        ? `<form class="write-form" autocomplete="off"><input id="typed" type="text" lang="ms" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="done" aria-label="${L('Le mot malais', 'The Malay word')}" value="${esc(w.ms[0])}"><div class="dock-row"><button type="button" class="btn" data-giveup>${L('Je ne sais pas', 'I don’t know')}</button><button type="submit" class="btn primary">${L('Vérifier', 'Check')}</button></div></form>`
         : `<div class="choices ${pics ? 'choices-image' : 'choices-text'}">${opts.map((o, i) => `<button type="button" class="choice${pics ? ' choice-img' : ''}" data-i="${i}">${pics ? `${Pic.html(o)}<span class="choice-cap">${esc(gist(o))}</span>`
           : `<span class="choice-key" aria-hidden="true">${i + 1}</span><span class="choice-body"><span class="choice-hanzi"${step.kind.endsWith('mean') ? '' : ' lang="ms"'}>${esc(step.kind.endsWith('mean') ? gist(o) : o.ms)}</span></span>`}</button>`).join('')}</div>`;
       stage.innerHTML = prompt + head[step.kind] + body + (step.kind.startsWith('listen') ? `<button type="button" class="link-btn" data-mute>${L('Je ne peux pas écouter maintenant', 'I can’t listen right now')}</button>` : '');
-      if (step.kind === 'write') dock.innerHTML = `<div class="dock-inner"><div class="dock-row"><button type="button" class="btn" data-giveup>${L('Je ne sais pas', 'I don’t know')}</button><button type="button" class="btn primary" data-check>${L('Vérifier', 'Check')}</button></div></div>`;
       if (step.kind.startsWith('listen')) say(w);
-      if (step.kind === 'write') $('#typed').focus({ preventScroll: true }); else $('.q-prompt').focus({ preventScroll: true });
+      if (step.kind === 'write') { const i = $('#typed'); i.focus({ preventScroll: true }); i.setSelectionRange(i.value.length, i.value.length); } else $('.q-prompt').focus({ preventScroll: true });
     }
     Pic.mount(stage);
     scrollTo(0, 0);
@@ -162,8 +161,9 @@
   function check(giveUp) {
     const input = $('#typed');
     if (!input || S.locked) return;
-    if (!giveUp && !input.value.trim()) { input.focus(); return; }
-    const ok = !giveUp && QuizCore.accept(input.value, S.w);
+    if (!giveUp && QuizCore.blank(input.value, S.w)) { input.focus(); return; }
+    const ok = !giveUp && QuizCore.written(input.value, S.w);
+    stage.querySelector('.write-form .dock-row').remove();
     input.readOnly = true;
     input.classList.add(ok ? 'right' : 'wrong');
     input.blur();
@@ -177,7 +177,6 @@
     if (e.timeStamp - nextAt < 350 && !b.matches('[data-play]')) return;
     if (b.matches('.choice')) pick(b);
     else if (b.matches('[data-next]')) { nextAt = e.timeStamp; S.at++; show(); }
-    else if (b.matches('[data-check]')) check(false);
     else if (b.matches('[data-giveup]')) check(true);
     else if (b.matches('[data-known]')) {
       const id = S.w.id;
