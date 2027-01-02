@@ -96,7 +96,7 @@ if ($Install) {
 
 & node (Join-Path $site 'scripts\build.mjs')
 if ($LASTEXITCODE -ne 0) { throw 'Le site n''a pas pu être construit.' }
-$results = & node --test (Join-Path $site 'tests\content.test.mjs') (Join-Path $site 'tests\logic.test.mjs')
+$results = & node --test (Join-Path $site 'tests\content.test.mjs') (Join-Path $site 'tests\logic.test.mjs') (Join-Path $site 'tests\pwa.test.mjs')
 if ($LASTEXITCODE -ne 0) { Write-Host ($results -join "`n"); throw 'Des tests échouent : rien n''est publié.' }
 if (-not (Get-Content (Join-Path $site 'index.html') -Raw).Contains("<link rel=`"canonical`" href=`"$url/`">")) {
     throw "Les pages ne portent pas l'adresse $url : vérifier site.config.json."

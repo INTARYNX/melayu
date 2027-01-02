@@ -34,6 +34,33 @@ async function fresh(req) {
 }
 self.addEventListener('fetch', e => {
   const u = new URL(e.request.url);
-  if (e.request.method !== 'GET' || u.origin !== location.origin) return;
+  if (e.request.method !== 'GET' || u.origin !== location.origin || u.pathname.startsWith('/api/')) return;   // le service des rappels n'est jamais mis en cache
   e.respondWith(/\/(audio|assets|fonts|vendor)\/.*\.(mp3|webp|woff2)$/.test(u.pathname) ? media(e) : fresh(e.request));
+});
+
+// Rappel quotidien : le serveur envoie { title, body, url }. iOS et Chrome exigent qu'une notification
+// soit affichée à chaque push reçu, sinon l'abonnement est révoqué.
+self.addEventListener('push', e => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch {}
+  e.waitUntil(self.registration.showNotification(d.title || 'bahasa melayu', { body: d.body || '', icon: '/icon-192.png', tag: 'daily-reminder', data: { url: d.url || '/quiz.html' } }));
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const target = new URL((e.notification.data && e.notification.data.url) || '/quiz.html', self.location.origin).href;
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
+    const open = list.find(c => c.url.startsWith(self.location.origin));
+    if (open) return open.navigate(target).then(c => (c || open).focus()).catch(() => self.clients.openWindow(target));
+    return self.clients.openWindow(target);
+  }));
+});
+// Le navigateur a renouvelé l'abonnement : on prévient le serveur pour ne pas perdre le rappel.
+self.addEventListener('pushsubscriptionchange', e => {
+  e.waitUntil((async () => {
+    const { key } = await (await fetch('/api/push/key')).json();
+    const pad = '='.repeat((4 - (key.length % 4)) % 4);
+    const bytes = Uint8Array.from(atob((key + pad).replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+    const sub = await self.registration.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: bytes });
+    await fetch('/api/push/resubscribe', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ old: e.oldSubscription && e.oldSubscription.endpoint, subscription: sub.toJSON() }) });
+  })().catch(() => {}));
 });

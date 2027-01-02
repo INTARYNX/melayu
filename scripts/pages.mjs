@@ -74,6 +74,8 @@ ${url ? jsonLd({ url, lang, file, own, trail, name: config.name, title, desc, ca
   const langSwitch = `<div class="lang-switch" role="group" aria-label="Langue" data-en-label="Language"><button type="button" data-lang="fr" class="active" aria-pressed="true" aria-label="Français" lang="fr">FR</button><button type="button" data-lang="en" aria-pressed="false" aria-label="English" lang="en">EN</button></div>`;
   const scripts = (root, list) => list.map(f => `<script defer src="${root}${f}?v=${version}"></script>`).join('\n');
   const SCENES = ['scenes-kit.js', 'scenes.js', 'scenes-my.js'];
+  // La cloche du rappel quotidien (pwa.js) : sur l'accueil et les pages de l'app, après progress.js dont elle lit l'activité.
+  const withBell = js => [...js, ...['progress.js', 'pwa.js'].filter(f => !js.includes(f))];
   const NAV = [['index.html', 'house', 'Accueil', 'Home'], ['app.html', 'book-open', 'Dictionnaire', 'Dictionary'], ['quiz.html', 'images', 'Quiz', 'Quiz'], ['lessons.html', 'comments', 'Leçons', 'Lessons'], ['sons.html', 'headphones', 'Sons', 'Sounds']];
   const footLinks = (root, file, lang) => `<nav aria-label="Lire et réviser" data-en-label="Read and review" class="footer-levels">
     <a href="${root}textes/index.html" data-en="Texts">Textes</a> <a href="${root}contes/index.html" data-en="Folk tales">Contes</a> <a href="${root}dialogues/index.html" data-en="Dialogues">Dialogues</a> <a href="${root}grammaire/index.html" data-en="Grammar">Grammaire</a>
@@ -87,6 +89,7 @@ ${url ? jsonLd({ url, lang, file, own, trail, name: config.name, title, desc, ca
     // root : vers les pages de la même langue ; files : vers la racine du site (styles, scripts, sons)
     const root = '../'.repeat(file.split('/').length - 1), files = lang === 'en' ? '../' + root : root, n = lang === 'en' ? 1 : 0;
     trail = null;
+    const bell = NAV.some(([h]) => h === file);
     const main = body(root), html = `
 <body>
 <div id="paper-bg" aria-hidden="true"></div>
@@ -99,10 +102,10 @@ ${url ? jsonLd({ url, lang, file, own, trail, name: config.name, title, desc, ca
     ${NAV.map(([h, i, fr, en]) => `<a href="${root}${h}"${h === nav ? ' aria-current="page"' : ''}>${icon(i)}${t('span', fr, en)}</a>`).join('\n    ')}
   </nav>
 ${main}
-${foot ? `  <footer class="seo-footer">${footLinks(root, file, lang)}${credit}</footer>` : ''}
+${foot ? `  <footer class="seo-footer${bell ? ' app-foot' : ''}">${footLinks(root, file, lang)}${credit}</footer>` : ''}
 </div>
 `;
-    return `${head({ lang, root: files, file, title: fitTitle(title[n], config.name), desc: fitDesc(desc[n]), css: ['vendor/fontawesome/all.min.css', 'style.css', ...css], index, trail })}${lang === 'en' ? toEnglish(html, file) : html}${scripts(files, [...SCENES, 'core.js', ...js])}
+    return `${head({ lang, root: files, file, title: fitTitle(title[n], config.name), desc: fitDesc(desc[n]), css: ['vendor/fontawesome/all.min.css', 'style.css', ...css, ...(bell ? ['remind.css'] : [])], index, trail })}${lang === 'en' ? toEnglish(html, file) : html}${scripts(files, [...SCENES, 'core.js', ...(bell ? withBell(js) : js)])}
 </body>
 </html>
 `;
@@ -328,7 +331,7 @@ ${foot ? `  <footer class="seo-footer">${footLinks(root, file, lang)}${credit}</
     const kinds = k => texts.filter(x => x.kind === k), feature = (visual, fr, en, tfr, ten, href, lfr, len) => `<article class="feature">${visual}<div class="feature-text">${t('h3', fr, en)}${t('p', tfr, ten)}<a class="more" href="${href}" data-en="${esc(len)}">${esc(lfr)}</a></div></article>`;
     const tries = ['anjing', 'teh', 'kucing', 'susu'].map(need), withPic = standard.filter(w => w.pic).length;
     const faq = [
-      ['Est-ce vraiment gratuit, sans publicité et sans traçage ?', 'Is it really free, with no ads and no tracking?', 'Oui. Il n’y a ni version payante, ni publicité, ni compte, ni cookie, ni mesure d’audience. Votre progression reste dans votre navigateur.', 'Yes. There is no paid version, no advertising, no account, no cookie and no analytics. Your progress stays in your browser.'],
+      ['Est-ce vraiment gratuit, sans publicité et sans traçage ?', 'Is it really free, with no ads and no tracking?', 'Oui. Il n’y a ni version payante, ni publicité, ni compte, ni cookie, ni mesure d’audience. Votre progression reste dans votre navigateur. Si vous activez le rappel quotidien (la cloche en haut à droite), le serveur garde uniquement de quoi vous l’envoyer.', 'Yes. There is no paid version, no advertising, no account, no cookie and no analytics. Your progress stays in your browser. If you turn on the daily reminder (the bell at the top right), the server keeps only what it needs to send it.'],
       ['Malais ou indonésien ?', 'Malay or Indonesian?', 'Le site enseigne le malais de Malaisie (bahasa Melayu). L’indonésien en est très proche : la grammaire de base et beaucoup de mots sont les mêmes, mais le vocabulaire courant diffère souvent, par exemple « kereta » : une voiture en Malaisie, un train en Indonésie.', 'This site teaches Malaysian Malay (bahasa Melayu). Indonesian is very close: basic grammar and many words are shared, but everyday vocabulary often differs. “Kereta”, for example, is a car in Malaysia and a train in Indonesia.'],
       ['À quoi correspondent les deux niveaux ?', 'What do the two levels mean?', `Le niveau 1 (${count(1)} mots) permet de se présenter, de commander et de demander son chemin. Le niveau 2 (${count(2)} mots) ajoute la maison, la ville, les loisirs et le récit au passé. Ce sont nos propres listes : elles ne suivent aucun examen officiel.`, `Level 1 (${count(1)} words) lets you introduce yourself, order food and ask the way. Level 2 (${count(2)} words) adds home, town, leisure and telling a story. These are our own lists: they follow no official exam.`],
       ['Et le malais de Sarawak ?', 'What about Sarawak Malay?', `Le parcours « Sarawak » enseigne le parler de Kuching : ${count(SARAWAK)} mots, ${lessons.length - stdLessons.length} dialogues et une page qui explique ce qui change. Il est séparé des niveaux 1 et 2 : une question du quiz ne mélange jamais les deux.`, `The “Sarawak” track teaches the speech of Kuching: ${count(SARAWAK)} words, ${lessons.length - stdLessons.length} dialogues and a page explaining what changes. It is kept apart from levels 1 and 2: a quiz question never mixes the two.`],
@@ -396,7 +399,7 @@ ${foot ? `  <footer class="seo-footer">${footLinks(root, file, lang)}${credit}</
 </main>
 <footer>${footLinks('', 'index.html', lang)}<p>${t('span', 'Entièrement gratuit · sans publicité · sans traçage', 'Completely free · no ads · no tracking')}</p>© ${esc(config.name)}, ${t('span', 'un projet', 'a project by')} <a href="${config.authorUrl}" target="_blank" rel="noopener">${esc(config.author)}</a></footer>
 `;
-    return `${head({ lang, root: files, file: 'index.html', title, desc, css: ['index.css'] })}${lang === 'en' ? toEnglish(html, 'index.html') : html}${scripts(files, [...SCENES, 'core.js', 'index.js'])}
+    return `${head({ lang, root: files, file: 'index.html', title, desc, css: ['index.css', 'remind.css'] })}${lang === 'en' ? toEnglish(html, 'index.html') : html}${scripts(files, [...SCENES, 'core.js', ...withBell(['index.js'])])}
 </body>
 </html>
 `;

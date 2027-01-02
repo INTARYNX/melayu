@@ -46,7 +46,7 @@
     const row = e.target.closest('.char-row');
     if (row) choose(map.get(row.dataset.id), true);
   });
-  $('q').addEventListener('input', () => { S.q = $('q').value; shown = PAGE; $('list').scrollTop = 0; render(); });
+  $('q').addEventListener('input', () => { S.q = $('q').value; shown = PAGE; $('list').scrollTop = 0; render(); const panel = $('list').closest('.sidebar'); if (panel.getBoundingClientRect().top < 0) panel.scrollIntoView(); });   // sur téléphone c'est la page qui défile
   $('q').addEventListener('keydown', e => { if (e.key === 'Enter') { const w = results()[0]; if (w) choose(w, true); } });
   $('cat').addEventListener('change', () => { S.cat = $('cat').value; shown = PAGE; render(); });
   $('levels').addEventListener('click', e => {
