@@ -677,7 +677,7 @@ footer a { color: var(--ink-soft); text-decoration: underline; text-underline-of
 @media (max-width: 800px) {
   /* Un seul défilement, celui de la page : une liste qui défile dans son cadre passait sous la barre d'onglets. */
   main { flex: none; }
-  .sidebar { position: static; height: auto; overflow: visible; }
+  .sidebar { position: static; height: auto; overflow: visible; min-width: 0; }
   .char-list { flex: none; overflow: visible; }
   .search { position: sticky; top: 0; z-index: 3; background: var(--surface); margin: 0 -0.4rem; padding: 0.4rem; }
 }

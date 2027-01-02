@@ -40,3 +40,10 @@
   .masthead .brand-title { font-size: 0.95rem; }
   .masthead .remind-group button[data-lang] { min-width: 34px; padding: 0 0.4rem; }
 }
+/* « bahasa melayu » est long : sur ces écrans l'en-tête de l'app se resserre aussi. */
+@media (max-width: 360px) {
+  .topbar { gap: 0.4rem; }
+  .topbar .brand { font-size: 0.9rem; min-width: 0; }
+  .topbar .brand svg { width: 24px; height: 24px; }
+  .topbar .remind-group button[data-lang] { min-width: 32px; padding: 0 0.35rem; }
+}
